@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { List, X, Snowflake } from "@phosphor-icons/react";
+import { List, X } from "@phosphor-icons/react";
 import { buttonVariants } from "@/components/ui/button";
 import { NAV_ITEMS, SITE } from "@/data/site";
 import { cn } from "@/lib/utils";
@@ -34,11 +34,14 @@ export function Header() {
     >
       <nav className="mx-auto flex h-full max-w-[1400px] items-center justify-between px-4 lg:px-8">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2.5 group"><img src="/logo.svg" alt="Site logo" width={28} height={28} style={{width:28,height:28,marginRight:8,borderRadius:6}} data-site-logo />
-            
-          <div className="flex h-9 w-9 items-center justify-center rounded-md bg-primary/15 text-primary ring-1 ring-primary/20">
-            <Snowflake weight="fill" className="h-5 w-5" />
-          </div>
+        <Link href="/" className="flex items-center gap-2.5 group">
+          <img
+            src="/logo.svg"
+            alt="100Freeze logo"
+            width={36}
+            height={36}
+            className="h-9 w-9 rounded-md"
+          />
           <span className="text-lg font-semibold tracking-tight text-foreground group-hover:text-primary transition-colors">
             {SITE.name}
           </span>
