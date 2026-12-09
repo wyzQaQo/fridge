@@ -11,9 +11,10 @@ const iconMap: Record<string, React.ComponentType<{ className?: string; weight?:
 };
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/applications" },
   title: "Applications",
   description:
-    "Explore how CryoMax equipment solves production challenges across food processing, pharmaceutical, laboratory, and biotech applications.",
+    "Explore how 100Freeze equipment solves production challenges across food processing, pharmaceutical, laboratory, and biotech applications.",
 };
 
 const applications = [

@@ -5,6 +5,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/oem" },
   title: "OEM & Customization",
   description:
     "Custom-engineered freeze dryers, ULT freezers, and environmental chambers with your choice of Danfoss, Secop, Embraco, Copeland, and other international compressor brands. Full OEM service from design to delivery.",
@@ -16,7 +17,7 @@ const compressorBrands = [
     logo: "🇩🇰",
     country: "Denmark",
     description:
-      "Global leader in refrigeration compressors. Danfoss Optyma and Maneurop reciprocating compressors offer industry-leading reliability with worldwide service network coverage. Standard on all CryoMax freeze dryer products.",
+      "Global leader in refrigeration compressors. Danfoss Optyma and Maneurop reciprocating compressors offer industry-leading reliability with worldwide service network coverage. Standard on all 100Freeze freeze dryer products.",
     models: ["Optyma Plus", "Maneurop MT/MTZ", "Danfoss Scroll"],
     bestFor: "Freeze Dryers, Medium-Low Temp Applications",
   },
@@ -112,7 +113,7 @@ export default function OEMPage() {
             OEM &amp; Customization
           </h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-[64ch] leading-relaxed">
-            Every CryoMax system can be custom-engineered to your exact specifications.
+            Every 100Freeze system can be custom-engineered to your exact specifications.
             Choose your compressor brand, control system, compliance certifications, and branding.
             We deliver turn-key OEM solutions from design to commissioning.
           </p>
@@ -163,7 +164,7 @@ export default function OEMPage() {
             International Compressor Brands
           </h2>
           <p className="text-muted-foreground mb-8 max-w-[56ch] leading-relaxed">
-            Every CryoMax system is built on world-class compressor platforms. You specify the brand — we engineer the integration.
+            Every 100Freeze system is built on world-class compressor platforms. You specify the brand — we engineer the integration.
           </p>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">

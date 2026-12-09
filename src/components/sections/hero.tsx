@@ -72,7 +72,7 @@ export function Hero() {
             <div className="relative rounded-2xl overflow-hidden border border-border/30 bg-card/50 aspect-[4/3]">
               <img
                 src="https://picsum.photos/seed/cryogenic-equipment/800/600"
-                alt="CryoMax industrial freeze drying equipment"
+                alt="100Freeze industrial freeze drying equipment"
                 className="w-full h-full object-cover opacity-80"
               />
               <div className="absolute inset-0 bg-gradient-to-tr from-background/60 via-transparent to-transparent" />

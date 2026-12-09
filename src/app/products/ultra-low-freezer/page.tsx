@@ -11,6 +11,7 @@ import { cn } from "@/lib/utils";
 const product = products.find((p) => p.slug === "ultra-low-freezer")!;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/products/ultra-low-freezer" },
   title: "-80 degree C Ultra-Low Temperature Freezer",
   description:
     "Medical and laboratory ultra-low temperature freezers for vaccine storage, biological sample preservation, and pharmaceutical cold chain. Cascade refrigeration with CO2 backup.",

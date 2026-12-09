@@ -11,6 +11,7 @@ import { cn } from "@/lib/utils";
 const product = products.find((p) => p.slug === "humidity-chamber")!;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/products/humidity-chamber" },
   title: "Constant Temperature & Humidity Chamber",
   description:
     "Environmental test chambers for pharmaceutical stability testing, electronic component reliability, and material aging studies. ICH, IEC, and ASTM compliant.",

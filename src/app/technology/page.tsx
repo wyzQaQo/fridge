@@ -3,8 +3,9 @@ import Link from "next/link";
 import { ArrowRight, Wrench, Gauge, Fan, Cpu, Shield } from "@phosphor-icons/react/dist/ssr";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/technology" },
   title: "Technology",
-  description: "Explore the engineering components behind CryoMax industrial equipment: Danfoss compressors, Emerson refrigeration, PLC control, and vacuum systems.",
+  description: "Explore the engineering components behind 100Freeze industrial equipment: Danfoss compressors, Emerson refrigeration, PLC control, and vacuum systems.",
 };
 
 const technologies = [
@@ -12,7 +13,7 @@ const technologies = [
     icon: Wrench,
     title: "Compressor Systems",
     description:
-      "Danfoss and Emerson compressors form the heart of every CryoMax system. We select and configure compressor platforms based on your specific temperature range, capacity, and duty cycle requirements.",
+      "Danfoss and Emerson compressors form the heart of every 100Freeze system. We select and configure compressor platforms based on your specific temperature range, capacity, and duty cycle requirements.",
     specs: ["Danfoss Optyma/ Maneurop", "Emerson Copeland Scroll", "Cascade configuration for ULT", "Global service network"],
     href: "/technology/compressor-brands",
   },
@@ -44,7 +45,7 @@ const technologies = [
     icon: Shield,
     title: "Compliance & Certification",
     description:
-      "Every CryoMax system can be configured to meet regional and industry-specific compliance requirements with full documentation packages.",
+      "Every 100Freeze system can be configured to meet regional and industry-specific compliance requirements with full documentation packages.",
     specs: ["CE (EU)", "FDA 21 CFR Part 11", "UL (North America)", "ISO 9001 / ISO 13485"],
     href: "/technology/compliance",
   },
@@ -59,7 +60,7 @@ export default function TechnologyPage() {
             Technology
           </h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-[64ch] leading-relaxed">
-            Every CryoMax system is built on proven component platforms from world-class manufacturers.
+            Every 100Freeze system is built on proven component platforms from world-class manufacturers.
             Our technology pages provide the engineering detail that your technical team needs to evaluate
             and specify equipment.
           </p>

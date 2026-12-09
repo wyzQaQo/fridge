@@ -4,6 +4,7 @@ import Link from "next/link";
 import { catalogPages } from "@/data/catalog-pages";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/catalog" },
   title: "Product Catalog — Arsenbo 2026",
   description:
     "Browse the complete Arsenbo 2026 product catalog featuring freeze dryers, ultra-low temperature freezers, and environmental test chambers. 53-page comprehensive equipment guide.",

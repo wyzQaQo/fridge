@@ -5,6 +5,7 @@ import { Card } from "@/components/ui/card";
 import { products } from "@/data/products";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/products" },
   title: "Products",
   description:
     "Commercial freeze dryers, ultra-low temperature freezers, and environmental test chambers for industrial applications.",

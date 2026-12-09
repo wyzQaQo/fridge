@@ -26,7 +26,7 @@ export const products: Product[] = [
     name: "Commercial Freeze Dryer",
     subtitle: "Industrial Lyophilization Systems for Food & Pharmaceutical Production",
     description:
-      "CryoMax industrial freeze dryers deliver precision lyophilization for large-scale food processing, pet treat manufacturing, coffee production, and pharmaceutical applications. Engineered with Danfoss and Emerson compressor systems for reliable 24/7 operation.",
+      "100Freeze industrial freeze dryers deliver precision lyophilization for large-scale food processing, pet treat manufacturing, coffee production, and pharmaceutical applications. Engineered with Danfoss and Emerson compressor systems for reliable 24/7 operation.",
     heroImage: "https://picsum.photos/seed/freeze-dryer-industrial/1200/600",
     specs: [
       { label: "Shelf Area", value: "1 - 50 m2" },
@@ -79,7 +79,7 @@ export const products: Product[] = [
       },
       {
         q: "Are your freeze dryers CE and FDA compliant?",
-        a: "Yes. All CryoMax freeze dryers are CE certified, and we offer FDA 21 CFR Part 11 compliant control systems for pharmaceutical applications.",
+        a: "Yes. All 100Freeze freeze dryers are CE certified, and we offer FDA 21 CFR Part 11 compliant control systems for pharmaceutical applications.",
       },
     ],
   },
@@ -88,7 +88,7 @@ export const products: Product[] = [
     name: "-80 degree C Ultra-Low Temperature Freezer",
     subtitle: "Medical & Laboratory Deep Freezing Equipment",
     description:
-      "CryoMax ultra-low temperature freezers provide reliable -80 degree C storage for biological samples, vaccines, enzymes, and pharmaceutical products. Available in upright and chest configurations with advanced cascade refrigeration technology.",
+      "100Freeze ultra-low temperature freezers provide reliable -80 degree C storage for biological samples, vaccines, enzymes, and pharmaceutical products. Available in upright and chest configurations with advanced cascade refrigeration technology.",
     heroImage: "https://picsum.photos/seed/ultra-low-freezer-lab/1200/600",
     specs: [
       { label: "Temperature Range", value: "-40 degree C to -86 degree C" },
@@ -146,7 +146,7 @@ export const products: Product[] = [
     name: "Constant Temperature & Humidity Chamber",
     subtitle: "Environmental Test Chambers for Stability & Reliability Testing",
     description:
-      "CryoMax environmental test chambers deliver precise temperature and humidity control for pharmaceutical stability testing, electronic component reliability, and material aging studies. Programmable multi-step profiles with data logging.",
+      "100Freeze environmental test chambers deliver precise temperature and humidity control for pharmaceutical stability testing, electronic component reliability, and material aging studies. Programmable multi-step profiles with data logging.",
     heroImage: "https://picsum.photos/seed/humidity-chamber-lab/1200/600",
     specs: [
       { label: "Temperature Range", value: "-40 degree C to +150 degree C" },
