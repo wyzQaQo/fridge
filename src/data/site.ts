@@ -1,9 +1,9 @@
 export const SITE = {
-  name: "CryoMax Industrial",
+  name: "100Freeze",
   tagline: "Precision Refrigeration & Environmental Control",
   description:
-    "CryoMax Industrial designs and manufactures commercial freeze dryers, ultra-low temperature freezers, and environmental test chambers for food processing, pharmaceutical, and laboratory applications worldwide.",
-  url: "https://cryomax-industrial.com",
+    "100Freeze designs and manufactures commercial freeze dryers, ultra-low temperature freezers, and environmental test chambers for food processing, pharmaceutical, and laboratory applications worldwide.",
+  url: "https://100freeze.com",
   ogImage: "/og-image.jpg",
   founded: 2008,
   stats: {
@@ -14,14 +14,14 @@ export const SITE = {
     certifications: ["ISO 9001", "ISO 13485", "CE", "FDA", "UL", "RoHS"],
   },
   contact: {
-    email: "inquiry@cryomax-industrial.com",
+    email: "inquiry@100freeze.com",
     phone: "+86-21-5888-6000",
     whatsapp: "+8613812345678",
     address: "No. 888, Keji Road, Zhangjiang Hi-Tech Park, Shanghai 201203, China",
   },
   social: {
-    linkedin: "https://linkedin.com/company/cryomax-industrial",
-    youtube: "https://youtube.com/@cryomax-industrial",
+    linkedin: "https://linkedin.com/company/100freeze",
+    youtube: "https://youtube.com/@100freeze",
   },
 } as const;
 

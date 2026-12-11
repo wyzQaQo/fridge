@@ -3,8 +3,9 @@ import Link from "next/link";
 import { FileText, Download, BookOpen } from "@phosphor-icons/react/dist/ssr";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/resources" },
   title: "Resources",
-  description: "Download product catalogs, datasheets, buying guides, and technical documentation for CryoMax industrial equipment.",
+  description: "Download product catalogs, datasheets, buying guides, and technical documentation for 100Freeze industrial equipment.",
 };
 
 const resources = [
@@ -43,7 +44,7 @@ export default function ResourcesPage() {
             Resources
           </h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-[64ch] leading-relaxed">
-            Technical documentation, buying guides, and product catalogs to help you evaluate and specify CryoMax equipment.
+            Technical documentation, buying guides, and product catalogs to help you evaluate and specify 100Freeze equipment.
           </p>
         </div>
 

@@ -42,7 +42,7 @@ export function TechnologyHighlights() {
               Engineering Excellence
             </h2>
             <p className="mt-3 text-muted-foreground max-w-[56ch] leading-relaxed">
-              Every CryoMax system is built on proven component platforms from world-class
+              Every 100Freeze system is built on proven component platforms from world-class
               manufacturers. Our technology pages give your engineering team the detail they need.
             </p>
           </div>

@@ -11,6 +11,7 @@ import { cn } from "@/lib/utils";
 const product = products.find((p) => p.slug === "freeze-dryer")!;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/products/freeze-dryer" },
   title: "Commercial Freeze Dryer",
   description:
     "Industrial freeze drying systems for food, pet treat, and pharmaceutical production. Danfoss/Emerson compressors, PLC control, CE/FDA certified.",

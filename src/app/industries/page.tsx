@@ -13,8 +13,9 @@ const industryIcons: Record<string, React.ComponentType<{ className?: string; we
 };
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/industries" },
   title: "Industries",
-  description: "CryoMax equipment serves food processing, pharmaceutical, laboratory research, and biotechnology industries in 64 countries worldwide.",
+  description: "100Freeze equipment serves food processing, pharmaceutical, laboratory research, and biotechnology industries in 64 countries worldwide.",
 };
 
 export default function IndustriesPage() {

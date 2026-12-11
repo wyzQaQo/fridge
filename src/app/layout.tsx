@@ -6,11 +6,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "CryoMax Industrial - Commercial Freeze Dryers & Ultra-Low Temperature Equipment",
-    template: "%s | CryoMax Industrial",
+    default: "100Freeze - Commercial Freeze Dryers & Ultra-Low Temperature Equipment",
+    template: "%s | 100Freeze",
   },
   description:
-    "CryoMax Industrial manufactures commercial freeze dryers, -80 degree C ultra-low temperature freezers, and environmental test chambers for food, pharmaceutical, and laboratory applications worldwide.",
+    "100Freeze manufactures commercial freeze dryers, -80 degree C ultra-low temperature freezers, and environmental test chambers for food, pharmaceutical, and laboratory applications worldwide.",
   keywords: [
     "commercial freeze dryer",
     "industrial freeze dryer",
@@ -20,11 +20,12 @@ export const metadata: Metadata = {
     "environmental test chamber",
     "food freeze drying equipment",
   ],
-  metadataBase: new URL("https://cryomax-industrial.com"),
+  metadataBase: new URL("https://100freeze.com"),
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    siteName: "CryoMax Industrial",
-    title: "CryoMax Industrial - Precision Refrigeration Equipment",
+    siteName: "100Freeze",
+    title: "100Freeze - Precision Refrigeration Equipment",
     description:
       "Commercial freeze dryers, ultra-low temperature freezers, and environmental test chambers for global industrial applications.",
   },

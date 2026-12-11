@@ -29,7 +29,7 @@ export function RFQCTA() {
                 <Link href="/quote" className={cn(buttonVariants({ variant: "default", size: "lg" }), "rounded-md gap-2")}>
                   Request a Quote <ArrowRight weight="bold" className="h-4 w-4" />
                 </Link>
-                <a href="mailto:inquiry@cryomax-industrial.com" className={cn(buttonVariants({ variant: "outline", size: "lg" }), "rounded-md gap-2")}>
+                <a href="mailto:inquiry@100freeze.com" className={cn(buttonVariants({ variant: "outline", size: "lg" }), "rounded-md gap-2")}>
                   <Envelope weight="bold" className="h-4 w-4" /> Email Inquiry
                 </a>
               </div>

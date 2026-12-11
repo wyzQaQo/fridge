@@ -3,8 +3,9 @@ import { Envelope, Phone, MapPin, Clock } from "@phosphor-icons/react/dist/ssr";
 import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact",
-  description: "Get in touch with CryoMax Industrial for product inquiries, technical support, and partnership opportunities.",
+  description: "Get in touch with 100Freeze for product inquiries, technical support, and partnership opportunities.",
 };
 
 export default function ContactPage() {

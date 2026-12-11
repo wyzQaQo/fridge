@@ -12,6 +12,7 @@ import {
 } from "@/components/ui/select";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/quote" },
   title: "Request a Quote",
   description:
     "Submit your equipment requirements and our engineering team will provide a customized proposal within 24 hours.",
@@ -124,7 +125,7 @@ export default function QuotePage() {
             {/* Attachment hint */}
             <p className="text-xs text-muted-foreground">
               You can also email specifications, drawings, or RFQ documents directly to
-              inquiry@cryomax-industrial.com
+              inquiry@100freeze.com
             </p>
 
             <Button type="submit" size="lg" className="w-full rounded-md">
