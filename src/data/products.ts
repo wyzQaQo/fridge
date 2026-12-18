@@ -14,6 +14,8 @@ export interface Product {
   subtitle: string;
   description: string;
   heroImage: string;
+  /** Honest labelling: values below are category-typical ranges until model-level datasheets ship. */
+  specNote: string;
   specs: ProductSpec[];
   features: ProductFeature[];
   applications: string[];
@@ -27,7 +29,8 @@ export const products: Product[] = [
     subtitle: "Industrial Lyophilization Systems for Food & Pharmaceutical Production",
     description:
       "100Freeze industrial freeze dryers deliver precision lyophilization for large-scale food processing, pet treat manufacturing, coffee production, and pharmaceutical applications. Engineered with Danfoss and Emerson compressor systems for reliable 24/7 operation.",
-    heroImage: "https://picsum.photos/seed/freeze-dryer-industrial/1200/600",
+    heroImage: "/images/freeze-dryer.svg",
+  specNote: "Category-typical ranges across our freeze dryer family. Model-level datasheet (shelf area, chamber volume, power, refrigerant charge) available on request.",
     specs: [
       { label: "Shelf Area", value: "1 - 50 m2" },
       { label: "Shelf Temperature", value: "-55 degree C to +70 degree C" },
@@ -89,7 +92,8 @@ export const products: Product[] = [
     subtitle: "Medical & Laboratory Deep Freezing Equipment",
     description:
       "100Freeze ultra-low temperature freezers provide reliable -80 degree C storage for biological samples, vaccines, enzymes, and pharmaceutical products. Available in upright and chest configurations with advanced cascade refrigeration technology.",
-    heroImage: "https://picsum.photos/seed/ultra-low-freezer-lab/1200/600",
+    heroImage: "/images/ultra-low-freezer.svg",
+  specNote: "Category-typical ranges across our ULT freezer family. Model-level datasheet (volume, pull-down time, power, alarm spec) available on request.",
     specs: [
       { label: "Temperature Range", value: "-40 degree C to -86 degree C" },
       { label: "Capacity", value: "100L - 830L" },
@@ -147,7 +151,8 @@ export const products: Product[] = [
     subtitle: "Environmental Test Chambers for Stability & Reliability Testing",
     description:
       "100Freeze environmental test chambers deliver precise temperature and humidity control for pharmaceutical stability testing, electronic component reliability, and material aging studies. Programmable multi-step profiles with data logging.",
-    heroImage: "https://picsum.photos/seed/humidity-chamber-lab/1200/600",
+    heroImage: "/images/humidity-chamber.svg",
+  specNote: "Category-typical ranges across our chamber family. Model-level datasheet (working volume, profile, power, noise) available on request.",
     specs: [
       { label: "Temperature Range", value: "-40 degree C to +150 degree C" },
       { label: "Humidity Range", value: "20 percent to 98 percent RH" },

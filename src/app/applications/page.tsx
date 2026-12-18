@@ -22,7 +22,7 @@ const applications = [
     title: "Pet Food Freeze Drying",
     description:
       "High-capacity lyophilization for premium pet treat manufacturing. Consistent batch quality with programmable recipes for different protein types and moisture targets.",
-    image: "https://picsum.photos/seed/pet-food-freeze-drying/800/500",
+    image: "/images/freeze-dryer.svg",
     product: "freeze-dryer",
     href: "/applications/pet-food-freeze-drying",
   },
@@ -30,7 +30,7 @@ const applications = [
     title: "Coffee Lyophilization",
     description:
       "Preserve volatile aromatic compounds with precision freeze drying cycles. Large-batch capacity for commercial coffee brands producing instant and specialty freeze-dried coffee.",
-    image: "https://picsum.photos/seed/coffee-freeze-drying/800/500",
+    image: "/images/freeze-dryer.svg",
     product: "freeze-dryer",
     href: "/applications/coffee-lyophilization",
   },
@@ -38,7 +38,7 @@ const applications = [
     title: "Vaccine Cold Storage",
     description:
       "Ultra-low temperature storage at -86 degree C for vaccine distribution and long-term preservation. Cascade refrigeration with CO2 backup and remote monitoring.",
-    image: "https://picsum.photos/seed/vaccine-cold-storage/800/500",
+    image: "/images/ultra-low-freezer.svg",
     product: "ultra-low-freezer",
     href: "/applications/vaccine-storage",
   },
@@ -46,7 +46,7 @@ const applications = [
     title: "Biological Sample Preservation",
     description:
       "Stable -80 degree C storage for cell lines, tissue samples, enzymes, and biological reagents. Validated temperature uniformity across all shelf positions.",
-    image: "https://picsum.photos/seed/biological-sample-storage/800/500",
+    image: "/images/ultra-low-freezer.svg",
     product: "ultra-low-freezer",
     href: "/applications/biological-sample-storage",
   },
@@ -54,7 +54,7 @@ const applications = [
     title: "Pharmaceutical Stability Testing",
     description:
       "ICH-compliant stability chambers for drug product shelf-life studies. Precision temperature and humidity control with full data logging and 21 CFR Part 11 compliance.",
-    image: "https://picsum.photos/seed/pharma-stability-testing/800/500",
+    image: "/images/humidity-chamber.svg",
     product: "humidity-chamber",
     href: "/applications/pharma-stability-testing",
   },
@@ -62,7 +62,7 @@ const applications = [
     title: "Electronic Component Reliability",
     description:
       "Environmental stress testing for electronic components and assemblies. Multi-step thermal cycling and humidity profiles per JEDEC and IEC standards.",
-    image: "https://picsum.photos/seed/electronic-reliability-test/800/500",
+    image: "/images/humidity-chamber.svg",
     product: "humidity-chamber",
     href: "/applications/electronic-reliability",
   },

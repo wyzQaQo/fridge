@@ -1,0 +1,26 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600' role='img' aria-label='Laboratory'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0' stop-color='#f1f5f9'/>
+      <stop offset='1' stop-color='#e2e8f0'/>
+    </linearGradient>
+  </defs>
+  <rect width='800' height='600' fill='url(#bg)'/>
+  <g fill='none' stroke='#475569' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'>
+    <rect x='240' y='180' width='320' height='200' rx='10'/>
+    <path d='M300 380 L300 300'/>
+    <path d='M320 380 L320 300'/>
+    <path d='M280 300 L340 300'/>
+    <path d='M500 380 L500 300'/>
+    <circle cx='500' cy='290' r='16'/>
+    <line x1='360' y1='380' x2='360' y2='300'/>
+    <line x1='400' y1='380' x2='400' y2='300'/>
+    <line x1='440' y1='380' x2='440' y2='300'/>
+    <rect x='340' y='250' width='120' height='50' rx='8'/>
+    <line x1='240' y1='380' x2='560' y2='380'/>
+    <line x1='300' y1='380' x2='300' y2='430'/>
+    <line x1='500' y1='380' x2='500' y2='430'/>
+  </g>
+  <text x='400' y='560' text-anchor='middle' font-family='system-ui,sans-serif' font-size='22' fill='#64748b' font-weight='600'>Laboratory &amp; Testing</text>
+  <text x='400' y='46' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' fill='#94a3b8' font-weight='500'>100Freeze</text>
+</svg>

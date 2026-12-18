@@ -92,6 +92,9 @@ export default function FreezeDryerPage() {
               </div>
             ))}
           </div>
+          <p className="mt-4 text-sm text-muted-foreground/90 leading-relaxed max-w-[72ch]">
+            {product.specNote}
+          </p>
         </section>
 
         {/* Applications */}

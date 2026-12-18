@@ -1,0 +1,22 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600' role='img' aria-label='100Freeze equipment'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0' stop-color='#f1f5f9'/>
+      <stop offset='1' stop-color='#e2e8f0'/>
+    </linearGradient>
+  </defs>
+  <rect width='800' height='600' fill='url(#bg)'/>
+  <g fill='none' stroke='#475569' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'>
+    <rect x='260' y='140' width='280' height='300' rx='16'/>
+    <rect x='285' y='165' width='230' height='250' rx='10'/>
+    <line x1='285' y1='250' x2='515' y2='250'/>
+    <line x1='285' y1='335' x2='515' y2='335'/>
+    <circle cx='400' cy='205' r='18'/>
+    <rect x='340' y='380' width='120' height='26' rx='6'/>
+    <line x1='260' y1='440' x2='540' y2='440'/>
+    <line x1='330' y1='440' x2='330' y2='480'/>
+    <line x1='470' y1='440' x2='470' y2='480'/>
+  </g>
+  <text x='400' y='560' text-anchor='middle' font-family='system-ui,sans-serif' font-size='22' fill='#64748b' font-weight='600'>100Freeze Equipment</text>
+  <text x='400' y='46' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' fill='#94a3b8' font-weight='500'>100Freeze</text>
+</svg>

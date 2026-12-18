@@ -1,0 +1,22 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600' role='img' aria-label='Ultra-low freezer diagram'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0' stop-color='#f1f5f9'/>
+      <stop offset='1' stop-color='#e2e8f0'/>
+    </linearGradient>
+  </defs>
+  <rect width='800' height='600' fill='url(#bg)'/>
+  <g fill='none' stroke='#475569' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'>
+    <rect x='270' y='110' width='260' height='380' rx='16'/>
+    <rect x='290' y='130' width='220' height='340' rx='10'/>
+    <line x1='290' y1='240' x2='510' y2='240'/>
+    <line x1='290' y1='360' x2='510' y2='360'/>
+    <line x1='530' y1='160' x2='530' y2='260'/>
+    <rect x='300' y='400' width='80' height='24' rx='6'/>
+    <circle cx='490' cy='180' r='6'/>
+    <rect x='240' y='160' width='30' height='220' rx='10'/>
+    <line x1='270' y1='490' x2='530' y2='490'/>
+  </g>
+  <text x='400' y='560' text-anchor='middle' font-family='system-ui,sans-serif' font-size='22' fill='#64748b' font-weight='600'>-80°C Ultra-Low Freezer</text>
+  <text x='400' y='46' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' fill='#94a3b8' font-weight='500'>100Freeze</text>
+</svg>

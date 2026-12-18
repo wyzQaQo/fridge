@@ -9,7 +9,7 @@ const cases = [
     scale: "500 kg/batch freeze drying system",
     description:
       "Complete turnkey lyophilization line for a premium pet food manufacturer in California. Integrated with existing packaging and QA systems.",
-    image: "https://picsum.photos/seed/pet-food-factory/600/400",
+    image: "/images/freeze-dryer.svg",
   },
   {
     country: "Germany",
@@ -17,7 +17,7 @@ const cases = [
     scale: "12x humidity chamber installation",
     description:
       "ICH-compliant stability testing chambers for a leading European pharmaceutical CDMO. Validated per GMP with full documentation package.",
-    image: "https://picsum.photos/seed/pharma-stability-lab/600/400",
+    image: "/images/humidity-chamber.svg",
   },
   {
     country: "Saudi Arabia",
@@ -25,7 +25,7 @@ const cases = [
     scale: "24x -86 degree C ULT freezers",
     description:
       "National vaccine storage facility equipped with cascade refrigeration systems, CO2 backup, and centralized monitoring across all units.",
-    image: "https://picsum.photos/seed/vaccine-storage-facility/600/400",
+    image: "/images/ultra-low-freezer.svg",
   },
 ];
 

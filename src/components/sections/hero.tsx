@@ -71,7 +71,7 @@ export function Hero() {
           <div className="relative hidden lg:block">
             <div className="relative rounded-2xl overflow-hidden border border-border/30 bg-card/50 aspect-[4/3]">
               <img
-                src="https://picsum.photos/seed/cryogenic-equipment/800/600"
+                src="/images/equipment.svg"
                 alt="100Freeze industrial freeze drying equipment"
                 className="w-full h-full object-cover opacity-80"
               />
