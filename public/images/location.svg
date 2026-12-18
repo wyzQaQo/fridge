@@ -1,0 +1,15 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600' role='img' aria-label='Location diagram'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0' stop-color='#f1f5f9'/>
+      <stop offset='1' stop-color='#e2e8f0'/>
+    </linearGradient>
+  </defs>
+  <rect width='800' height='600' fill='url(#bg)'/>
+  <g fill='none' stroke='#475569' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'>
+    <path d='M400 150 C 330 150 280 205 280 270 C 280 360 400 460 400 460 C 400 460 520 360 520 270 C 520 205 470 150 400 150 Z'/>
+    <circle cx='400' cy='270' r='42'/>
+  </g>
+  <text x='400' y='560' text-anchor='middle' font-family='system-ui,sans-serif' font-size='22' fill='#64748b' font-weight='600'>Shanghai, China</text>
+  <text x='400' y='46' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' fill='#94a3b8' font-weight='500'>100Freeze</text>
+</svg>

@@ -42,7 +42,7 @@ export function WhyChooseUs() {
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden border border-border/30 aspect-[4/3]">
               <img
-                src="https://picsum.photos/seed/factory-production-line/800/600"
+                src="/images/factory.svg"
                 alt="100Freeze factory production line"
                 className="w-full h-full object-cover opacity-70"
               />

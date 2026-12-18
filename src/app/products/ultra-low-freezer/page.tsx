@@ -78,6 +78,9 @@ export default function UltraLowFreezerPage() {
               </div>
             ))}
           </div>
+          <p className="mt-4 text-sm text-muted-foreground/90 leading-relaxed max-w-[72ch]">
+            {product.specNote}
+          </p>
         </section>
 
         <section className="mb-16 lg:mb-24">

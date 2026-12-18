@@ -5,9 +5,9 @@ import { catalogPages } from "@/data/catalog-pages";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/catalog" },
-  title: "Product Catalog — Arsenbo 2026",
+  title: "Product Catalog",
   description:
-    "Browse the complete Arsenbo 2026 product catalog featuring freeze dryers, ultra-low temperature freezers, and environmental test chambers. 53-page comprehensive equipment guide.",
+    "100Freeze product families — commercial freeze dryers, -80°C ultra-low temperature freezers, and constant temperature & humidity chambers. Model-level datasheets available on request. Includes a supplier reference gallery for commercial refrigeration equipment.",
 };
 
 export default function CatalogPage() {
@@ -24,13 +24,14 @@ export default function CatalogPage() {
               <h1 className="text-4xl lg:text-5xl font-bold tracking-tighter text-foreground">
                 Product Catalog 2026
               </h1>
-              <p className="text-sm text-primary font-medium mt-1">Arsenbo Equipment Line</p>
+              <p className="text-sm text-primary font-medium mt-1">100Freeze Equipment Families</p>
             </div>
           </div>
           <p className="text-lg text-muted-foreground max-w-[64ch] leading-relaxed mt-4">
-            Browse our complete product catalog with detailed specifications, application guides,
-            and technical diagrams. All equipment is available for OEM customization with your choice
-            of international compressor brands and control systems.
+            100Freeze designs and manufactures commercial freeze dryers, ultra-low temperature
+            freezers, and constant temperature &amp; humidity chambers for food processing,
+            pharmaceutical, and laboratory applications. Model-level datasheets with full
+            specifications are available on request.
           </p>
 
           {/* Quick Links */}
@@ -50,7 +51,19 @@ export default function CatalogPage() {
           </div>
         </div>
 
-        {/* Catalog Gallery */}
+        {/* Catalog Gallery — supplier reference (commercial refrigeration) */}
+        <div className="mb-8">
+          <h2 className="text-2xl font-bold tracking-tighter text-foreground">
+            Supplier Reference — Commercial Refrigeration
+          </h2>
+          <p className="mt-2 text-sm text-muted-foreground max-w-[72ch] leading-relaxed">
+            The gallery below is a 2026 supplier catalog covering commercial display refrigeration
+            (display fridges, open chillers, island freezers, worktop coolers, wine and cigar
+            coolers, cake showcases). It is shown as a reference for OEM and refrigeration-line
+            customers. It does not represent 100Freeze freeze dryer, ultra-low freezer, or
+            environmental chamber products — see the product families above.
+          </p>
+        </div>
         <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 lg:gap-6 space-y-4 lg:space-y-6">
           {catalogPages.map((page) => {
             const img = page.images[0];

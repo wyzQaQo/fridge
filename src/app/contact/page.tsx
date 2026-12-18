@@ -71,7 +71,7 @@ export default function ContactPage() {
           {/* Right: Map Placeholder */}
           <div className="relative rounded-2xl overflow-hidden border border-border/30 aspect-[4/3] bg-card/30">
             <img
-              src="https://picsum.photos/seed/shanghai-map/800/600"
+              src="/images/location.svg"
               alt="Shanghai headquarters location"
               className="w-full h-full object-cover opacity-50"
             />

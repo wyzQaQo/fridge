@@ -68,6 +68,10 @@ export default function ProductsPage() {
                   ))}
                 </div>
 
+                <p className="mt-3 text-xs text-muted-foreground/90 leading-relaxed">
+                  {product.specNote}
+                </p>
+
                 <div className="mt-6 flex flex-wrap gap-3">
                   <Link
                     href={`/products/${product.slug}`}
