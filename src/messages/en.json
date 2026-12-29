@@ -1,0 +1,891 @@
+{
+  "locale": "en",
+  "meta": {
+    "home": {
+      "title": "100Freeze | Industrial Freeze Dryers & -86°C Chambers",
+      "description": "Industrial freeze dryers, -86°C ULT freezers, humidity chambers, and cascade bioprocessing & EV battery thermal-shock chambers with global FAT."
+    },
+    "products": {
+      "title": "Industrial Refrigeration & Cryo Equipment | 100Freeze",
+      "description": "Compare 100Freeze freeze dryers, -86°C ULT freezers, stability humidity chambers, and cascade EV battery & bioprocessing thermal-shock chambers."
+    },
+    "freezeDryer": {
+      "title": "Commercial Freeze Dryers & Lyophilizers | 100Freeze",
+      "description": "Industrial vacuum freeze dryers (1 to 50 m2 shelf area) with Danfoss/Bitzer compressors and Siemens PLC control for food, pet treat, and pharma production."
+    },
+    "ultraLowFreezer": {
+      "title": "-86°C Ultra-Low Temperature Freezers | 100Freeze",
+      "description": "Cascade -40°C to -86°C laboratory ultra-low temperature freezers (100 to 830 L) with VIP insulation, RS485 logging, and optional CO2/LN2 backup."
+    },
+    "humidityChamber": {
+      "title": "Constant Temperature & Humidity Chambers | 100Freeze",
+      "description": "Programmable environmental test chambers (-40°C to +150°C, 20-98% RH) with low-GWP R449A refrigerant for ICH stability and IEC 60068 reliability testing."
+    },
+    "thermalShockChamber": {
+      "title": "-86°C Bioprocess & EV Thermal-Shock Chambers | 100Freeze",
+      "description": "Cascade -86°C bioprocessing freeze-thaw and EV battery thermal-shock chambers (250 to 1,000 L) with H2/CO interlocks, blast ports, and UN 38.3."
+    },
+    "applications": {
+      "title": "Cryogenic & Thermal Testing Applications | 100Freeze",
+      "description": "Real engineering configurations for bioprocess freeze-thaw, EV battery thermal shock, food lyophilization, vaccine storage, and ICH stability testing."
+    },
+    "industries": {
+      "title": "Industries Served | Biopharma, EV & Food | 100Freeze",
+      "description": "Specialized refrigeration and thermal-shock equipment for bioprocessing, EV battery testing, pharmaceutical stability labs, and commercial food processing."
+    },
+    "technology": {
+      "title": "Cascade Refrigeration & PLC Technology | 100Freeze",
+      "description": "Engineering overview of Bitzer/Danfoss cascade compressors, dry vacuum pumps, Siemens PLC/OPC UA controls, low-GWP circuits, and EV interlocks."
+    },
+    "oem": {
+      "title": "OEM Custom Refrigeration & Chamber Builds | 100Freeze",
+      "description": "Build-to-spec freeze dryers, -86°C chambers, and thermal-shock systems with Bitzer, Danfoss, Secop, or Copeland compressors and full FAT testing."
+    },
+    "resources": {
+      "title": "Selection Guides & Technical Resources | 100Freeze",
+      "description": "Engineering sizing guides, thermal-shock selection matrices, F-Gas refrigerant compliance references, and model datasheet requests for 100Freeze equipment."
+    },
+    "catalog": {
+      "title": "Product Catalog & Reference Gallery | 100Freeze",
+      "description": "Overview of 100Freeze cryogenic and lyophilization product families plus an honestly labeled commercial display refrigeration supplier reference gallery."
+    },
+    "quote": {
+      "title": "Request an Engineering Quote (RFQ) | 100Freeze",
+      "description": "Submit your temperature range, payload, chamber volume, and compliance specs to receive a tailored 100Freeze engineering proposal within 24 business hours."
+    },
+    "contact": {
+      "title": "Contact Engineering & Export Sales | 100Freeze",
+      "description": "Reach 100Freeze engineering and global export sales via sales@100freeze.com or WhatsApp +1 (786) 408-2951 for datasheets, FAT schedules, and OEM inquiries."
+    }
+  },
+  "nav": {
+    "products": "Products",
+    "thermalShock": "-86°C Thermal Shock",
+    "applications": "Applications",
+    "industries": "Industries",
+    "technology": "Technology",
+    "oem": "OEM",
+    "resources": "Resources",
+    "catalog": "Catalog",
+    "contact": "Contact",
+    "getQuote": "Get Quote",
+    "languageLabel": "Language",
+    "toggleMenu": "Toggle navigation menu"
+  },
+  "quickInquiry": {
+    "triggerLabel": "Quick Inquiry",
+    "triggerAria": "Open quick engineering inquiry panel",
+    "title": "Direct Engineering Desk",
+    "subtitle": "Datasheets, sizing & OEM proposals within 24h",
+    "closeAria": "Close quick inquiry panel",
+    "whatsappTitle": "WhatsApp Engineering",
+    "emailTitle": "Email RFQ Desk",
+    "rfqCta": "Open Full RFQ Form",
+    "directHint": "Send drawings or test profiles directly to sales@100freeze.com"
+  },
+  "footer": {
+    "description": "Industrial lyophilization, -86°C cascade refrigeration, and EV battery & bioprocessing thermal-shock test equipment supplied with full factory acceptance testing.",
+    "columns": {
+      "products": "Equipment",
+      "solutions": "Engineering",
+      "resources": "Documentation",
+      "contact": "Direct Sales"
+    },
+    "links": {
+      "freezeDryer": "Commercial Freeze Dryers",
+      "ultraLowFreezer": "-86°C Ultra-Low Freezers",
+      "humidityChamber": "Temp & Humidity Chambers",
+      "thermalShock": "-86°C Thermal-Shock Chambers",
+      "applications": "Applications",
+      "industries": "Industries Served",
+      "technology": "Refrigeration Technology",
+      "oem": "OEM Customization",
+      "resources": "Selection Guides",
+      "catalog": "Product Catalog",
+      "quote": "Request Quote (RFQ)",
+      "contact": "Contact & Support"
+    },
+    "rights": "All rights reserved.",
+    "directEmailLabel": "Sales Email",
+    "whatsappLabel": "WhatsApp"
+  },
+  "home": {
+    "badge": "INDUSTRIAL CRYOGENIC & THERMAL TEST SYSTEMS",
+    "heroTitleLine1": "Cascade -86°C Thermal-Shock",
+    "heroTitleAccent": "& Industrial Freeze Drying",
+    "heroTitleLine3": "Equipment",
+    "heroSubtitle": "Engineered for bioprocessing freeze-thaw, EV battery thermal-shock qualification, pharmaceutical lyophilization, and commercial food processing. Built on Bitzer, Danfoss, and Secop platforms with Siemens PLC control.",
+    "ctaPrimary": "Request Quote",
+    "ctaSecondary": "Explore -86°C Thermal Shock",
+    "ctaAllProducts": "All Equipment",
+    "heroImageAlt": "100Freeze industrial stainless steel lyophilizer and cascade refrigeration system in production bay",
+    "heroSpecs": [
+      { "label": "Cascade Range", "value": "-86°C to +180°C" },
+      { "label": "Transition", "value": "<= 10 s Shock" },
+      { "label": "Platforms", "value": "Bitzer / Danfoss" }
+    ],
+    "heroPillars": [
+      { "value": "-86°C", "label": "Two-Stage Cascade" },
+      { "value": "4 Lines", "label": "Core Equipment Families" },
+      { "value": "100% FAT", "label": "Pre-Shipment Load Test" }
+    ],
+    "blueOceanBanner": {
+      "badge": "NEW SPECIALIZED LINE",
+      "title": "Cascade -86°C Bioprocessing & EV Battery Thermal-Shock Chambers",
+      "description": "Purpose-built for 2D/3D single-use bioprocess bag freeze-thaw cycles and live-wired EV cell/module thermal shock testing per UN 38.3 and IEC 60068-2-14, complete with explosion relief ports, H2/CO gas interlocks, and -40°C dew-point dry-air purge.",
+      "cta": "View 3 Engineering SKUs",
+      "skus": [
+        { "code": "100F-CTS-250B", "title": "250 L Bioprocess Freeze-Thaw", "spec": "-86°C to +60°C | SUS 316L | 0.5-5 °C/min" },
+        { "code": "100F-EVTS-480", "title": "480 L Dual-Zone EV Cell Shock", "spec": "-75°C / +150°C | <=10 s Transfer | H2/CO Interlock" },
+        { "code": "100F-EVTS-1000", "title": "1,000 L 3-Zone EV Module Shock", "spec": "-86°C Cold Zone | Stationary 250 kg | 4x HV Ports" }
+      ]
+    },
+    "categoriesHeading": "Equipment Families",
+    "categoriesSub": "Four industrial product lines covering vacuum lyophilization, -86°C deep storage, ICH stability chambers, and cascade bioprocessing & EV battery thermal-shock systems.",
+    "viewDetails": "View Technical Specs",
+    "industriesHeading": "Industries & Testing Workflows",
+    "industriesSub": "Engineered configurations matched to thermal load, cleanability, gas-safety interlocks, and regulatory validation requirements.",
+    "exploreIndustry": "Explore Industry Fit",
+    "whyHeading": "Engineering Discipline Over Marketing Claims",
+    "whySub": "We supply documented component bills of materials, transparent category ranges, and pre-shipment Factory Acceptance Testing (FAT) so your engineering team can verify thermal pull-down, uniformity, and alarm interlocks before dispatch.",
+    "whyImageAlt": "Industrial stainless steel refrigeration equipment manufacturing and assembly bay",
+    "whyMetrics": [
+      { "value": "-86°C to +180°C", "label": "Operating Envelope" },
+      { "value": "3-Stage QC", "label": "Helium Leak, Load & FAT" },
+      { "value": "Low-GWP", "label": "R449A / R508B Options" },
+      { "value": "24 Hours", "label": "Engineering RFQ Turnaround" }
+    ],
+    "techHeading": "Core Engineering Platforms",
+    "techSub": "Standardized on globally serviceable compressor, vacuum, and PLC ecosystems so spare parts and local technicians remain accessible worldwide.",
+    "exploreTech": "Full Technology Overview",
+    "techCards": [
+      {
+        "id": "compressors",
+        "title": "Bitzer, Danfoss & Secop Cascade",
+        "description": "Two-stage cascade refrigeration using globally stocked compressors for dependable -86°C holding and fast thermal-shock recovery."
+      },
+      {
+        "id": "safety",
+        "title": "EV Battery Safety Interlocks",
+        "description": "Top blast-relief ports, H2/CO/VOC gas sniffers, optical flame sensors, automatic N2/CO2 purge ports, and cycler dry-contact trip."
+      },
+      {
+        "id": "plc",
+        "title": "Siemens PLC & OPC UA Logging",
+        "description": "10-inch HMI recipe control with tamper-evident audit trails, PT100 Class A probes, Modbus TCP/OPC UA export, and remote alarm relays."
+      },
+      {
+        "id": "vacuum",
+        "title": "Precision Vacuum & Dew-Point Control",
+        "description": "Rotary vane and dry-screw vacuum pumps (<= 2.7 Pa) for lyophilizers, plus -40°C dew-point dry-air purge on thermal-shock chambers."
+      }
+    ],
+    "deploymentsHeading": "Reference Engineering Configurations",
+    "deploymentsSub": "Representative system builds across bioprocessing, EV battery qualification, pharmaceutical stability, and commercial food freeze drying.",
+    "viewAllApplications": "Explore All Applications",
+    "deployments": [
+      {
+        "region": "DACH / Europe",
+        "project": "EV Module Thermal-Shock Qualification Bay",
+        "scale": "100F-EVTS-1000 | -70°C to +150°C stationary 3-zone",
+        "description": "Configured with four 100 mm high-voltage cycler feed-throughs, H2/CO gas detection, dry-contact cycler emergency trip, and EU F-Gas low-GWP high-stage refrigerant.",
+        "image": "/images/sku-evts-480-battery.webp",
+        "alt": "Industrial thermal shock and environmental test chambers lined up in factory validation bay"
+      },
+      {
+        "region": "North America",
+        "project": "Bioprocess Bulk Drug Freeze-Thaw Suite",
+        "scale": "100F-CTS-250B | SUS 316L electropolished -86°C chamber",
+        "description": "Controlled 0.5 to 5.0 °C/min freeze-thaw profiling for 2D/3D single-use bioprocess bags with multi-point PT100 mapping and OPC UA batch record export.",
+        "image": "/images/pharma-lab.webp",
+        "alt": "Pharmaceutical laboratory clean bench with precision analytical and bioprocessing equipment"
+      },
+      {
+        "region": "Asia-Pacific",
+        "project": "Commercial Food & Pet Treat Lyophilization",
+        "scale": "20 m2 stainless vacuum freeze dryer skid",
+        "description": "Continuous batch freeze drying configured with Danfoss/Bitzer compressor racks, SUS 316L sanitary trays, and PLC recipe management for uniform residual moisture.",
+        "image": "/images/food-processing.webp",
+        "alt": "Industrial stainless steel commercial vacuum freeze dryer chamber for food processing"
+      }
+    ],
+    "rfqHeading": "Discuss Your Thermal Specification With Our Engineers",
+    "rfqSub": "Share your specimen mass, temperature profile, ramp/transition rate, electrical supply, and required safety interlocks. Our engineering desk responds within 24 business hours.",
+    "rfqBtnPrimary": "Submit Technical RFQ",
+    "rfqBtnEmail": "Email sales@100freeze.com",
+    "rfqResourcesTitle": "Engineering Quick Links",
+    "rfqLinks": [
+      { "label": "-86°C Bioprocess & EV Thermal-Shock SKUs", "href": "/products/thermal-shock-chamber" },
+      { "label": "Equipment Selection & Sizing Guides", "href": "/resources" },
+      { "label": "OEM Compressor & Voltage Customization", "href": "/oem" },
+      { "label": "Product Catalog & Reference Gallery", "href": "/catalog" }
+    ]
+  },
+  "productsPage": {
+    "title": "Industrial Refrigeration & Cryogenic Equipment",
+    "subtitle": "Four engineered product lines built to order with documented component specs, selectable international compressor brands, and pre-shipment Factory Acceptance Testing.",
+    "badgeNew": "BLUE-OCEAN SPECIALTY",
+    "viewDetails": "View Full Specs",
+    "requestQuote": "Request Quote",
+    "skuCountLabel": "3 Engineered SKUs Included"
+  },
+  "productDetail": {
+    "badge": "PRODUCT FAMILY",
+    "blueOceanBadge": "SPECIALIZED BLUE-OCEAN LINE",
+    "requestQuote": "Request Engineering Quote",
+    "viewGuides": "Selection Guides",
+    "skusHeading": "Engineered Model Configurations (SKUs)",
+    "skusSub": "Standard baseline configurations ready for factory customization (voltage, condenser cooling, cycler ports, and FAT documentation).",
+    "selectionGuideHeading": "Engineering Selection Guide",
+    "selectionGuideSub": "Match chamber architecture, transition method, and safety package to your test protocol before requesting a quotation.",
+    "keyFeaturesHeading": "Engineering Highlights",
+    "specsHeading": "Technical Specification Ranges",
+    "applicationsHeading": "Target Applications",
+    "faqHeading": "Technical FAQ",
+    "ctaHeading": "Need a Model-Level Datasheet & Thermal Sizing?",
+    "ctaSub": "Send your target load mass, ambient conditions, and test standard to receive a detailed sizing proposal and FAT checklist within 24 hours.",
+    "ctaButton": "Request Quote",
+    "ctaEmail": "Email sales@100freeze.com",
+    "requestSkuQuote": "Quote This Model",
+    "tableHeaders": {
+      "criterion": "Selection Criterion",
+      "cts250": "100F-CTS-250B (Bioprocess)",
+      "evts480": "100F-EVTS-480 (2-Zone EV)",
+      "evts1000": "100F-EVTS-1000 (3-Zone EV)"
+    }
+  },
+  "products": [
+    {
+      "slug": "thermal-shock-chamber",
+      "name": "Cascade -86°C Bioprocessing & EV Battery Thermal-Shock Chambers",
+      "shortName": "-86°C Thermal-Shock Chambers",
+      "subtitle": "Controlled Cryo Freeze-Thaw for Biopharma & Dual/Three-Zone Thermal Shock for EV Cells and Modules",
+      "description": "Purpose-engineered two-stage cascade chambers bridging -86°C bioprocessing freeze-thaw workflows and rapid high/low temperature thermal-shock qualification for lithium-ion EV cells, battery modules, and SiC power electronics. Available in electropolished SUS 316L sanitary builds and safety-interlocked EV testing configurations.",
+      "heroImage": "/images/thermal-shock-chamber.webp",
+      "heroImageAlt": "Industrial cascade -86C thermal shock environmental test chamber for EV battery and bioprocessing qualification",
+      "specNote": "Baseline specifications for the 100F-CTS and 100F-EVTS series. Final power draw, cooling-water flow, and blast-port sizing are confirmed in the project FAT datasheet based on live specimen heat dissipation.",
+      "isBlueOcean": true,
+      "specs": [
+        { "label": "Cold Zone / Low Temp", "value": "Down to -86°C (Cascade)" },
+        { "label": "Hot Zone Range", "value": "+60°C to +180°C" },
+        { "label": "Working Volumes", "value": "250 L / 480 L / 1,000 L" },
+        { "label": "Transition Time", "value": "<= 5 s damper / <= 10 s basket" },
+        { "label": "Temp Recovery", "value": "<= 5 min (per load rating)" },
+        { "label": "Compressors", "value": "Bitzer / Secop / Copeland Cascade" },
+        { "label": "Safety Interlocks", "value": "Blast Port, H2/CO, Flame, N2/CO2" },
+        { "label": "Standards Support", "value": "IEC 60068-2-14, UN 38.3, ICH" }
+      ],
+      "features": [
+        {
+          "title": "Two-Stage Low-GWP Cascade Refrigeration",
+          "description": "High-stage R449A paired with low-stage R508B (or R170 natural option) delivers rapid cold-reservoir recharge and stable -86°C holding under cyclic thermal loads."
+        },
+        {
+          "title": "Dedicated EV Battery Safety Package",
+          "description": "Top-mounted pressure-relief blast port, H2/CO/VOC off-gas sensors, optical flame detection, automatic N2/CO2 purge port, and dry-contact emergency shutdown for external battery cyclers."
+        },
+        {
+          "title": "Stationary Specimen 3-Zone Option for Live Wiring",
+          "description": "The 100F-EVTS-1000 uses pneumatic thermal dampers rather than moving baskets, allowing continuous high-voltage charge/discharge and BMS harnesses during thermal shock."
+        },
+        {
+          "title": "Sanitary SUS 316L & Audit-Ready Logging",
+          "description": "For bioprocessing (100F-CTS-250B), electropolished SUS 316L interiors, controlled 0.5-5.0 °C/min ramps, and Siemens PLC/OPC UA electronic batch logs support customer IQ/OQ and 21 CFR Part 11 workflows."
+        }
+      ],
+      "applications": [
+        "2D/3D Single-Use Bioprocess Bag Freeze-Thaw",
+        "mRNA & mAb Bulk Drug Cryo-Conditioning",
+        "EV Lithium Cell UN 38.3 T2 Thermal Shock",
+        "Live-Wired EV Battery Module Thermal Cycling",
+        "SiC / IGBT Traction Inverter Qualification",
+        "High-Voltage Busbar & TIM Reliability Testing"
+      ],
+      "skus": [
+        {
+          "code": "100F-CTS-250B",
+          "name": "Cascade -86°C Bioprocessing Freeze-Thaw & Cryo-Stability Chamber",
+          "badge": "Bioprocessing / SUS 316L",
+          "image": "/images/sku-cts-250-bioprocess.webp",
+          "imageAlt": "100F-CTS-250B stainless steel -86C cascade bioprocessing freeze-thaw chamber",
+          "summary": "Controlled-rate freeze-thaw and -86°C cryo-stability chamber built for single-use bioprocess bags, cryovials, and bulk biologics with electropolished SUS 316L interior and multi-probe mapping.",
+          "specs": [
+            { "label": "Working Volume", "value": "250 L (SUS 316L, Ra <= 0.4 um)" },
+            { "label": "Temp Range", "value": "-86°C to +60°C" },
+            { "label": "Ramp Rate", "value": "0.5 to 5.0 °C/min programmable" },
+            { "label": "Uniformity / Stability", "value": "+/- 1.5°C at -80°C / +/- 0.5°C" },
+            { "label": "Cascade System", "value": "Bitzer / Secop, R449A + R508B" },
+            { "label": "Controls & Data", "value": "Siemens S7-1200, 10\" HMI, OPC UA" },
+            { "label": "Power Supply", "value": "380-415 V 3Ph 50/60 Hz (~9.5 kW)" },
+            { "label": "Validation Package", "value": "Factory 9-Point FAT & IQ/OQ Docs" }
+          ],
+          "useCases": [
+            "Controlled freezing/thawing of 5 L to 20 L single-use bioprocess bags",
+            "Cold-chain thermal excursion simulation (-80°C to +25°C)",
+            "Cryo-stability conditioning for biologics and cell-therapy raw materials"
+          ]
+        },
+        {
+          "code": "100F-EVTS-480",
+          "name": "Dual-Zone -75°C / +150°C EV Cell & Module Thermal-Shock Chamber",
+          "badge": "2-Zone Basket / EV Battery",
+          "image": "/images/sku-evts-480-battery.webp",
+          "imageAlt": "100F-EVTS-480 dual-zone EV battery cell thermal shock test chamber",
+          "summary": "Pneumatic two-zone elevator thermal-shock chamber engineered for rapid extreme temperature transitions on prismatic, pouch, and cylindrical EV cells and compact BMS assemblies.",
+          "specs": [
+            { "label": "Test Basket Volume", "value": "480 L (80 kg payload capacity)" },
+            { "label": "Exposure Range", "value": "-75°C to +150°C (Cold zone -86°C)" },
+            { "label": "Transfer / Recovery", "value": "<= 10 s transfer / <= 5 min recovery" },
+            { "label": "Safety Package", "value": "Blast Port, H2/CO, Flame, N2 Purge" },
+            { "label": "Access Ports", "value": "2 x 100 mm insulated cable ports" },
+            { "label": "Cascade System", "value": "Bitzer / Copeland semi-hermetic" },
+            { "label": "Power Supply", "value": "380-415 V or 480 V 3Ph (~24 kW)" },
+            { "label": "Test Protocols", "value": "UN 38.3 T2, IEC 60068-2-14 Na" }
+          ],
+          "useCases": [
+            "Rapid thermal-shock qualification of EV cells and cell-to-pack subassemblies",
+            "BMS PCB, contactor, and thermal sensor stress screening",
+            "Packaged battery safety verification prior to third-party lab certification"
+          ]
+        },
+        {
+          "code": "100F-EVTS-1000",
+          "name": "Three-Zone -86°C Stationary EV Module & Power Electronics Thermal-Shock Chamber",
+          "badge": "3-Zone Stationary / Live HV",
+          "image": "/images/sku-evts-1000-walkin.webp",
+          "imageAlt": "100F-EVTS-1000 three-zone stationary walk-in style EV battery module thermal shock chamber",
+          "summary": "Stationary-specimen three-zone thermal-shock chamber eliminating mechanical basket movement so heavy EV battery modules and SiC inverters stay live-wired to external cyclers throughout cycling.",
+          "specs": [
+            { "label": "Test Zone Volume", "value": "1,000 L (250 kg reinforced floor)" },
+            { "label": "Zone Temperatures", "value": "-86°C Cold / Ambient / +180°C Hot" },
+            { "label": "Exposure & Switch", "value": "-70°C to +150°C / <= 5 s dampers" },
+            { "label": "Dew-Point Purge", "value": "Dry-air / N2 purge (-40°C dew point)" },
+            { "label": "HV Utility Ports", "value": "4 x 100 mm cycler & sensor ports" },
+            { "label": "Safety Interlocks", "value": "Multi-gas, HV trip relay, CO2 port" },
+            { "label": "Condenser Cooling", "value": "Water-cooled or remote air-cooled" },
+            { "label": "Power Supply", "value": "380-415 V or 480 V 3Ph (~38 kW)" }
+          ],
+          "useCases": [
+            "Live charge/discharge thermal-shock testing of EV battery modules",
+            "Traction inverter (SiC/IGBT) and onboard charger thermal reliability",
+            "Heavy busbar, coolant manifold, and structural adhesive cryo-cycling"
+          ]
+        }
+      ],
+      "selectionGuide": [
+        {
+          "criterion": "Primary Specimen",
+          "cts250": "Bioprocess bags, vials, bulk biologics",
+          "evts480": "EV cells, BMS boards, small modules",
+          "evts1000": "Live-wired EV modules, traction inverters"
+        },
+        {
+          "criterion": "Thermal Profile",
+          "cts250": "Controlled linear ramp (0.5-5 °C/min)",
+          "evts480": "2-zone pneumatic basket shock (<= 10 s)",
+          "evts1000": "3-zone damper shock (<= 5 s), stationary"
+        },
+        {
+          "criterion": "Payload & Live Cabling",
+          "cts250": "Sanitary trays/shelves, 50 kg load",
+          "evts480": "80 kg moving basket, 2x 100 mm ports",
+          "evts1000": "250 kg static floor, 4x 100 mm HV ports"
+        },
+        {
+          "criterion": "Interior & Hygiene",
+          "cts250": "Electropolished SUS 316L (Ra <= 0.4 um)",
+          "evts480": "Reinforced SUS 304, corrosion-sealed",
+          "evts1000": "Heavy SUS 304 + -40°C dry-air purge"
+        },
+        {
+          "criterion": "Safety & Compliance",
+          "cts250": "Audit trail, PT100 mapping, IQ/OQ docs",
+          "evts480": "Blast relief, H2/CO sensor, N2 purge",
+          "evts1000": "Multi-gas sniff, cycler trip relay, CO2 flood"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When should we choose a 3-zone stationary chamber (100F-EVTS-1000) over a 2-zone basket chamber (100F-EVTS-480)?",
+          "a": "Choose the 3-zone stationary 100F-EVTS-1000 whenever specimens carry live high-voltage cycler cables, liquid-cooling lines, or mass exceeding 80 kg, because pneumatic dampers switch hot and cold airflow without moving the specimen. Choose the 2-zone 100F-EVTS-480 for passive EV cells and compact modules where fastest recovery in a smaller footprint is preferred."
+        },
+        {
+          "q": "How do the safety interlocks integrate with our battery cycler?",
+          "a": "Both EV thermal-shock models include voltage-free dry-contact alarm relays wired to the H2/CO gas detector, smoke/flame sensor, and over-temperature limiters. On trigger, the chamber automatically interrupts heating, opens the exhaust/purge sequence, and signals your external cycler to cut charge/discharge power."
+        },
+        {
+          "q": "Can 100F-CTS-250B run validated pharmaceutical freeze-thaw recipes?",
+          "a": "Yes. The Siemens S7-1200 PLC and 10-inch HMI support multi-step cooling, hold, and thaw ramps with user-level access control, audit-log export over OPC UA/Modbus TCP, and optional factory 9-point thermal mapping plus IQ/OQ documentation packages to assist your internal qualification."
+        }
+      ]
+    },
+    {
+      "slug": "freeze-dryer",
+      "name": "Commercial Freeze Dryer",
+      "shortName": "Freeze Dryers",
+      "subtitle": "Industrial Lyophilization Systems for Food, Pet Treat & Pharmaceutical Production",
+      "description": "100Freeze industrial vacuum freeze dryers deliver repeatable lyophilization across food processing, specialty coffee, pet treat manufacturing, and pharmaceutical API drying. Engineered with Danfoss or Bitzer compressors, SUS 316L product contact zones, and PLC recipe control.",
+      "heroImage": "/images/freeze-dryer.webp",
+      "heroImageAlt": "100Freeze stainless steel industrial vacuum freeze dryer lyophilizer cylinder",
+      "specNote": "Category-typical ranges across our freeze dryer family. Model-level datasheets (shelf area, condenser ice capacity, utility load, refrigerant charge) are issued per project RFQ.",
+      "specs": [
+        { "label": "Shelf Area", "value": "1 to 50 m2" },
+        { "label": "Shelf Temperature", "value": "-55°C to +70°C" },
+        { "label": "Condenser Temp", "value": "Down to -75°C" },
+        { "label": "Ultimate Vacuum", "value": "<= 2.7 Pa" },
+        { "label": "Compressor Brands", "value": "Danfoss / Bitzer / Copeland" },
+        { "label": "Control System", "value": "Siemens PLC + HMI Touchscreen" },
+        { "label": "Refrigerant", "value": "R449A / R507 (Low-GWP Options)" },
+        { "label": "Contact Material", "value": "SUS 316L Stainless Steel" }
+      ],
+      "features": [
+        {
+          "title": "Bitzer / Danfoss Compressor Racks",
+          "description": "Globally serviceable industrial compressors engineered for continuous 24/7 sublimation duty with high condenser ice-trapping efficiency."
+        },
+        {
+          "title": "PLC Recipe & Vacuum Control",
+          "description": "Programmable multi-step shelf heating and vacuum bleed control deliver consistent batch residual moisture with full trend logging."
+        },
+        {
+          "title": "CIP / SIP Ready Sanitary Builds",
+          "description": "Orbital-welded manifolds, SUS 316L product trays, and optional clean-in-place / steam-in-place packages support hygienic food and pharma operations."
+        },
+        {
+          "title": "Modular Tray & Vial Configurations",
+          "description": "Configurable shelf pitch, radiant or conduction heating, and optional stoppering pistons adapt from bulk food trays to pharmaceutical vials."
+        }
+      ],
+      "applications": [
+        "Pet Treat & Raw Diet Freeze Drying",
+        "Specialty Instant Coffee Lyophilization",
+        "Fruit, Berry & Vegetable Processing",
+        "Pharmaceutical API & Excipient Drying",
+        "Probiotic & Starter Culture Preservation",
+        "Botanical Extract & Nutraceutical Drying"
+      ],
+      "faqs": [
+        {
+          "q": "How do you size a commercial freeze dryer for our batch weight?",
+          "a": "Batch capacity scales from 10 kg to 2,000 kg wet load per cycle depending on product moisture percentage, tray loading density (typically 8 to 15 kg/m2), and eutectic freeze point. Share your product type and daily target output for an exact shelf-area calculation."
+        },
+        {
+          "q": "Which compressor and vacuum pump brands can be specified?",
+          "a": "Standard builds use Bitzer, Danfoss, or Copeland compressors paired with Leybold, Edwards, or Busch rotary-vane/dry-screw vacuum pumps according to your local service preference."
+        },
+        {
+          "q": "What Factory Acceptance Testing is included before shipment?",
+          "a": "Every unit completes vacuum leak-rate verification, empty-chamber shelf uniformity mapping, condenser pull-down test, and PLC recipe dry-run with signed FAT records before crating."
+        }
+      ]
+    },
+    {
+      "slug": "ultra-low-freezer",
+      "name": "-86°C Ultra-Low Temperature Freezer",
+      "shortName": "-86°C ULT Freezers",
+      "subtitle": "Cascade Deep-Freezing Cabinets for Biobanks, Vaccines & Laboratory Samples",
+      "description": "100Freeze ultra-low temperature freezers maintain stable -40°C to -86°C storage for biological samples, vaccines, enzymes, and clinical materials. Built with two-stage cascade refrigeration, VIP vacuum insulation panels, and redundant monitoring alarms.",
+      "heroImage": "/images/ultra-low-freezer.webp",
+      "heroImageAlt": "100Freeze -86C upright medical and laboratory ultra-low temperature freezer with inner insulated doors",
+      "specNote": "Category-typical ranges across our ULT freezer lineup. Model-level datasheets (net volume, pull-down time, heat rejection, rack capacity) are available on request.",
+      "specs": [
+        { "label": "Temperature Range", "value": "-40°C to -86°C" },
+        { "label": "Net Capacity", "value": "100 L to 830 L" },
+        { "label": "Uniformity", "value": "+/- 2.0°C" },
+        { "label": "Compressors", "value": "Two-Stage Cascade Secop / Danfoss" },
+        { "label": "Insulation", "value": "VIP + High-Density PU (130 mm)" },
+        { "label": "Controller", "value": "Microprocessor PID + RS485 / USB" },
+        { "label": "Alarm System", "value": "Audible, Visual, Dry Contact & Remote" },
+        { "label": "Backup Option", "value": "CO2 / LN2 Injection Ready" }
+      ],
+      "features": [
+        {
+          "title": "Two-Stage Cascade Refrigeration",
+          "description": "Matched Secop/Danfoss cascade compressors provide fast ambient-to--80°C pull-down and rapid temperature recovery after door openings."
+        },
+        {
+          "title": "VIP + PU Composite Wall",
+          "description": "Vacuum insulation panels paired with 130 mm polyurethane foam reduce heat ingress, lower kWh/day draw, and maximize cryo-box rack storage per footprint."
+        },
+        {
+          "title": "Multi-Layer Sample Protection",
+          "description": "Independent inner sub-doors minimize cold-air loss; high/low temp, power failure, door-ajar, and battery-backed remote alarm contacts protect critical stock."
+        },
+        {
+          "title": "Traceable Data Export",
+          "description": "Built-in USB logger and RS485/Modbus interface integrate cleanly with laboratory building management and cold-chain monitoring systems."
+        }
+      ],
+      "applications": [
+        "Vaccine & mRNA Cold-Chain Storage",
+        "Biobank & Tissue Repository Storage",
+        "Enzyme, Reagent & Primer Preservation",
+        "Plasma & Blood Fraction Storage",
+        "Cell Line & Microbial Banking",
+        "Clinical Trial Sample Archiving"
+      ],
+      "faqs": [
+        {
+          "q": "What is the typical ambient-to--80°C pull-down duration?",
+          "a": "Empty-cabinet pull-down from 25°C ambient to -80°C typically completes in 3.5 to 5 hours depending on cabinet volume (100 L vs 830 L) and power frequency."
+        },
+        {
+          "q": "Can we add CO2 or LN2 backup injection?",
+          "a": "Yes. Cabinets can be factory-fitted with CO2 (-70°C hold) or LN2 (-80°C hold) backup manifolds that activate automatically during extended utility outages."
+        }
+      ]
+    },
+    {
+      "slug": "humidity-chamber",
+      "name": "Constant Temperature & Humidity Chamber",
+      "shortName": "Humidity Chambers",
+      "subtitle": "Programmable Climatic Chambers for Pharmaceutical Stability & Reliability Testing",
+      "description": "100Freeze constant temperature and humidity chambers deliver repeatable climatic conditioning for ICH Q1A pharmaceutical stability studies, electronics reliability screening, and packaging shelf-life testing with low-GWP R449A refrigeration.",
+      "heroImage": "/images/humidity-chamber.webp",
+      "heroImageAlt": "100Freeze programmable constant temperature and humidity environmental test chamber with touchscreen controller",
+      "specNote": "Category-typical ranges across our climatic chamber series. Model-level datasheets (working volume, ramp rates, noise dBA, water specs) are supplied on request.",
+      "specs": [
+        { "label": "Temperature Range", "value": "-40°C to +150°C" },
+        { "label": "Humidity Range", "value": "20% to 98% RH" },
+        { "label": "Temp Fluctuation", "value": "+/- 0.5°C" },
+        { "label": "Humidity Stability", "value": "+/- 2.5% RH" },
+        { "label": "Chamber Volume", "value": "80 L to 1,000 L" },
+        { "label": "Controller", "value": "7\" Touchscreen PLC (100 Programs)" },
+        { "label": "Refrigerant", "value": "R449A (Low-GWP, EU F-Gas Ready)" },
+        { "label": "Construction", "value": "SUS 304 Inner / Powder-Coat Steel" }
+      ],
+      "features": [
+        {
+          "title": "Precision PID & PT100 Control",
+          "description": "Balanced heating, dehumidification, and steam humidification maintain tight +/- 0.5°C and +/- 2.5% RH stability for long-term ICH protocols."
+        },
+        {
+          "title": "100-Profile Programmable Cycling",
+          "description": "Run steady-state storage or multi-segment ramp/soak stress profiles with Ethernet/USB data export and power-failure auto-resume."
+        },
+        {
+          "title": "Uniform Laminar Airflow",
+          "description": "Engineered plenum baffles maintain spatial uniformity across all loaded shelves in alignment with IEC 60068 climatic test procedures."
+        },
+        {
+          "title": "Closed-Loop DI Water Management",
+          "description": "Automatic deionized water feed with low-water alarm and condensate recycling supports uninterrupted 365-day stability studies."
+        }
+      ],
+      "applications": [
+        "ICH Q1A Pharmaceutical Stability Studies",
+        "PCB & Electronic Component Reliability",
+        "Polymer & Coating Accelerated Aging",
+        "Food & Nutraceutical Shelf-Life Validation",
+        "Automotive Interior & Sensor Testing",
+        "Packaging Moisture-Barrier Qualification"
+      ],
+      "faqs": [
+        {
+          "q": "Which environmental testing guidelines do these chambers support?",
+          "a": "Chambers are configurable for ICH Q1A long-term/accelerated pharmaceutical stability points (e.g., 25°C/60% RH, 40°C/75% RH), IEC 60068-2 damp-heat/cold tests, and ASTM D4332 packaging conditioning."
+        },
+        {
+          "q": "Are these chambers built for continuous year-round stability runs?",
+          "a": "Yes. Continuous-duty compressor modulation, independent over-temperature cutoffs, and automated DI water replenishment are standard for multi-month uninterrupted campaigns."
+        }
+      ]
+    }
+  ],
+  "industries": {
+    "title": "Industries We Serve",
+    "subtitle": "Thermal engineering matched to real industrial workflows—from -86°C bioprocessing freeze-thaw and EV battery thermal shock to pharmaceutical stability and commercial food lyophilization.",
+    "relatedEquipment": "Recommended Equipment",
+    "ctaQuote": "Discuss Your Industry Specs",
+    "items": [
+      {
+        "slug": "ev-battery-power",
+        "name": "EV Battery & Power Electronics",
+        "description": "Dual-zone and stationary three-zone -86°C thermal-shock chambers equipped with top pressure-relief ports, H2/CO/VOC gas interlocks, cycler trip relays, and 100 mm HV cable ports for UN 38.3 and IEC 60068 qualification.",
+        "image": "/images/ev-battery-lab.webp",
+        "imageAlt": "EV lithium battery module thermal testing laboratory with environmental chamber instrumentation",
+        "relatedProducts": ["thermal-shock-chamber", "humidity-chamber"]
+      },
+      {
+        "slug": "bioprocessing-pharma",
+        "name": "Bioprocessing & Pharmaceutical",
+        "description": "Electropolished SUS 316L -86°C freeze-thaw chambers for 2D/3D single-use bags, pharmaceutical lyophilizers, ULT cold storage, and ICH Q1A stability chambers with OPC UA audit logging and IQ/OQ documentation.",
+        "image": "/images/pharma-lab.webp",
+        "imageAlt": "Pharmaceutical cleanroom laboratory equipped with ultra-low temperature and stability test instruments",
+        "relatedProducts": ["thermal-shock-chamber", "freeze-dryer", "ultra-low-freezer", "humidity-chamber"]
+      },
+      {
+        "slug": "food-processing",
+        "name": "Commercial Food & Pet Treat Processing",
+        "description": "High-throughput industrial vacuum freeze dryers engineered for pet treats, specialty coffee, fruits, and probiotics with uniform shelf heat transfer, SUS 316L sanitary trays, and repeatable PLC recipes.",
+        "image": "/images/food-processing.webp",
+        "imageAlt": "Stainless steel commercial food vacuum freeze drying production machine",
+        "relatedProducts": ["freeze-dryer", "humidity-chamber"]
+      },
+      {
+        "slug": "laboratory-research",
+        "name": "Research Laboratories & Biobanks",
+        "description": "Low-GWP cascade -86°C ULT freezers and programmable climatic chambers supporting sample repositories, material aging labs, and university research centers with low energy draw and remote alarms.",
+        "image": "/images/ultra-low-freezer.webp",
+        "imageAlt": "Laboratory -86C upright ultra-low temperature freezer for biological sample storage",
+        "relatedProducts": ["ultra-low-freezer", "humidity-chamber", "thermal-shock-chamber"]
+      }
+    ]
+  },
+  "applicationsPage": {
+    "title": "Industrial Applications",
+    "subtitle": "Explore how 100Freeze cryogenic, lyophilization, and thermal-shock systems map to concrete production and test standards.",
+    "viewProduct": "View Equipment Specs",
+    "items": [
+      {
+        "title": "EV Cell & Module Thermal Shock (UN 38.3 / IEC 60068)",
+        "description": "Rapid -75°C to +150°C basket or stationary 3-zone damper cycling with H2/CO gas detection, blast relief, N2 purge, and live-wired cycler shutdown interlocks.",
+        "image": "/images/sku-evts-480-battery.webp",
+        "imageAlt": "EV battery thermal shock chambers in factory testing bay",
+        "productSlug": "thermal-shock-chamber"
+      },
+      {
+        "title": "Single-Use Bioprocess Bag Freeze-Thaw (-86°C)",
+        "description": "Controlled 0.5 to 5.0 °C/min cooling and thawing inside electropolished SUS 316L chambers for mAb and mRNA bulk drug substance bags with full batch audit logs.",
+        "image": "/images/sku-cts-250-bioprocess.webp",
+        "imageAlt": "SUS 316L bioprocessing -86C freeze-thaw cryogenic chamber",
+        "productSlug": "thermal-shock-chamber"
+      },
+      {
+        "title": "Live-Wired SiC Inverter & Power Electronics Cycling",
+        "description": "Stationary 1,000 L three-zone chamber with 250 kg floor rating, four 100 mm HV feed-throughs, and -40°C dew-point dry-air purge to prevent condensation during powered tests.",
+        "image": "/images/sku-evts-1000-walkin.webp",
+        "imageAlt": "Large 1000L three-zone stationary thermal shock chamber for power electronics",
+        "productSlug": "thermal-shock-chamber"
+      },
+      {
+        "title": "Commercial Pet Treat & Specialty Coffee Freeze Drying",
+        "description": "Industrial shelf areas from 1 to 50 m2 with programmable sublimation curves and -75°C ice condensers that preserve structure, nutrition, and volatile aromatics.",
+        "image": "/images/freeze-dryer.webp",
+        "imageAlt": "Industrial commercial vacuum freeze dryer machine for food and coffee",
+        "productSlug": "freeze-dryer"
+      },
+      {
+        "title": "Vaccine & Biobank -86°C Cold-Chain Preservation",
+        "description": "VIP-insulated cascade cabinets from 100 L to 830 L featuring inner sub-doors, USB/RS485 temperature logging, and optional automatic CO2/LN2 emergency injection.",
+        "image": "/images/ultra-low-freezer.webp",
+        "imageAlt": "-86C medical ultra-low temperature upright freezer for biobank storage",
+        "productSlug": "ultra-low-freezer"
+      },
+      {
+        "title": "ICH Q1A Pharmaceutical Stability & Electronics Aging",
+        "description": "Continuous 365-day temperature and humidity conditioning (-40°C to +150°C, 20-98% RH) with automated DI water supply and low-GWP R449A refrigeration.",
+        "image": "/images/humidity-chamber.webp",
+        "imageAlt": "Constant temperature and humidity environmental test chamber",
+        "productSlug": "humidity-chamber"
+      }
+    ]
+  },
+  "technologyPage": {
+    "title": "Refrigeration & Control Engineering",
+    "subtitle": "Every 100Freeze machine is assembled from proven international compressor, vacuum, PLC, and safety-interlock architectures—documented openly for your technical review.",
+    "heroImageAlt": "Bitzer industrial refrigeration cascade compressor condensing skid unit",
+    "cta": "Request Component BOM & Datasheet",
+    "items": [
+      {
+        "id": "cascade-compressors",
+        "title": "Two-Stage Cascade Compressor Architecture",
+        "description": "For -75°C to -86°C holding and rapid thermal-shock recovery, we deploy paired high-stage and low-stage Bitzer, Danfoss, Secop, or Copeland compressors linked via brazed-plate cascade heat exchangers with oil separators and hot-gas bypass.",
+        "specs": ["Bitzer ECOLINE / Semi-Hermetic", "Danfoss Optyma & Secop ULT", "Copeland Scroll High-Stage", "Air- or Water-Cooled Condensers"]
+      },
+      {
+        "id": "low-gwp-refrigerants",
+        "title": "EU F-Gas Ready & Low-GWP Refrigerant Circuits",
+        "description": "High-stage loops standardize on R449A (lower GWP than R404A) paired with R508B or R170 natural hydrocarbon options on the low stage, plus helium-sniffer pressure testing before charging.",
+        "specs": ["R449A High-Stage Circuit", "R508B / R170 Low-Stage", "Brazed-Plate Cascade HX", "Helium Leak Tested at FAT"]
+      },
+      {
+        "id": "battery-safety",
+        "title": "EV Battery Thermal-Shock Safety Interlocks",
+        "description": "Purpose-built hazard mitigation for lithium-ion testing: calibrated top blast-relief ports, H2/CO/VOC gas monitoring, optical flame/smoke detectors, automated N2/CO2 purge valves, and dry-contact cycler shutdown relays.",
+        "specs": ["Top Pressure-Relief Port", "H2 / CO / VOC Gas Sniffer", "Optical Flame + Smoke Sensor", "Dry-Contact Cycler Trip"]
+      },
+      {
+        "id": "plc-automation",
+        "title": "Siemens PLC, HMI & OPC UA Data Integrity",
+        "description": "Siemens S7-1200/1500 PLC platforms with 7- to 10-inch industrial touchscreens store 100+ multi-step recipes, PT100 Class A sensor logs, user role permissions, and Modbus TCP / OPC UA telemetry.",
+        "specs": ["Siemens PLC + 10\" HMI", "PT100 Class A Mapping", "OPC UA / Modbus TCP / USB", "Power-Fail Auto Resume"]
+      },
+      {
+        "id": "vacuum-engineering",
+        "title": "Vacuum & -40°C Dew-Point Dry-Air Purge",
+        "description": "Lyophilizers pair oil-sealed rotary vane or oil-free dry screw pumps (<= 2.7 Pa) with Pirani/capacitance vacuum gauges; thermal-shock chambers integrate dry-air or N2 purge to suppress frost buildup across cycles.",
+        "specs": ["Ultimate Vacuum <= 2.7 Pa", "Dry Screw or Rotary Vane", "-40°C Dew-Point Air Purge", "Automatic Vacuum Bleed"]
+      }
+    ]
+  },
+  "oemPage": {
+    "title": "OEM & Build-to-Spec Customization",
+    "subtitle": "Configure compressor brands, chamber footprints, electrical voltages (208V/380V/415V/480V, 50/60 Hz), port layouts, HMI languages, and private-label finishes with signed FAT acceptance before shipping.",
+    "ctaStart": "Start an OEM Inquiry",
+    "processHeading": "5-Step OEM Engineering Workflow",
+    "process": [
+      { "step": "01", "title": "Thermal Spec Review", "desc": "Share specimen mass, temperature profile, dwell/ramp targets, voltage, and site utilities." },
+      { "step": "02", "title": "Platform & BOM Selection", "desc": "Select compressor brand (Bitzer, Danfoss, Secop, Copeland), PLC, and safety interlocks." },
+      { "step": "03", "title": "3D CAD & P&ID Sign-Off", "desc": "Approve dimensional drawings, cable-port positions, electrical schematics, and HMI screens." },
+      { "step": "04", "title": "Fabrication & Full FAT", "desc": "Helium leak check, thermal pull-down, 9-point uniformity mapping, and safety-interlock verification." },
+      { "step": "05", "title": "Export Crating & Support", "desc": "ISPM-15 export packaging, global freight coordination, and remote or on-site commissioning." }
+    ],
+    "capabilitiesHeading": "Customization Scope",
+    "capabilities": [
+      {
+        "title": "International Compressor Choice",
+        "description": "Standardize on Bitzer, Danfoss, Secop, Copeland, Embraco, or Tecumseh so your local technicians can service units using regional parts distributors."
+      },
+      {
+        "title": "Regional Electrical & Safety Builds",
+        "description": "Configured for 208 V/480 V 60 Hz (North America), 400 V 50 Hz (EU/UK), or 200 V 50/60 Hz (Japan), with CE machinery documentation, F-Gas compliance, and EV battery hazard interlocks."
+      },
+      {
+        "title": "Private-Label & Port Customization",
+        "description": "Custom powder-coat finishes, localized HMI interfaces (EN/DE/JA/FR), custom 50-150 mm cycler/sensor ports, and electropolished SUS 316L cleanroom interiors."
+      },
+      {
+        "title": "Documented FAT & Commissioning",
+        "description": "Witnessed or video-recorded Factory Acceptance Testing with calibrated PT100 charts, electrical schematic binders, and spare-parts kits."
+      }
+    ],
+    "brandsHeading": "Supported Compressor Ecosystems",
+    "brandsSub": "Specify your preferred global compressor platform during RFQ; our refrigeration engineers size the full cascade or single-stage loop around it.",
+    "keyModelsLabel": "Typical Series",
+    "bestForLabel": "Ideal Applications",
+    "brands": [
+      { "name": "Bitzer", "country": "Germany", "description": "Heavy-duty ECOLINE semi-hermetic reciprocating and screw compressors engineered for large industrial freeze dryers and -86°C EV thermal-shock chambers.", "models": ["ECOLINE 2-Stage", "CSH Screw", "Semi-Hermetic Cascade"], "bestFor": "100F-EVTS Thermal Shock & Large Freeze Dryers" },
+      { "name": "Danfoss", "country": "Denmark", "description": "Maneurop reciprocating and scroll platforms delivering reliable continuous operation and broad worldwide service coverage.", "models": ["Maneurop MTZ", "Optyma Plus", "Scroll MLZ"], "bestFor": "Commercial Freeze Dryers & Mid-Range Chambers" },
+      { "name": "Secop", "country": "Germany", "description": "Specialized hermetic compressors engineered for biomedical -86°C ultra-low cascade freezers and compact bioprocessing cryo chambers.", "models": ["SC/DL Series", "ULT Cascade", "Variable-Speed"], "bestFor": "-86°C ULT Freezers & 100F-CTS-250B" },
+      { "name": "Copeland", "country": "United States", "description": "Scroll and Discus compressor families offering low vibration, quiet acoustics, and high volumetric efficiency across North American 60 Hz installations.", "models": ["Copeland Scroll ZB/ZF", "Stream", "Discus"], "bestFor": "60 Hz Freeze Dryers & Stability Chambers" },
+      { "name": "Embraco", "country": "Brazil / Global", "description": "Compact hermetic and variable-speed compressors suited for benchtop and mid-size laboratory climatic chambers.", "models": ["NEU / NJ Series", "EMX", "Variable-Speed"], "bestFor": "Compact Climatic & Lab Cabinets" },
+      { "name": "Tecumseh", "country": "United States", "description": "Widely stocked commercial refrigeration compressors supporting economical regional spares availability.", "models": ["CAJ / TAJ", "FH2 Series", "AE / AJ"], "bestFor": "Standard Medium-Low Temp Chambers" }
+    ],
+    "ctaHeading": "Ready to Specify Your Custom Build?",
+    "ctaSub": "Send your thermal profile and electrical specs to sales@100freeze.com or submit our technical RFQ form.",
+    "ctaPrimary": "Request OEM Quote",
+    "ctaSecondary": "Browse Catalog"
+  },
+  "resourcesPage": {
+    "title": "Selection Guides & Technical Resources",
+    "subtitle": "Practical engineering references to help your team size chambers, choose cascade architectures, and prepare utility hookups before ordering.",
+    "requestDatasheet": "Request Full Datasheet via RFQ",
+    "sections": [
+      {
+        "category": "Equipment Selection Checklists",
+        "items": [
+          {
+            "title": "2-Zone vs. 3-Zone EV Thermal-Shock Chamber Selection",
+            "summary": "Compare moving-basket speed (100F-EVTS-480) against stationary live-wired HV module testing (100F-EVTS-1000) and required gas-interlock layers.",
+            "href": "/products/thermal-shock-chamber"
+          },
+          {
+            "title": "Bioprocess Bag Freeze-Thaw Sizing (-86°C SUS 316L)",
+            "summary": "Key parameters for 100F-CTS-250B: single-use bag volume (5-20 L), linear cooling slope (0.5-5 °C/min), and PT100 probe mapping layout.",
+            "href": "/products/thermal-shock-chamber"
+          },
+          {
+            "title": "Commercial Freeze Dryer Shelf-Area & Moisture Sizing",
+            "summary": "Estimate required shelf area (1 to 50 m2) from wet batch weight, tray loading density (8-15 kg/m2), and condenser ice-holding capacity.",
+            "href": "/products/freeze-dryer"
+          }
+        ]
+      },
+      {
+        "category": "Compliance & Facility Preparation",
+        "items": [
+          {
+            "title": "EU F-Gas Low-GWP Refrigerant Transition Reference",
+            "summary": "Why 100Freeze specifies R449A on high-stage circuits paired with R508B or R170 low-stage cascade loops for long-term EU and North American serviceability.",
+            "href": "/technology"
+          },
+          {
+            "title": "3-Phase Utility, Condenser Cooling & Exhaust Checklist",
+            "summary": "Pre-installation planning for 380-415 V / 480 V feeds, water-cooled chilled-water loops vs. air-cooled heat rejection, and blast-vent ducting.",
+            "href": "/oem"
+          },
+          {
+            "title": "Factory Acceptance Testing (FAT) & IQ/OQ Documentation",
+            "summary": "Standard 9-point temperature mapping, helium leak check certificates, electrical schematics, and witnessed remote FAT procedures.",
+            "href": "/quote"
+          }
+        ]
+      }
+    ],
+    "customDocTitle": "Request Model Datasheets, 3D STEP Models or P&ID Drawings",
+    "customDocSub": "Email sales@100freeze.com or message our engineering desk on WhatsApp +1 (786) 408-2951 with your model code.",
+    "customDocBtn": "Contact Engineering Desk"
+  },
+  "catalogPage": {
+    "title": "Product Catalog 2026",
+    "subtitle": "100Freeze Cryogenic & Environmental Equipment Families",
+    "description": "100Freeze supplies commercial freeze dryers, -86°C ultra-low temperature freezers, constant temperature & humidity chambers, and cascade -86°C bioprocessing & EV battery thermal-shock chambers. Model-level datasheets are issued on request.",
+    "linkThermalShock": "-86°C Thermal-Shock SKUs",
+    "linkOem": "OEM & Customization",
+    "linkQuote": "Request Quote",
+    "galleryTitle": "Supplier Reference Gallery — Commercial Display Refrigeration",
+    "galleryNote": "The reference pages below come from a 2026 commercial display refrigeration supplier catalog (display fridges, open chillers, island freezers, worktop coolers, cake and wine showcases) provided strictly as an OEM reference for commercial cold-chain buyers. They do not depict 100Freeze lyophilizers, ULT freezers, humidity chambers, or -86°C thermal-shock systems—explore those product families via the links above.",
+    "pageAltPrefix": "Commercial refrigeration supplier reference catalog page"
+  },
+  "quotePage": {
+    "title": "Request an Engineering Quote",
+    "subtitle": "Share your thermal profile, capacity, and compliance requirements. Our engineers respond with a tailored proposal and preliminary datasheet within 24 business hours.",
+    "productLabel": "Equipment Family / Model *",
+    "productPlaceholder": "Select equipment family or SKU",
+    "productOptions": [
+      "100F-CTS-250B — Cascade -86°C Bioprocessing Freeze-Thaw Chamber (250 L)",
+      "100F-EVTS-480 — Dual-Zone -75°C/+150°C EV Battery Thermal-Shock Chamber (480 L)",
+      "100F-EVTS-1000 — Three-Zone -86°C Stationary EV Module Thermal-Shock Chamber (1,000 L)",
+      "Commercial Vacuum Freeze Dryer (1-50 m2)",
+      "-86°C Ultra-Low Temperature Freezer (100-830 L)",
+      "Constant Temperature & Humidity Chamber (80-1,000 L)",
+      "Custom OEM Build / Need Engineering Consultation"
+    ],
+    "nameLabel": "Full Name *",
+    "namePlaceholder": "Jane Miller",
+    "nameError": "Please enter your full name.",
+    "companyLabel": "Company / Organization *",
+    "companyPlaceholder": "Company or laboratory name",
+    "companyError": "Please enter your company or laboratory name.",
+    "emailLabel": "Business Email *",
+    "emailPlaceholder": "name@yourorganization.com",
+    "emailError": "Enter a valid business email address.",
+    "phoneLabel": "Phone / WhatsApp",
+    "phonePlaceholder": "+1 (786) 408-2951",
+    "countryLabel": "Destination Country *",
+    "countryPlaceholder": "Select destination country",
+    "countryError": "Please select a destination country.",
+    "voltageLabel": "Site Power Supply",
+    "voltagePlaceholder": "e.g., 400V 3Ph 50Hz / 480V 3Ph 60Hz",
+    "messageLabel": "Technical Requirements *",
+    "messagePlaceholder": "Describe specimen mass/type, target temperature range (-86°C to +180°C), transition or ramp rate, cycler/port needs, and target timeline.",
+    "messageError": "Please describe your technical requirements (at least 15 characters).",
+    "directHint": "Prefer email or WhatsApp? Send drawings or RFQ files directly to",
+    "orWhatsapp": "or message WhatsApp",
+    "submitButton": "Prepare RFQ Inquiry",
+    "submittedTitle": "RFQ Summary Ready to Dispatch",
+    "submittedBody": "Your structured inquiry has been formatted below. Click either button to send it directly to our engineering desk via email or WhatsApp, or copy the specification text.",
+    "sendEmailBtn": "Send via Email (sales@100freeze.com)",
+    "sendWhatsappBtn": "Send via WhatsApp (+1 786-408-2951)",
+    "copyBtn": "Copy Summary",
+    "copiedBtn": "Copied",
+    "resetBtn": "Edit Requirements"
+  },
+  "contactPage": {
+    "title": "Contact Engineering & Export Sales",
+    "subtitle": "Connect directly with 100Freeze application engineers for equipment selection, thermal-load calculations, FAT schedules, and OEM quotations.",
+    "emailTitle": "Direct Sales & RFQ Email",
+    "whatsappTitle": "WhatsApp Engineering Desk",
+    "whatsappAction": "Chat on WhatsApp",
+    "operationsTitle": "Global Supply & Commissioning",
+    "operationsValue": "Direct export crating (ISPM-15), multi-voltage builds (50/60 Hz), and worldwide remote or on-site commissioning.",
+    "hoursTitle": "Engineering Response SLA",
+    "hoursValue": "Monday - Friday, 08:30 - 18:00 UTC+8 | Technical proposals returned within 24 business hours.",
+    "imageAlt": "100Freeze industrial refrigeration production facility and testing bay",
+    "imageCaptionTitle": "Direct Engineering Supply",
+    "imageCaptionSub": "FAT-Verified Cryogenic & Thermal-Shock Equipment",
+    "legalTitle": "Commercial & Regulatory Disclosure",
+    "legalBody": "Operator: 100Freeze Industrial Refrigeration Equipment Division (https://100freeze.com). Direct electronic contact: sales@100freeze.com | WhatsApp / Phone: +1 (786) 408-2951. All equipment specifications on this site represent baseline engineering ranges; contractual performance parameters, CE declarations, and FAT acceptance criteria are confirmed in each signed quotation."
+  }
+}

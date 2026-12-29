@@ -1,0 +1,891 @@
+{
+  "locale": "de",
+  "meta": {
+    "home": {
+      "title": "100Freeze | Gefriertrockner & -86 °C Temperaturschockkammern",
+      "description": "Industrie-Gefriertrockner, -86 °C Ultratiefkühlschränke, Klimaprüfkammern und Kaskaden-Temperaturschockprüfkammern für Biopharma und EV-Batterien."
+    },
+    "products": {
+      "title": "Industrielle Kältetechnik & Prüfkammern im Vergleich | 100Freeze",
+      "description": "Vergleichen Sie Gefriertrockner, -86 °C Ultratiefkühlschränke, Klimaprüfkammern und -86 °C Temperaturschockprüfkammern mit dokumentierter FAT-Prüfung."
+    },
+    "freezeDryer": {
+      "title": "Industrielle Gefriertrockner & Lyophilisatoren | 100Freeze",
+      "description": "Vakuum-Gefriertrockner mit 1 bis 50 m2 Stellfläche, Danfoss- oder Bitzer-Verdichtern und Siemens-SPS für Lebensmittel, Tiernahrung und Pharma."
+    },
+    "ultraLowFreezer": {
+      "title": "-86 °C Ultratiefkühlschränke für Labor & Biopharma | 100Freeze",
+      "description": "Zweistufige Kaskaden-Ultratiefkühlschränke (-40 °C bis -86 °C, 100 bis 830 L) mit VIP-Isolierung, RS485-Datenlog und optionalem CO2-/LN2-Backup."
+    },
+    "humidityChamber": {
+      "title": "Konstantklima- & Feuchteprüfkammern (-40/+150 °C) | 100Freeze",
+      "description": "Programmierbare Klimaprüfkammern (-40 °C bis +150 °C, 20–98 % r. F.) mit Low-GWP-Kältemittel R449A für ICH-Stabilitäts- und IEC-60068-Prüfungen."
+    },
+    "thermalShockChamber": {
+      "title": "-86 °C Temperaturschockprüfkammern: Biopharma & EV | 100Freeze",
+      "description": "Zweistufige Kaskaden-Temperaturschockprüfkammern (250 bis 1.000 L) für Bioprocess-Freeze-Thaw sowie EV-Batterietests nach UN 38.3 mit H2/CO-Sensorik."
+    },
+    "applications": {
+      "title": "Anwendungen: Kryotechnik, EV-Batterie & Trocknung | 100Freeze",
+      "description": "Anlagenkonfigurationen für Bioprocess-Freeze-Thaw, EV-Batterie-Temperaturschock, Gefriertrocknung, Impfstofflagerung und ICH-Stabilitätstests."
+    },
+    "industries": {
+      "title": "Branchenlösungen für Biopharma, EV-Batterie & Food | 100Freeze",
+      "description": "Spezialisierte Kälte- und Temperaturschockanlagen für EV-Batterieprüflabore, Bioprozesstechnik, pharmazeutische Stabilitätsprüfungen und Lebensmittel."
+    },
+    "technology": {
+      "title": "Kaskadenkältetechnik, SPS-Steuerung & Sicherheit | 100Freeze",
+      "description": "Einblicke in Bitzer-/Danfoss-Kaskadenverdichter, Trocken-Vakuumpumpen, Siemens-SPS mit OPC UA, Low-GWP-Kältemittel und Batterietest-Sicherheit."
+    },
+    "oem": {
+      "title": "OEM-Sonderbau für Kälte- & Temperaturschockanlagen | 100Freeze",
+      "description": "Kundenspezifische Gefriertrockner und -86 °C Kammern mit Bitzer-, Danfoss-, Secop- oder Copeland-Verdichtern, 400 V / 480 V und Werksabnahme."
+    },
+    "resources": {
+      "title": "Auswahlhilfen & technische Planungsgrundlagen | 100Freeze",
+      "description": "Auslegungsleitfäden für Temperaturschockprüfkammern, Bioprocess-Freeze-Thaw, EU-F-Gase-Kältemittel sowie FAT- und IQ/OQ-Dokumentation für Ingenieure."
+    },
+    "catalog": {
+      "title": "Produktkatalog 2026 & Lieferanten-Referenzgalerie | 100Freeze",
+      "description": "Überblick über alle 100Freeze Kryo- und Gefriertrocknungs-Baureihen sowie eine transparent markierte Lieferanten-Referenz für Gewerbekühlung."
+    },
+    "quote": {
+      "title": "Technisches Angebot anfordern (RFQ) in 24 Stunden | 100Freeze",
+      "description": "Senden Sie Temperaturprofil, Prüflingsmasse, Volumen und Sicherheitsvorgaben – unser Engineering-Team erstellt Ihr Angebot binnen 24 Stunden."
+    },
+    "contact": {
+      "title": "Kontakt, Vertrieb & Anbieterkennzeichnung (§ 5 DDG) | 100Freeze",
+      "description": "Kontakt zum 100Freeze Engineering- und Exportvertrieb via sales@100freeze.com oder WhatsApp +1 (786) 408-2951 für Datenblätter und OEM-Anfragen."
+    }
+  },
+  "nav": {
+    "products": "Produkte",
+    "thermalShock": "-86 °C Thermoschock",
+    "applications": "Anwendungen",
+    "industries": "Branchen",
+    "technology": "Technologie",
+    "oem": "OEM-Bau",
+    "resources": "Fachwissen",
+    "catalog": "Katalog",
+    "contact": "Kontakt",
+    "getQuote": "Angebot anfordern",
+    "languageLabel": "Sprache",
+    "toggleMenu": "Navigationsmenü umschalten"
+  },
+  "quickInquiry": {
+    "triggerLabel": "Schnellanfrage",
+    "triggerAria": "Schnellanfrage für das Engineering-Team öffnen",
+    "title": "Direkter Engineering-Kontakt",
+    "subtitle": "Datenblätter, Auslegung & OEM-Angebote binnen 24 Std.",
+    "closeAria": "Schnellanfrage schließen",
+    "whatsappTitle": "WhatsApp Engineering",
+    "emailTitle": "E-Mail-Anfrage (RFQ)",
+    "rfqCta": "Zum vollständigen RFQ-Formular",
+    "directHint": "Senden Sie Zeichnungen oder Prüfprofile direkt an sales@100freeze.com"
+  },
+  "footer": {
+    "description": "Industrielle Gefriertrocknungsanlagen, -86 °C Kaskadenkältetechnik sowie Temperaturschockprüfkammern für Bioprozesstechnik und EV-Batterietests mit vollständiger Werksabnahme (FAT).",
+    "columns": {
+      "products": "Anlagen",
+      "solutions": "Engineering",
+      "resources": "Dokumentation",
+      "contact": "Direktvertrieb"
+    },
+    "links": {
+      "freezeDryer": "Industrie-Gefriertrockner",
+      "ultraLowFreezer": "-86 °C Ultratiefkühlschränke",
+      "humidityChamber": "Klima- & Feuchteprüfkammern",
+      "thermalShock": "-86 °C Temperaturschockkammern",
+      "applications": "Anwendungsbereiche",
+      "industries": "Branchen",
+      "technology": "Kälte- & Regelungstechnik",
+      "oem": "OEM-Sonderbau",
+      "resources": "Auswahlhilfen",
+      "catalog": "Produktkatalog",
+      "quote": "Angebot anfordern (RFQ)",
+      "contact": "Kontakt & Impressum"
+    },
+    "rights": "Alle Rechte vorbehalten.",
+    "directEmailLabel": "Vertriebs-E-Mail",
+    "whatsappLabel": "WhatsApp"
+  },
+  "home": {
+    "badge": "INDUSTRIELLE KRYO- & UMWELTPRÜFTECHNIK",
+    "heroTitleLine1": "Kaskaden -86 °C Thermoschock",
+    "heroTitleAccent": "& Industrie-Gefriertrockner",
+    "heroTitleLine3": "für höchste Prozesssicherheit",
+    "heroSubtitle": "Konzipiert für kontrollierte Bioprocess-Freeze-Thaw-Zyklen, EV-Batterie-Temperaturschockprüfungen, pharmazeutische Lyophilisation und gewerbliche Lebensmittelverarbeitung. Aufgebaut mit Bitzer-, Danfoss- und Secop-Verdichtern sowie Siemens-SPS.",
+    "ctaPrimary": "Angebot anfordern",
+    "ctaSecondary": "-86 °C Thermoschock entdecken",
+    "ctaAllProducts": "Alle Anlagen",
+    "heroImageAlt": "Industrieller 100Freeze Vakuum-Gefriertrockner aus Edelstahl mit Kaskadenkälteanlage in der Montagehalle",
+    "heroSpecs": [
+      { "label": "Kaskadenbereich", "value": "-86 °C bis +180 °C" },
+      { "label": "Wechselzeit", "value": "<= 10 s Schock" },
+      { "label": "Verdichter", "value": "Bitzer / Danfoss" }
+    ],
+    "heroPillars": [
+      { "value": "-86 °C", "label": "Zweistufige Kaskade" },
+      { "value": "4 Linien", "label": "Kern-Anlagenfamilien" },
+      { "value": "100 % FAT", "label": "Werksabnahme vor Versand" }
+    ],
+    "blueOceanBanner": {
+      "badge": "NEUE SPEZIALBAUREIHE",
+      "title": "Kaskaden -86 °C Bioprocess- & EV-Batterie-Temperaturschockprüfkammern",
+      "description": "Gezielt entwickelt für 2D/3D-Einweg-Bioprozessbeutel im Freeze-Thaw-Betrieb sowie aktive EV-Zell- und Modul-Temperaturschockprüfungen nach UN 38.3 und IEC 60068-2-14 – inklusive Druckentlastungsklappe, H2/CO-Gasüberwachung und Trockenluftspülung mit -40 °C Taupunkt.",
+      "cta": "3 Engineering-Modelle ansehen",
+      "skus": [
+        { "code": "100F-CTS-250B", "title": "250 L Bioprocess Freeze-Thaw", "spec": "-86 °C bis +60 °C | SUS 316L | 0,5–5 °C/min" },
+        { "code": "100F-EVTS-480", "title": "480 L 2-Zonen EV-Zell-Schock", "spec": "-75 °C / +150 °C | <= 10 s Wechsel | H2/CO-Interlock" },
+        { "code": "100F-EVTS-1000", "title": "1.000 L 3-Zonen EV-Modul-Schock", "spec": "-86 °C Kältezone | Stationär 250 kg | 4x HV-Ports" }
+      ]
+    },
+    "categoriesHeading": "Anlagenfamilien",
+    "categoriesSub": "Vier industrielle Produktlinien für Vakuum-Lyophilisation, -86 °C Ultratieflagerung, ICH-Stabilitätsprüfungen sowie Kaskaden-Temperaturschockkammern für Bioprozesstechnik und EV-Batterien.",
+    "viewDetails": "Technische Daten ansehen",
+    "industriesHeading": "Branchen & Prüfprozesse",
+    "industriesSub": "Anlagenkonfigurationen passend zu thermischer Last, Reinigbarkeit, Gassicherheits-Interlocks und branchenspezifischen Prüfnormen.",
+    "exploreIndustry": "Branchenlösung ansehen",
+    "whyHeading": "Ingenieurpräzision statt Werbeversprechen",
+    "whySub": "Sie erhalten dokumentierte Stücklisten (BOM), realistische Leistungsbereiche und eine vollständige Werksabnahme (FAT) vor dem Versand, damit Ihr Team Abkühlzeit, Temperaturverteilung und Sicherheitsabschaltungen vorab prüfen kann.",
+    "whyImageAlt": "Industrielle Fertigungshalle für Edelstahl-Kälteanlagen und Prüfkammern",
+    "whyMetrics": [
+      { "value": "-86 °C bis +180 °C", "label": "Temperaturfenster" },
+      { "value": "3-Stufen-QS", "label": "Helium-Lecktest, Last & FAT" },
+      { "value": "Low-GWP", "label": "R449A / R508B Kältekreis" },
+      { "value": "24 Stunden", "label": "Antwortzeit im Engineering" }
+    ],
+    "techHeading": "Bewährte Komponentenplattformen",
+    "techSub": "Durchgängig aufgebaut auf weltweit verfügbaren Verdichter-, Vakuum- und SPS-Systemen für einfache Ersatzteilversorgung und Wartung vor Ort.",
+    "exploreTech": "Zur Technologieübersicht",
+    "techCards": [
+      {
+        "id": "compressors",
+        "title": "Bitzer-, Danfoss- & Secop-Kaskade",
+        "description": "Zweistufige Kaskadenkältetechnik mit global verfügbaren Verdichtern für stabile -86 °C Haltetemperatur und schnelle Erholzeiten."
+      },
+      {
+        "id": "safety",
+        "title": "EV-Batterie-Sicherheitsinterlocks",
+        "description": "Obere Druckentlastungsklappe, H2/CO/VOC-Gassensorik, optische Flammenerkennung, N2/CO2-Spülanschluss und potentialfreie Zyklierer-Abschaltung."
+      },
+      {
+        "id": "plc",
+        "title": "Siemens-SPS & OPC-UA-Protokollierung",
+        "description": "10-Zoll-HMI mit Rezeptverwaltung, manipulationssicheren Audit-Trails, PT100-Klasse-A-Fühlern sowie Modbus-TCP- und OPC-UA-Export."
+      },
+      {
+        "id": "vacuum",
+        "title": "Präzisionsvakuum & Taupunktregelung",
+        "description": "Drehschieber- und Trockenschraubenpumpen (<= 2,7 Pa) für Lyophilisatoren sowie -40 °C Taupunkt-Trockenluftspülung gegen Vereisung."
+      }
+    ],
+    "deploymentsHeading": "Referenz-Anlagenkonfigurationen",
+    "deploymentsSub": "Typische Auslegungsbeispiele für EV-Batteriequalifizierung, Bioprocess-Freeze-Thaw, Pharmastabilität und gewerbliche Lebensmittel-Gefriertrocknung.",
+    "viewAllApplications": "Alle Anwendungen ansehen",
+    "deployments": [
+      {
+        "region": "DACH / Europa",
+        "project": "EV-Modul-Temperaturschockprüfstand",
+        "scale": "100F-EVTS-1000 | -70 °C bis +150 °C stationäre 3-Zonen-Kammer",
+        "description": "Ausgestattet mit vier 100-mm-Hochvolt-Durchführungen, H2/CO-Gasüberwachung, Zyklierer-Not-Aus-Kontakt sowie EU-F-Gase-konformem Low-GWP-Kältemittel in der Hochstufe.",
+        "image": "/images/sku-evts-480-battery.webp",
+        "alt": "Industrielle Temperaturschock- und Umweltprüfkammern im Werksprüffeld"
+      },
+      {
+        "region": "Nordamerika",
+        "project": "Bioprocess Bulk-Drug Freeze-Thaw-Suite",
+        "scale": "100F-CTS-250B | Elektropolierte SUS-316L -86 °C Kammer",
+        "description": "Kontrollierte Einfrier- und Auftaurampen von 0,5 bis 5,0 °C/min für 2D/3D-Einweg-Bioprozessbeutel mit Mehrpunkt-PT100-Mapping und OPC-UA-Chargenexport.",
+        "image": "/images/pharma-lab.webp",
+        "alt": "Pharmazeutisches Reinraumlabor mit Analyse- und Bioprozessgeräten"
+      },
+      {
+        "region": "Asien-Pazifik",
+        "project": "Gewerbliche Lebensmittel- & Pet-Food-Lyophilisation",
+        "scale": "20 m2 Edelstahl-Vakuum-Gefriertrockner",
+        "description": "Kontinuierliche Chargen-Gefriertrocknung mit Danfoss-/Bitzer-Verdichterverbund, SUS-316L-Horden und SPS-Rezeptsteuerung für reproduzierbare Restfeuchte.",
+        "image": "/images/food-processing.webp",
+        "alt": "Industrieller Edelstahl-Vakuum-Gefriertrockner für die Lebensmittelproduktion"
+      }
+    ],
+    "rfqHeading": "Besprechen Sie Ihre Prüfspezifikation mit unseren Ingenieuren",
+    "rfqSub": "Senden Sie uns Prüflingsmasse, Temperaturprofil, Rampen- oder Wechselzeit, Netzspannung und erforderliche Sicherheitsinterlocks. Sie erhalten binnen 24 Werkstunden einen fundierten Vorschlag.",
+    "rfqBtnPrimary": "Technisches RFQ senden",
+    "rfqBtnEmail": "E-Mail an sales@100freeze.com",
+    "rfqResourcesTitle": "Direktzugriffe für Ingenieure",
+    "rfqLinks": [
+      { "label": "-86 °C Bioprocess- & EV-Thermoschock-Modelle", "href": "/products/thermal-shock-chamber" },
+      { "label": "Auswahlhilfen & Dimensionierungsleitfäden", "href": "/resources" },
+      { "label": "OEM-Verdichter- & Spannungsanpassung", "href": "/oem" },
+      { "label": "Produktkatalog & Referenzgalerie", "href": "/catalog" }
+    ]
+  },
+  "productsPage": {
+    "title": "Industrielle Kälte- & Kryoanlagen",
+    "subtitle": "Vier auftragsbezogen gefertigte Baureihen mit transparenter Stückliste, frei wählbaren Markenverdichtern und dokumentierter Werksabnahme (FAT).",
+    "badgeNew": "SPEZIALBAUREIHE",
+    "viewDetails": "Details ansehen",
+    "requestQuote": "Angebot anfordern",
+    "skuCountLabel": "3 Engineering-SKUs verfügbar"
+  },
+  "productDetail": {
+    "badge": "PRODUKTFAMILIE",
+    "blueOceanBadge": "SPEZIALISIERTE KASKADEN-BAUREIHE",
+    "requestQuote": "Angebot anfordern",
+    "viewGuides": "Auswahlhilfen",
+    "skusHeading": "Ausgearbeitete Serienmodelle (SKUs)",
+    "skusSub": "Praxiserprobte Basismodelle zur projektspezifischen Anpassung (Netzspannung, Rückkühlung, Zyklierer-Durchführungen und FAT-Dokumentation).",
+    "selectionGuideHeading": "Ingenieur-Auswahlhilfe",
+    "selectionGuideSub": "Ordnen Sie Kammerbauart, Wechselprinzip und Sicherheitspaket gezielt Ihrem Prüfverfahren zu.",
+    "keyFeaturesHeading": "Technische Kernmerkmale",
+    "specsHeading": "Technische Spezifikationsbereiche",
+    "applicationsHeading": "Typische Anwendungsgebiete",
+    "faqHeading": "Häufige technische Fragen",
+    "ctaHeading": "Benötigen Sie ein modellspezifisches Datenblatt?",
+    "ctaSub": "Nennen Sie uns Prüflingsgewicht, Umgebungstemperatur und Prüfnorm – Sie erhalten binnen 24 Werkstunden eine Auslegung inklusive FAT-Checkliste.",
+    "ctaButton": "Angebot anfordern",
+    "ctaEmail": "E-Mail an sales@100freeze.com",
+    "requestSkuQuote": "Dieses Modell anfragen",
+    "tableHeaders": {
+      "criterion": "Auswahlkriterium",
+      "cts250": "100F-CTS-250B (Bioprocess)",
+      "evts480": "100F-EVTS-480 (2-Zonen EV)",
+      "evts1000": "100F-EVTS-1000 (3-Zonen EV)"
+    }
+  },
+  "products": [
+    {
+      "slug": "thermal-shock-chamber",
+      "name": "Kaskaden -86 °C Bioprocess- & EV-Batterie-Temperaturschockprüfkammern",
+      "shortName": "-86 °C Temperaturschockkammern",
+      "subtitle": "Kontrolliertes Kryo-Freeze-Thaw für Biopharma sowie 2- und 3-Zonen-Thermoschock für EV-Zellen und Module",
+      "description": "Zweistufige Kaskaden-Prüfkammern für anspruchsvolle -86 °C Freeze-Thaw-Prozesse in der Bioprozesstechnik sowie schnelle Heiß-/Kalt-Temperaturschockprüfungen an Lithium-Ionen-EV-Zellen, Batteriemodulen und SiC-Leistungselektronik. Lieferbar in elektropolierter SUS-316L-Ausführung oder mit EV-Batteriesicherheits-Interlocks.",
+      "heroImage": "/images/thermal-shock-chamber.webp",
+      "heroImageAlt": "Industrielle -86 Grad Kaskaden-Temperaturschockprüfkammer für EV-Batterie- und Bioprozessprüfungen",
+      "specNote": "Basiswerte der Baureihen 100F-CTS und 100F-EVTS. Endgültige Anschlussleistung, Kühlwasserbedarf und Druckentlastungsquerschnitt werden anhand der aktiven Verlustleistung Ihres Prüflings im Projekt-Datenblatt festgelegt.",
+      "isBlueOcean": true,
+      "specs": [
+        { "label": "Kältezone / Tieftemp.", "value": "Bis -86 °C (Kaskade)" },
+        { "label": "Heißzone", "value": "+60 °C bis +180 °C" },
+        { "label": "Prüfraumvolumen", "value": "250 L / 480 L / 1.000 L" },
+        { "label": "Wechselzeit", "value": "<= 5 s Klappe / <= 10 s Korb" },
+        { "label": "Erholzeit", "value": "<= 5 min (bei Nennlast)" },
+        { "label": "Verdichter", "value": "Bitzer / Secop / Copeland Kaskade" },
+        { "label": "Sicherheitspaket", "value": "Berstklappe, H2/CO, Flamme, N2/CO2" },
+        { "label": "Prüfnormen", "value": "IEC 60068-2-14, UN 38.3, ICH" }
+      ],
+      "features": [
+        {
+          "title": "Zweistufige Low-GWP-Kaskadenkälte",
+          "description": "R449A in der Hochstufe kombiniert mit R508B (optional natürliches R170) in der Tiefstufe sorgt für schnelle Rückkühlung des Kältespeichers und stabile -86 °C bei Zyklusbetrieb."
+        },
+        {
+          "title": "EV-Batteriesicherheitspaket ab Werk",
+          "description": "Dachseitige Druckentlastungsöffnung, H2/CO/VOC-Gassensorik, optischer Flammendetektor, N2/CO2-Spülanschluss und potentialfreier Abschaltkontakt für externe Batteriezyklierer."
+        },
+        {
+          "title": "Stationäre 3-Zonen-Kammer für aktive Verkabelung",
+          "description": "Die 100F-EVTS-1000 schaltet Heiß- und Kaltluft über pneumatische Klappen statt eines bewegten Prüfgutkorbs – ideal für aktive HV-Lade-/Entladeleitungen und BMS-Kabelbäume."
+        },
+        {
+          "title": "Hygienisches SUS 316L & Audit-Protokollierung",
+          "description": "Für die Bioprozesstechnik (100F-CTS-250B) unterstützen elektropolierter Edelstahl SUS 316L, Rampen von 0,5–5,0 °C/min sowie Siemens-SPS/OPC-UA Ihre interne IQ/OQ- und 21-CFR-Part-11-Validierung."
+        }
+      ],
+      "applications": [
+        "2D/3D-Einweg-Bioprozessbeutel Freeze-Thaw",
+        "mRNA- & mAb-Wirkstoff-Kryokonditionierung",
+        "EV-Lithiumzelle UN 38.3 T2 Thermoschock",
+        "Aktive EV-Batteriemodul-Temperaturwechsel",
+        "SiC- / IGBT-Traktionswechselrichter-Tests",
+        "HV-Stromschienen- & TIM-Zuverlässigkeitsprüfung"
+      ],
+      "skus": [
+        {
+          "code": "100F-CTS-250B",
+          "name": "Kaskaden -86 °C Bioprocess Freeze-Thaw- & Kryostabilitätskammer",
+          "badge": "Bioprozesstechnik / SUS 316L",
+          "image": "/images/sku-cts-250-bioprocess.webp",
+          "imageAlt": "100F-CTS-250B Edelstahl-Kaskadenkammer bis -86 Grad für Bioprocess Freeze-Thaw",
+          "summary": "Temperaturgeregelte Einfrier-, Auftau- und -86 °C Kryostabilitätskammer für Einweg-Bioprozessbeutel, Kryoröhrchen und Bulk-Biologika mit elektropoliertem SUS-316L-Innenraum.",
+          "specs": [
+            { "label": "Nutzvolumen", "value": "250 L (SUS 316L, Ra <= 0,4 um)" },
+            { "label": "Temperaturbereich", "value": "-86 °C bis +60 °C" },
+            { "label": "Rampenrate", "value": "0,5 bis 5,0 °C/min programmierbar" },
+            { "label": "Homogenität / Konstanz", "value": "±1,5 °C bei -80 °C / ±0,5 °C" },
+            { "label": "Kaskadensystem", "value": "Bitzer / Secop, R449A + R508B" },
+            { "label": "Steuerung & Daten", "value": "Siemens S7-1200, 10\" HMI, OPC UA" },
+            { "label": "Netzanschluss", "value": "380–415 V 3Ph 50/60 Hz (~9,5 kW)" },
+            { "label": "Validierungspaket", "value": "9-Punkt-Werks-FAT & IQ/OQ-Doku" }
+          ],
+          "useCases": [
+            "Kontrolliertes Einfrieren und Auftauen von 5-L- bis 20-L-Bioprozessbeuteln",
+            "Simulation von Kühlketten-Temperaturabweichungen (-80 °C bis +25 °C)",
+            "Kryokonditionierung von Biologika und Zelltherapie-Ausgangsstoffen"
+          ]
+        },
+        {
+          "code": "100F-EVTS-480",
+          "name": "2-Zonen -75 °C / +150 °C EV-Zell- & Modul-Temperaturschockkammer",
+          "badge": "2-Zonen-Korb / EV-Batterie",
+          "image": "/images/sku-evts-480-battery.webp",
+          "imageAlt": "100F-EVTS-480 Zweizonen-Temperaturschockprüfkammer für EV-Batteriezellen",
+          "summary": "Pneumatische Zweizonen-Lift-Temperaturschockkammer für ultraschnelle Extremtemperaturwechsel an prismatischen, Pouch- und Rundzellen sowie kompakten BMS-Baugruppen.",
+          "specs": [
+            { "label": "Prüfkorbvolumen", "value": "480 L (80 kg Traglast)" },
+            { "label": "Prüfbereich", "value": "-75 °C bis +150 °C (Kältespeicher -86 °C)" },
+            { "label": "Wechsel / Erholzeit", "value": "<= 10 s Transfer / <= 5 min Erholung" },
+            { "label": "Sicherheitspaket", "value": "Druckentlastung, H2/CO, Flamme, N2" },
+            { "label": "Durchführungen", "value": "2 x 100 mm isolierte Kabelports" },
+            { "label": "Kaskadenverdichter", "value": "Bitzer / Copeland halbhermetisch" },
+            { "label": "Netzanschluss", "value": "380–415 V oder 480 V 3Ph (~24 kW)" },
+            { "label": "Prüfverfahren", "value": "UN 38.3 T2, IEC 60068-2-14 Na" }
+          ],
+          "useCases": [
+            "Schneller Temperaturschock an EV-Zellen und Cell-to-Pack-Baugruppen",
+            "Thermische Belastungsprüfung von BMS-Leiterplatten und Schützen",
+            "Vorqualifizierung von Batteriemodulen vor externer Laborzertifizierung"
+          ]
+        },
+        {
+          "code": "100F-EVTS-1000",
+          "name": "3-Zonen -86 °C Stationäre EV-Modul- & Leistungselektronik-Thermoschockkammer",
+          "badge": "3-Zonen Stationär / Aktiv-HV",
+          "image": "/images/sku-evts-1000-walkin.webp",
+          "imageAlt": "100F-EVTS-1000 stationäre Dreizonen-Temperaturschockprüfkammer mit 1000 Liter Nutzraum",
+          "summary": "Stationäre Dreizonen-Temperaturschockkammer ohne Korbbewegung, damit schwere EV-Batteriemodule und SiC-Wechselrichter während des gesamten Zyklus live verkabelt bleiben.",
+          "specs": [
+            { "label": "Prüfraumvolumen", "value": "1.000 L (250 kg Bodenlast)" },
+            { "label": "Zonentemperaturen", "value": "-86 °C Kalt / Umgebung / +180 °C Heiß" },
+            { "label": "Prüfbereich & Klappe", "value": "-70 °C bis +150 °C / <= 5 s Klappen" },
+            { "label": "Taupunktspülung", "value": "Trockenluft / N2 (-40 °C Taupunkt)" },
+            { "label": "HV-Durchführungen", "value": "4 x 100 mm Zyklierer- & Messports" },
+            { "label": "Sicherheitsinterlocks", "value": "Multigas, HV-Abschaltrelais, CO2-Port" },
+            { "label": "Verflüssigung", "value": "Wassergekühlt oder Luft-Split" },
+            { "label": "Netzanschluss", "value": "380–415 V oder 480 V 3Ph (~38 kW)" }
+          ],
+          "useCases": [
+            "Aktive Lade-/Entlade-Temperaturschocktests an EV-Batteriemodulen",
+            "Zuverlässigkeitsprüfung von SiC/IGBT-Invertern und On-Board-Ladern",
+            "Kryo-Zyklierung schwerer Stromschienen, Kühlverteiler und Strukturklebstoffe"
+          ]
+        }
+      ],
+      "selectionGuide": [
+        {
+          "criterion": "Hauptprüfling",
+          "cts250": "Bioprozessbeutel, Vials, Bulk-Biologika",
+          "evts480": "EV-Zellen, BMS-Module, Kleinbaugruppen",
+          "evts1000": "Live verkabelte EV-Module & Inverter"
+        },
+        {
+          "criterion": "Temperaturprofil",
+          "cts250": "Geregelte Rampe (0,5–5 °C/min)",
+          "evts480": "2-Zonen-Liftkorb-Schock (<= 10 s)",
+          "evts1000": "3-Zonen-Klappen-Schock (<= 5 s), stationär"
+        },
+        {
+          "criterion": "Traglast & Verkabelung",
+          "cts250": "Hygienische Horden, 50 kg Nutzlast",
+          "evts480": "80 kg Prüfkorb, 2x 100 mm Ports",
+          "evts1000": "250 kg Bodenlast, 4x 100 mm HV-Ports"
+        },
+        {
+          "criterion": "Innenraum & Hygiene",
+          "cts250": "Elektropoliert SUS 316L (Ra <= 0,4 um)",
+          "evts480": "Verstärkter SUS 304, korrosionsdicht",
+          "evts1000": "Schwerlast-SUS 304 + -40 °C Trockenluft"
+        },
+        {
+          "criterion": "Sicherheit & Doku",
+          "cts250": "Audit-Trail, PT100-Mapping, IQ/OQ",
+          "evts480": "Berstklappe, H2/CO-Sensor, N2-Spülung",
+          "evts1000": "Multigas, Zyklierer-Trip-Relais, CO2-Port"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wann sollten Sie die stationäre 3-Zonen-Kammer (100F-EVTS-1000) statt der 2-Zonen-Korbkammer (100F-EVTS-480) wählen?",
+          "a": "Wählen Sie die stationäre 100F-EVTS-1000, sobald Prüflinge aktive Hochvoltleitungen, Kühlmittelschläuche oder mehr als 80 kg Eigengewicht besitzen, da pneumatische Klappen den Luftstrom umschalten, ohne das Prüfgut zu bewegen. Die 100F-EVTS-480 eignet sich optimal für passive EV-Zellen und kompakte Module mit geringerer Stellfläche."
+        },
+        {
+          "q": "Wie werden die Sicherheitsinterlocks mit Ihrem Batteriezyklierer gekoppelt?",
+          "a": "Beide EV-Thermoschockmodelle verfügen über potentialfreie Melde- und Abschaltrelais für H2/CO-Gassensor, Flammen-/Rauchmelder und Übertemperaturschutz. Im Ereignisfall unterbricht die Kammer die Heizung, aktiviert die Spül-/Abluftsequenz und sendet sofort ein Abschalt-Signal an Ihren externen Zyklierer."
+        },
+        {
+          "q": "Eignet sich die 100F-CTS-250B für validierte pharmazeutische Freeze-Thaw-Prozesse?",
+          "a": "Ja. Die Siemens-S7-1200-SPS mit 10-Zoll-HMI unterstützt mehrstufige Einfrier-, Halte- und Auftaurampen mit Benutzerrollen, Audit-Trail-Export über OPC UA/Modbus TCP sowie optionalem 9-Punkt-Werks-Mapping und IQ/OQ-Unterlagen für Ihre interne Qualifizierung."
+        }
+      ]
+    },
+    {
+      "slug": "freeze-dryer",
+      "name": "Industrieller Gefriertrockner",
+      "shortName": "Gefriertrockner",
+      "subtitle": "Vakuum-Lyophilisationsanlagen für Lebensmittel, Tiernahrung und Pharmaproduktion",
+      "description": "Industrielle Vakuum-Gefriertrockner von 100Freeze ermöglichen reproduzierbare Gefriertrocknung für Lebensmittelverarbeitung, Spezialitätenkaffee, Tiernahrung und pharmazeutische Wirkstoffe. Ausgerüstet mit Danfoss- oder Bitzer-Verdichtern, SUS-316L-Produktkontaktflächen und SPS-Rezeptsteuerung.",
+      "heroImage": "/images/freeze-dryer.webp",
+      "heroImageAlt": "Industrieller Edelstahl-Vakuum-Gefriertrockner von 100Freeze",
+      "specNote": "Typische Leistungsbereiche unserer Gefriertrockner-Baureihe. Modellspezifische Datenblätter (Stellfläche, Eiskondensator-Kapazität, Anschlusswert, Kältemittelfüllmenge) erstellen wir projektspezifisch.",
+      "specs": [
+        { "label": "Stellfläche", "value": "1 bis 50 m2" },
+        { "label": "Stellflächentemp.", "value": "-55 °C bis +70 °C" },
+        { "label": "Eiskondensator", "value": "Bis -75 °C" },
+        { "label": "Endvakuum", "value": "<= 2,7 Pa" },
+        { "label": "Verdichter", "value": "Danfoss / Bitzer / Copeland" },
+        { "label": "Steuerung", "value": "Siemens-SPS + HMI-Touchscreen" },
+        { "label": "Kältemittel", "value": "R449A / R507 (Low-GWP-Optionen)" },
+        { "label": "Produktkontakt", "value": "Edelstahl SUS 316L" }
+      ],
+      "features": [
+        {
+          "title": "Bitzer- & Danfoss-Verdichterverbund",
+          "description": "Weltweit wartbare Industrieverdichter für den 24/7-Dauerbetrieb mit hoher Eisbindeleistung im Kondensator."
+        },
+        {
+          "title": "SPS-Rezept- & Vakuumregelung",
+          "description": "Programmierbare Heizkurven und automatische Vakuumregelung gewährleisten konstante Restfeuchte inklusive vollständiger Chargenaufzeichnung."
+        },
+        {
+          "title": "CIP-/SIP-fähige Hygieneausführung",
+          "description": "Orbitalgeschweißte Rohrleitungen, SUS-316L-Horden und optionale CIP-/SIP-Module erfüllen hohe Hygieneanforderungen in Food und Pharma."
+        },
+        {
+          "title": "Modulare Horden- & Vial-Konzepte",
+          "description": "Anpassbare Stellflächenabstände, Strahlungs- oder Kontaktheizung sowie optionale Verschlusskolben für pharmazeutische Vials."
+        }
+      ],
+      "applications": [
+        "Gefriertrocknung von Pet-Food & Snacks",
+        "Spezialitäten- & Instantkaffee-Lyophilisation",
+        "Obst-, Beeren- & Gemüseverarbeitung",
+        "Pharmazeutische Wirkstofftrocknung (API)",
+        "Probiotika- & Starterkultur-Konservierung",
+        "Pflanzenextrakte & Nutraceuticals"
+      ],
+      "faqs": [
+        {
+          "q": "Wie dimensionieren wir die passende Gefriertrockner-Größe für Ihre Chargenmenge?",
+          "a": "Die Chargenleistung reicht je nach Feuchtegehalt, Beladungsdichte (typisch 8 bis 15 kg/m2) und eutektischem Gefrierpunkt von 10 kg bis 2.000 kg Nassware pro Zyklus. Nennen Sie uns Ihr Produkt und den Tagesbedarf für eine genaue Stellflächenberechnung."
+        },
+        {
+          "q": "Welche Verdichter- und Vakuumpumpenfabrikate sind verfügbar?",
+          "a": "Standardmäßig verbauen wir Bitzer-, Danfoss- oder Copeland-Verdichter in Kombination mit Leybold-, Edwards- oder Busch-Vakuumpumpen entsprechend Ihrer Servicestruktur."
+        },
+        {
+          "q": "Welche Prüfungen umfasst die Werksabnahme (FAT)?",
+          "a": "Jede Anlage durchläuft vor dem Versand eine Vakuum-Leckratenprüfung, Stellflächen-Temperaturverteilungsmessung, Kondensator-Abkühltest sowie einen vollständigen SPS-Rezept-Trockenlauf mit Protokoll."
+        }
+      ]
+    },
+    {
+      "slug": "ultra-low-freezer",
+      "name": "-86 °C Ultratiefkühlschrank",
+      "shortName": "-86 °C Ultratiefkühlschränke",
+      "subtitle": "Kaskaden-Tiefkühlschränke für Biobanken, Impfstoffe und Laborproben",
+      "description": "Ultratiefkühlschränke von 100Freeze sichern konstante Lagertemperaturen von -40 °C bis -86 °C für biologische Proben, Impfstoffe, Enzyme und klinische Materialien – mit zweistufiger Kaskadenkühlung, VIP-Vakuumisolierpaneelen und redundanter Alarmierung.",
+      "heroImage": "/images/ultra-low-freezer.webp",
+      "heroImageAlt": "-86 Grad Ultratiefkühlschrank in Standbauweise mit isolierten Innentüren für Labor und Biobank",
+      "specNote": "Typische Kennwerte unserer Ultratiefkühlschrank-Familie. Modellspezifische Datenblätter (Nutzinhalt, Abkühlzeit, Wärmeabgabe, Rack-Kapazität) senden wir Ihnen gerne auf Anfrage.",
+      "specs": [
+        { "label": "Temperaturbereich", "value": "-40 °C bis -86 °C" },
+        { "label": "Nutzinhalt", "value": "100 L bis 830 L" },
+        { "label": "Temperaturhomogenität", "value": "±2,0 °C" },
+        { "label": "Verdichter", "value": "Zweistufige Secop-/Danfoss-Kaskade" },
+        { "label": "Isolierung", "value": "VIP + hochdichter PU-Schaum (130 mm)" },
+        { "label": "Regler", "value": "Mikroprozessor-PID + RS485 / USB" },
+        { "label": "Alarmsystem", "value": "Akustisch, optisch, Relais & Fernalarm" },
+        { "label": "Backup-Option", "value": "CO2- / LN2-Notkühlung vorbereitet" }
+      ],
+      "features": [
+        {
+          "title": "Zweistufige Kaskadenkühlung",
+          "description": "Aufeinander abgestimmte Secop-/Danfoss-Kaskadenverdichter bieten schnelle Abkühlung auf -80 °C und kurze Erholzeiten nach Türöffnungen."
+        },
+        {
+          "title": "VIP + PU Verbundisolierung",
+          "description": "Vakuumisolierpaneele mit 130 mm PU-Schaum minimieren den Wärmeeintrag, senken den Tagesstromverbrauch und erhöhen die Stellkapazität für Kryoboxen."
+        },
+        {
+          "title": "Mehrstufiger Probenschutz",
+          "description": "Separate Innentüren reduzieren Kälteverluste; Über-/Untertemperatur-, Netzausfall-, Tür-offen- und akkugepufferte Fernalarme schützen sensible Bestände."
+        },
+        {
+          "title": "Rückverfolgbare Datenaufzeichnung",
+          "description": "Integrierter USB-Datenlogger und RS485-/Modbus-Schnittstelle binden den Schrank direkt an Labor-Überwachungssysteme an."
+        }
+      ],
+      "applications": [
+        "Impfstoff- & mRNA-Tiefkühllagerung",
+        "Biobanken & Gewebearchive",
+        "Lagerung von Enzymen & Reagenzien",
+        "Plasma- & Blutfraktionslagerung",
+        "Zelllinien- & Mikrobenbanken",
+        "Archivierung klinischer Studienproben"
+      ],
+      "faqs": [
+        {
+          "q": "Wie lange dauert das Abkühlen von Raumtemperatur auf -80 °C?",
+          "a": "Im Leerzustand beträgt die typische Abkühlzeit von 25 °C Umgebungstemperatur auf -80 °C je nach Nutzinhalt (100 L bis 830 L) etwa 3,5 bis 5 Stunden."
+        },
+        {
+          "q": "Lässt sich eine CO2- oder LN2-Notkühlung werkseitig integrieren?",
+          "a": "Ja. Alle Standmodelle können ab Werk mit automatischer CO2- (-70 °C) oder LN2-Notkühlung (-80 °C) ausgerüstet werden, die bei längeren Stromausfällen selbstständig eingreift."
+        }
+      ]
+    },
+    {
+      "slug": "humidity-chamber",
+      "name": "Konstantklima- & Feuchteprüfkammer",
+      "shortName": "Klimaprüfkammern",
+      "subtitle": "Programmierbare Klimakammern für pharmazeutische Stabilitäts- und Zuverlässigkeitsprüfungen",
+      "description": "Konstantklima- und Feuchteprüfkammern von 100Freeze liefern präzise reproduzierbare Klimabedingungen für pharmazeutische ICH-Q1A-Stabilitätsstudien, Elektronik-Zuverlässigkeitstests und Materialalterung mit Low-GWP-Kältemittel R449A.",
+      "heroImage": "/images/humidity-chamber.webp",
+      "heroImageAlt": "Programmierbare Konstantklima- und Feuchteprüfkammer aus Edelstahl mit Touchscreen-Regler",
+      "specNote": "Typische Kennwerte unserer Klimaprüfkammer-Baureihe. Detaillierte Modelldatenblätter (Prüfraumvolumen, Änderungsraten, Schalldruckpegel, Wasseranschluss) erhalten Sie auf Anfrage.",
+      "specs": [
+        { "label": "Temperaturbereich", "value": "-40 °C bis +150 °C" },
+        { "label": "Feuchtebereich", "value": "20 % bis 98 % r. F." },
+        { "label": "Temperaturkonstanz", "value": "±0,5 °C" },
+        { "label": "Feuchtekonstanz", "value": "±2,5 % r. F." },
+        { "label": "Prüfraumvolumen", "value": "80 L bis 1.000 L" },
+        { "label": "Regler", "value": "7\" Touchscreen-SPS (100 Programme)" },
+        { "label": "Kältemittel", "value": "R449A (Low-GWP, EU-F-Gase-konform)" },
+        { "label": "Bauweise", "value": "SUS 304 innen / pulverbeschichtet außen" }
+      ],
+      "features": [
+        {
+          "title": "Präzisions-PID-Regelung mit PT100",
+          "description": "Ausbalancierte Heizung, Entfeuchtung und Dampfbefeuchtung halten enge Toleranzen von ±0,5 °C und ±2,5 % r. F. über Langzeit-ICH-Studien."
+        },
+        {
+          "title": "100 frei programmierbare Prüfprofile",
+          "description": "Dauerklima- oder mehrstufige Rampen-/Halteprogramme mit Ethernet-/USB-Export sowie automatischem Wiederanlauf nach Netzausfall."
+        },
+        {
+          "title": "Homogene Luftführung nach IEC 60068",
+          "description": "Strömungsoptimierte Leitbleche sichern eine gleichmäßige räumliche Temperatur- und Feuchteverteilung über sämtliche Einschubebenen."
+        },
+        {
+          "title": "Geschlossenes VE-Wassermanagement",
+          "description": "Automatische VE-Wasserversorgung mit Füllstandsüberwachung und Kondensatrückführung für unterbrechungsfreien 365-Tage-Dauerbetrieb."
+        }
+      ],
+      "applications": [
+        "ICH-Q1A-Stabilitätsprüfungen (Pharma)",
+        "Leiterplatten- & Bauteil-Zuverlässigkeit",
+        "Beschleunigte Polymer- & Beschichtungsalterung",
+        "Haltbarkeitsprüfungen für Lebensmittel",
+        "Automotive-Sensorik- & Innenraumtests",
+        "Verpackungs-Feuchtebarriere-Qualifizierung"
+      ],
+      "faqs": [
+        {
+          "q": "Welche Prüfnormen unterstützen Ihre Klimaprüfkammern?",
+          "a": "Die Kammern lassen sich für ICH-Q1A-Langzeit- und beschleunigte Stabilitätsprüfungen (z. B. 25 °C / 60 % r. F., 40 °C / 75 % r. F.), IEC 60068-2 Feuchte-Wärme-/Kälteprüfungen sowie ASTM D4332 konfigurieren."
+        },
+        {
+          "q": "Sind die Kammern für unterbrechungsfreie Langzeittests ausgelegt?",
+          "a": "Ja. Dauerbetriebsfeste Verdichterregelung, unabhängige Übertemperaturbegrenzer und automatische VE-Wassernachspeisung gehören für mehrwöchige und ganzjährige Prüfungen zum Standard."
+        }
+      ]
+    }
+  ],
+  "industries": {
+    "title": "Branchen, die wir beliefern",
+    "subtitle": "Abgestimmte Kälte- und Umweltprüftechnik für EV-Batterieprüflabore, Bioprozesstechnik, Pharmastabilität und gewerbliche Lebensmittelverarbeitung.",
+    "relatedEquipment": "Empfohlene Anlagen",
+    "ctaQuote": "Branchenanforderung besprechen",
+    "items": [
+      {
+        "slug": "ev-battery-power",
+        "name": "EV-Batterie & Leistungselektronik",
+        "description": "2-Zonen- und stationäre 3-Zonen-Temperaturschockprüfkammern bis -86 °C mit Druckentlastungsklappe, H2/CO/VOC-Sensorik, Zyklierer-Abschaltrelais und 100-mm-HV-Durchführungen für UN 38.3 und IEC 60068.",
+        "image": "/images/ev-battery-lab.webp",
+        "imageAlt": "Prüflabor für EV-Lithium-Batteriemodule mit Umweltprüfkammer-Messtechnik",
+        "relatedProducts": ["thermal-shock-chamber", "humidity-chamber"]
+      },
+      {
+        "slug": "bioprocessing-pharma",
+        "name": "Bioprozesstechnik & Pharmaindustrie",
+        "description": "Elektropolierte SUS-316L -86 °C Freeze-Thaw-Kammern für 2D/3D-Einwegbeutel, Pharma-Gefriertrockner, Ultratiefkühlschränke und ICH-Q1A-Stabilitätskammern mit OPC-UA-Protokollierung und IQ/OQ-Dokumentation.",
+        "image": "/images/pharma-lab.webp",
+        "imageAlt": "Pharmazeutisches Reinraumlabor mit Ultratiefkühl- und Stabilitätsprüftechnik",
+        "relatedProducts": ["thermal-shock-chamber", "freeze-dryer", "ultra-low-freezer", "humidity-chamber"]
+      },
+      {
+        "slug": "food-processing",
+        "name": "Lebensmittel- & Pet-Food-Verarbeitung",
+        "description": "Leistungsstarke Vakuum-Gefriertrockner für Tiernahrung, Spezialitätenkaffee, Obst und Probiotika mit gleichmäßiger Stellflächenbeheizung, SUS-316L-Horden und reproduzierbarer SPS-Steuerung.",
+        "image": "/images/food-processing.webp",
+        "imageAlt": "Industrielle Edelstahl-Vakuum-Gefriertrocknungsanlage für Lebensmittel",
+        "relatedProducts": ["freeze-dryer", "humidity-chamber"]
+      },
+      {
+        "slug": "laboratory-research",
+        "name": "Forschungslabore & Biobanken",
+        "description": "Low-GWP Kaskaden-Ultratiefkühlschränke bis -86 °C und programmierbare Klimaprüfkammern für Probenarchive, Werkstoffalterung und Forschungsinstitute mit geringem Energiebedarf und Fernalarm.",
+        "image": "/images/ultra-low-freezer.webp",
+        "imageAlt": "Labor-Ultratiefkühlschrank bis -86 Grad zur Lagerung biologischer Proben",
+        "relatedProducts": ["ultra-low-freezer", "humidity-chamber", "thermal-shock-chamber"]
+      }
+    ]
+  },
+  "applicationsPage": {
+    "title": "Industrielle Anwendungen",
+    "subtitle": "Erfahren Sie, wie 100Freeze Kryo-, Lyophilisations- und Temperaturschockanlagen konkrete Produktions- und Prüfanforderungen abdecken.",
+    "viewProduct": "Anlagendaten ansehen",
+    "items": [
+      {
+        "title": "EV-Zell- & Modul-Temperaturschock (UN 38.3 / IEC 60068)",
+        "description": "Schnelle -75 °C / +150 °C Liftkorb- oder stationäre 3-Zonen-Klappenwechsel mit H2/CO-Gasdetektion, Druckentlastung, N2-Spülung und Zyklierer-Abschaltinterlock.",
+        "image": "/images/sku-evts-480-battery.webp",
+        "imageAlt": "EV-Batterie-Temperaturschockprüfkammern im Prüffeld",
+        "productSlug": "thermal-shock-chamber"
+      },
+      {
+        "title": "Bioprocess-Einwegbeutel Freeze-Thaw (-86 °C)",
+        "description": "Geregeltes Einfrieren und Auftauen mit 0,5 bis 5,0 °C/min in elektropolierten SUS-316L-Kammern für mAb- und mRNA-Wirkstoffbeutel inklusive elektronischem Chargenprotokoll.",
+        "image": "/images/sku-cts-250-bioprocess.webp",
+        "imageAlt": "SUS-316L -86 Grad Bioprocess Freeze-Thaw-Kryokammer",
+        "productSlug": "thermal-shock-chamber"
+      },
+      {
+        "title": "Aktive SiC-Inverter- & Leistungselektronik-Zyklierung",
+        "description": "Stationäre 1.000-L-Dreizonenkammer mit 250 kg Bodenlast, vier 100-mm-HV-Durchführungen und -40 °C Taupunkt-Trockenluftspülung gegen Betauung im Betrieb.",
+        "image": "/images/sku-evts-1000-walkin.webp",
+        "imageAlt": "Stationäre 1000-Liter-Dreizonen-Temperaturschockkammer für Leistungselektronik",
+        "productSlug": "thermal-shock-chamber"
+      },
+      {
+        "title": "Pet-Food- & Spezialitätenkaffee-Gefriertrocknung",
+        "description": "Industrielle Stellflächen von 1 bis 50 m2 mit programmierbaren Sublimationskurven und -75 °C Eiskondensatoren zum Erhalt von Struktur, Nährstoffen und Aroma.",
+        "image": "/images/freeze-dryer.webp",
+        "imageAlt": "Industrieller Vakuum-Gefriertrockner für Lebensmittel und Kaffee",
+        "productSlug": "freeze-dryer"
+      },
+      {
+        "title": "Impfstoff- & Biobank-Tiefkühllagerung (-86 °C)",
+        "description": "VIP-isolierte Kaskadenschränke von 100 L bis 830 L mit getrennten Innentüren, USB-/RS485-Protokollierung und optionaler automatischer CO2-/LN2-Notkühlung.",
+        "image": "/images/ultra-low-freezer.webp",
+        "imageAlt": "Medizinischer -86 Grad Ultratiefkühlschrank für Biobanken",
+        "productSlug": "ultra-low-freezer"
+      },
+      {
+        "title": "ICH-Q1A-Pharmastabilität & Elektronikalterung",
+        "description": "Unterbrechungsfreier 365-Tage-Klima- und Feuchtebetrieb (-40 °C bis +150 °C, 20–98 % r. F.) mit automatischer VE-Wasserzufuhr und Low-GWP-Kältemittel R449A.",
+        "image": "/images/humidity-chamber.webp",
+        "imageAlt": "Konstantklima- und Feuchteprüfkammer für Langzeitprüfungen",
+        "productSlug": "humidity-chamber"
+      }
+    ]
+  },
+  "technologyPage": {
+    "title": "Kälte-, Vakuum- & Regelungstechnik",
+    "subtitle": "Jede 100Freeze Anlage basiert auf erprobten internationalen Verdichter-, Vakuum-, SPS- und Sicherheitsarchitekturen – offen dokumentiert für Ihre technische Prüfung.",
+    "heroImageAlt": "Industrieller Bitzer Kaskaden-Verdichterverbund mit Verflüssiger auf Grundrahmen",
+    "cta": "Komponenten-BOM & Datenblatt anfordern",
+    "items": [
+      {
+        "id": "cascade-compressors",
+        "title": "Zweistufige Kaskadenverdichter-Architektur",
+        "description": "Für -75 °C bis -86 °C Haltetemperaturen und schnelle Thermoschock-Erholzeiten kombinieren wir Hoch- und Tiefstufenverdichter von Bitzer, Danfoss, Secop oder Copeland über gelötete Platten-Kaskadenwärmetauscher mit Ölabscheidern und Heißgas-Bypass.",
+        "specs": ["Bitzer ECOLINE / Halbhermetisch", "Danfoss Optyma & Secop ULT", "Copeland Scroll Hochstufe", "Luft- oder Wasserverflüssigung"]
+      },
+      {
+        "id": "low-gwp-refrigerants",
+        "title": "EU-F-Gase-gerechte Low-GWP-Kältekreise",
+        "description": "Die Hochstufe nutzt standardmäßig R449A (deutlich geringeres GWP als R404A), gekoppelt mit R508B oder optional natürlichem R170 in der Tiefstufe – inklusive Helium-Leckprüfung vor Erstbefüllung.",
+        "specs": ["R449A Hochstufenkreis", "R508B / R170 Tiefstufe", "Gelöteter Kaskaden-Platten-WT", "Helium-Lecktest bei FAT"]
+      },
+      {
+        "id": "battery-safety",
+        "title": "EV-Batterie-Temperaturschock-Sicherheitssystem",
+        "description": "Spezifische Sicherheitsstufen für Lithium-Ionen-Prüfungen: kalibrierte Dach-Druckentlastungsklappe, H2/CO/VOC-Gasmessung, optische Flammenerkennung, automatische N2/CO2-Spülventile sowie potentialfreier Zyklierer-Not-Aus.",
+        "specs": ["Dach-Druckentlastungsklappe", "H2 / CO / VOC Gassensorik", "Optischer Flammen- & Rauchmelder", "Zyklierer-Abschaltrelais"]
+      },
+      {
+        "id": "plc-automation",
+        "title": "Siemens-SPS, HMI & OPC-UA-Datenintegrität",
+        "description": "Siemens S7-1200/1500 Steuerungen mit 7- bis 10-Zoll-Industrie-Touchpanel speichern über 100 Prüfprogramme, PT100-Klasse-A-Messdaten, Benutzerrollen und Modbus-TCP-/OPC-UA-Telemetrie.",
+        "specs": ["Siemens-SPS + 10\" HMI", "PT100 Klasse-A-Mapping", "OPC UA / Modbus TCP / USB", "Auto-Wiederanlauf bei Stromausfall"]
+      },
+      {
+        "id": "vacuum-engineering",
+        "title": "Vakuumtechnik & -40 °C Taupunkt-Trockenluftspülung",
+        "description": "Gefriertrockner nutzen ölgedichtete Drehschieber- oder ölfreie Trockenschraubenpumpen (<= 2,7 Pa) mit Pirani-/Kapazitätsmessung; Thermoschockkammern integrieren Trockenluft- oder N2-Spülung gegen Reifbildung.",
+        "specs": ["Endvakuum <= 2,7 Pa", "Trockenschraube oder Drehschieber", "-40 °C Taupunkt-Spülung", "Automatische Vakuumregelung"]
+      }
+    ]
+  },
+  "oemPage": {
+    "title": "OEM-Sonderbau & Projektauslegung",
+    "subtitle": "Konfigurieren Sie Verdichtermarke, Stellmaße, Netzspannung (400 V 50 Hz / 480 V 60 Hz / 200 V), Kabeldurchführungen, HMI-Sprache und Lackierung mit unterzeichneter Werksabnahme (FAT).",
+    "ctaStart": "OEM-Projekt anfragen",
+    "processHeading": "5-stufiger OEM-Projektablauf",
+    "process": [
+      { "step": "01", "title": "Spezifikationsprüfung", "desc": "Prüflingsmasse, Temperaturprofil, Rampen-/Wechselzeiten, Netzspannung und Medienanschlüsse abstimmen." },
+      { "step": "02", "title": "Plattform & Stückliste", "desc": "Auswahl von Verdichter (Bitzer, Danfoss, Secop, Copeland), SPS und Sicherheitspaket." },
+      { "step": "03", "title": "3D-CAD & R&I-Freigabe", "desc": "Prüfung und Freigabe von Maßzeichnungen, Durchführungen, Schaltplänen und HMI-Masken." },
+      { "step": "04", "title": "Fertigung & Werks-FAT", "desc": "Helium-Lecktest, Abkühlprüfung, 9-Punkt-Temperaturmapping und Interlock-Funktionstest." },
+      { "step": "05", "title": "Exportverpackung & Service", "desc": "ISPM-15-Verpackung, weltweite Logistik sowie Fern- oder Vor-Ort-Inbetriebnahme." }
+    ],
+    "capabilitiesHeading": "Anpassungsumfang",
+    "capabilities": [
+      {
+        "title": "Freie Markenverdichter-Wahl",
+        "description": "Standardisieren Sie auf Bitzer, Danfoss, Secop, Copeland, Embraco oder Tecumseh, damit Ihr Serviceteam lokal verfügbare Ersatzteile nutzen kann."
+      },
+      {
+        "title": "Regionale Elektrik & Sicherheit",
+        "description": "Ausgelegt für 400 V 50 Hz (DACH/EU), 208 V/480 V 60 Hz (Nordamerika) oder 200 V 50/60 Hz (Japan) mit CE-Maschinendokumentation, F-Gase-Konformität und EV-Sicherheitsinterlocks."
+      },
+      {
+        "title": "Private Label & Port-Layout",
+        "description": "Wunschlackierung, lokalisierte HMI-Oberflächen (DE/EN/JA/FR), maßgeschneiderte 50–150-mm-Durchführungen sowie elektropolierte SUS-316L-Innenräume."
+      },
+      {
+        "title": "Dokumentierte FAT & Inbetriebnahme",
+        "description": "Begleitete oder videodokumentierte Werksabnahme mit kalibrierten PT100-Messkurven, Schaltplanordnern und empfohlenen Ersatzteilpaketen."
+      }
+    ],
+    "brandsHeading": "Unterstützte Verdichtermarken",
+    "brandsSub": "Geben Sie Ihre bevorzugte Verdichterplattform in der Anfrage an – unsere Kälteingenieure legen den gesamten Kältekreis darauf aus.",
+    "keyModelsLabel": "Typische Baureihen",
+    "bestForLabel": "Bevorzugter Einsatz",
+    "brands": [
+      { "name": "Bitzer", "country": "Deutschland", "description": "Robuste halbhermetische ECOLINE-Hubkolben- und Schraubenverdichter für große Industrie-Gefriertrockner und -86 °C EV-Temperaturschockprüfkammern.", "models": ["ECOLINE 2-stufig", "CSH Schraube", "Halbhermetische Kaskade"], "bestFor": "100F-EVTS Thermoschock & Groß-Gefriertrockner" },
+      { "name": "Danfoss", "country": "Dänemark", "description": "Maneurop-Hubkolben- und Scrollverdichter für zuverlässigen Dauerbetrieb mit flächendeckendem weltweitem Servicenetz.", "models": ["Maneurop MTZ", "Optyma Plus", "Scroll MLZ"], "bestFor": "Industrie-Gefriertrockner & Klimakammern" },
+      { "name": "Secop", "country": "Deutschland", "description": "Spezialisierte hermetische Verdichter für medizinische -86 °C Ultratiefkühlschränke und kompakte Bioprocess-Kryokammern.", "models": ["SC/DL Serie", "ULT-Kaskade", "Drehzahlgeregelt"], "bestFor": "-86 °C Ultratiefkühlschränke & 100F-CTS-250B" },
+      { "name": "Copeland", "country": "USA", "description": "Scroll- und Discus-Verdichter mit geringen Vibrationen und hohem Wirkungsgrad – insbesondere für 60-Hz-Anlagen.", "models": ["Copeland Scroll ZB/ZF", "Stream", "Discus"], "bestFor": "60-Hz-Gefriertrockner & Stabilitätskammern" },
+      { "name": "Embraco", "country": "Brasilien / Global", "description": "Kompakte hermetische und drehzahlgeregelte Verdichter für Tisch- und mittelgroße Laborklimakammern.", "models": ["NEU / NJ Serie", "EMX", "Variable-Speed"], "bestFor": "Kompakte Labor- & Klimaprüfkammern" },
+      { "name": "Tecumseh", "country": "USA", "description": "Weltweit breit gelagerte Gewerbekälteverdichter für wirtschaftliche regionale Ersatzteilverfügbarkeit.", "models": ["CAJ / TAJ", "FH2 Serie", "AE / AJ"], "bestFor": "Standard-Kälte- & Umweltprüfkammern" }
+    ],
+    "ctaHeading": "Bereit für Ihre projektspezifische Auslegung?",
+    "ctaSub": "Senden Sie Ihr Temperaturprofil und Ihre Anschlussdaten an sales@100freeze.com oder nutzen Sie unser technisches RFQ-Formular.",
+    "ctaPrimary": "OEM-Angebot anfordern",
+    "ctaSecondary": "Produktkatalog ansehen"
+  },
+  "resourcesPage": {
+    "title": "Auswahlhilfen & Fachinformationen",
+    "subtitle": "Praxisnahe Planungsunterlagen zur Kammerauslegung, Wahl der Kaskadenarchitektur und Vorbereitung der Medienanschlüsse vor der Bestellung.",
+    "requestDatasheet": "Datenblatt per RFQ anfordern",
+    "sections": [
+      {
+        "category": "Auslegungs-Checklisten",
+        "items": [
+          {
+            "title": "2-Zonen- vs. 3-Zonen-EV-Temperaturschockprüfkammer",
+            "summary": "Vergleich zwischen Liftkorb-Geschwindigkeit (100F-EVTS-480) und stationärer Prüfung aktiv verkabelter HV-Module (100F-EVTS-1000) samt Gas-Interlocks.",
+            "href": "/products/thermal-shock-chamber"
+          },
+          {
+            "title": "Dimensionierung für Bioprocess-Freeze-Thaw (-86 °C SUS 316L)",
+            "summary": "Kernparameter der 100F-CTS-250B: Beutelgrößen (5–20 L), lineare Abkühlrampen (0,5–5 °C/min) und PT100-Messstellenplan.",
+            "href": "/products/thermal-shock-chamber"
+          },
+          {
+            "title": "Stellflächen- & Feuchteauslegung für Gefriertrockner",
+            "summary": "Ermittlung der benötigten Stellfläche (1 bis 50 m2) anhand von Nassgewicht, Beladungsdichte (8–15 kg/m2) und Eiskondensatorkapazität.",
+            "href": "/products/freeze-dryer"
+          }
+        ]
+      },
+      {
+        "category": "Konformität & Standortvorbereitung",
+        "items": [
+          {
+            "title": "EU-F-Gase-Verordnung & Low-GWP-Kältemittelkreise",
+            "summary": "Warum 100Freeze auf R449A in der Hochstufe kombiniert mit R508B oder R170 in der Kaskaden-Tiefstufe für langfristige Wartbarkeit in Europa setzt.",
+            "href": "/technology"
+          },
+          {
+            "title": "Checkliste: Drehstrom, Rückkühlung & Abluftführung",
+            "summary": "Vorplanung für 400 V / 480 V Einspeisung, Kaltwasserkreislauf vs. Luftverflüssigung sowie sichere Abführung über die Druckentlastungsklappe.",
+            "href": "/oem"
+          },
+          {
+            "title": "Werksabnahme (FAT) & IQ/OQ-Dokumentationspaket",
+            "summary": "Standardisiertes 9-Punkt-Temperaturmapping, Helium-Leckprüfprotokoll, Stromlaufpläne und begleitete Remote-FAT-Abnahmen.",
+            "href": "/quote"
+          }
+        ]
+      }
+    ],
+    "customDocTitle": "Modelldatenblätter, 3D-STEP-Dateien oder R&I-Schemata anfordern",
+    "customDocSub": "Schreiben Sie an sales@100freeze.com oder kontaktieren Sie uns über WhatsApp +1 (786) 408-2951 unter Angabe der Modellbezeichnung.",
+    "customDocBtn": "Engineering-Team kontaktieren"
+  },
+  "catalogPage": {
+    "title": "Produktkatalog 2026",
+    "subtitle": "100Freeze Kryo-, Lyophilisations- und Umweltprüfanlagen",
+    "description": "100Freeze liefert industrielle Gefriertrockner, -86 °C Ultratiefkühlschränke, Konstantklima- und Feuchteprüfkammern sowie Kaskaden -86 °C Bioprocess- und EV-Batterie-Temperaturschockprüfkammern. Modellspezifische Datenblätter erhalten Sie auf Anfrage.",
+    "linkThermalShock": "-86 °C Thermoschock-SKUs",
+    "linkOem": "OEM & Sonderbau",
+    "linkQuote": "Angebot anfordern",
+    "galleryTitle": "Lieferanten-Referenzgalerie — Gewerbliche Kühlmöbel",
+    "galleryNote": "Die folgenden Seiten stammen aus einem Lieferantenkatalog 2026 für gewerbliche Display-Kühltechnik (Kühlvitrinen, offene Kühlregale, Tiefkühlinseln, Kühltische, Wein- und Konditoreivitrinen) und dienen ausschließlich als OEM-Referenz für Kunden der Gewerbekühlung. Sie zeigen nicht die 100Freeze Gefriertrockner, Ultratiefkühlschränke, Klimakammern oder -86 °C Temperaturschockprüfkammern – diese finden Sie über die Links oben.",
+    "pageAltPrefix": "Lieferanten-Referenzkatalog Gewerbekühlung Seite"
+  },
+  "quotePage": {
+    "title": "Technisches Angebot anfordern (RFQ)",
+    "subtitle": "Übermitteln Sie Temperaturprofil, Kapazität und Sicherheitsvorgaben. Unser Engineering-Team antwortet innerhalb von 24 Werkstunden mit einem individuellen Vorschlag.",
+    "productLabel": "Anlagenfamilie / Modell *",
+    "productPlaceholder": "Anlagenfamilie oder SKU auswählen",
+    "productOptions": [
+      "100F-CTS-250B — Kaskaden -86 °C Bioprocess Freeze-Thaw-Kammer (250 L)",
+      "100F-EVTS-480 — 2-Zonen -75 °C/+150 °C EV-Batterie-Thermoschockkammer (480 L)",
+      "100F-EVTS-1000 — 3-Zonen -86 °C Stationäre EV-Modul-Thermoschockkammer (1.000 L)",
+      "Industrieller Vakuum-Gefriertrockner (1–50 m2)",
+      "-86 °C Ultratiefkühlschrank (100–830 L)",
+      "Konstantklima- & Feuchteprüfkammer (80–1.000 L)",
+      "OEM-Sonderbau / Engineering-Beratung gewünscht"
+    ],
+    "nameLabel": "Vor- und Nachname *",
+    "namePlaceholder": "Dr. Lukas Weber",
+    "nameError": "Bitte geben Sie Ihren vollständigen Namen an.",
+    "companyLabel": "Unternehmen / Institut *",
+    "companyPlaceholder": "Firmen- oder Laborname",
+    "companyError": "Bitte geben Sie Ihr Unternehmen oder Institut an.",
+    "emailLabel": "Geschäftliche E-Mail *",
+    "emailPlaceholder": "name@unternehmen.de",
+    "emailError": "Bitte geben Sie eine gültige geschäftliche E-Mail-Adresse ein.",
+    "phoneLabel": "Telefon / WhatsApp",
+    "phonePlaceholder": "+49 ...",
+    "countryLabel": "Zielland *",
+    "countryPlaceholder": "Zielland auswählen",
+    "countryError": "Bitte wählen Sie ein Zielland aus.",
+    "voltageLabel": "Netzanschluss am Standort",
+    "voltagePlaceholder": "z. B. 400 V 3Ph 50 Hz / 480 V 3Ph 60 Hz",
+    "messageLabel": "Technische Anforderungen *",
+    "messagePlaceholder": "Beschreiben Sie Prüflingsart/-masse, Temperaturbereich (-86 °C bis +180 °C), Rampen- oder Wechselzeit, Kabeldurchführungen und gewünschten Liefertermin.",
+    "messageError": "Bitte beschreiben Sie Ihre technischen Anforderungen (mindestens 15 Zeichen).",
+    "directHint": "Lieber direkt per E-Mail oder WhatsApp? Senden Sie Lastenhefte oder Zeichnungen direkt an",
+    "orWhatsapp": "oder über WhatsApp",
+    "submitButton": "RFQ-Zusammenfassung erstellen",
+    "submittedTitle": "Ihre RFQ-Anfrage ist versandbereit",
+    "submittedBody": "Ihre strukturierten Projektdaten wurden unten aufbereitet. Senden Sie die Anfrage direkt per E-Mail oder WhatsApp an unser Engineering-Team oder kopieren Sie den Text.",
+    "sendEmailBtn": "Per E-Mail senden (sales@100freeze.com)",
+    "sendWhatsappBtn": "Per WhatsApp senden (+1 786-408-2951)",
+    "copyBtn": "Zusammenfassung kopieren",
+    "copiedBtn": "Kopiert",
+    "resetBtn": "Angaben bearbeiten"
+  },
+  "contactPage": {
+    "title": "Kontakt & Anbieterkennzeichnung",
+    "subtitle": "Sprechen Sie direkt mit unseren Applikationsingenieuren über Anlagenauswahl, Kältelastberechnung, FAT-Termine und OEM-Angebote.",
+    "emailTitle": "Direktvertrieb & RFQ-E-Mail",
+    "whatsappTitle": "WhatsApp Engineering-Desk",
+    "whatsappAction": "Per WhatsApp schreiben",
+    "operationsTitle": "Weltweite Lieferung & Inbetriebnahme",
+    "operationsValue": "Exportverpackung nach ISPM-15, länderspezifische Spannungsauslegung (400 V 50 Hz / 480 V 60 Hz) sowie weltweite Fern- oder Vor-Ort-Inbetriebnahme.",
+    "hoursTitle": "Reaktionszeit im Engineering",
+    "hoursValue": "Montag – Freitag, 08:30 – 18:00 Uhr (UTC+8) | Technische Angebote innerhalb von 24 Werkstunden.",
+    "imageAlt": "Fertigungs- und Prüffeld von 100Freeze für industrielle Kälteanlagen",
+    "imageCaptionTitle": "Direkter Werksvertrieb",
+    "imageCaptionSub": "FAT-geprüfte Kryo- und Temperaturschockanlagen",
+    "legalTitle": "Impressum & rechtliche Hinweise (gemäß § 5 DDG)",
+    "legalBody": "Anbieter: 100Freeze Industrial Refrigeration Equipment Division (https://100freeze.com). Elektronische Kontaktaufnahme: E-Mail sales@100freeze.com | Telefon / WhatsApp: +1 (786) 408-2951. Redaktionell verantwortlich für technische Inhalte: 100Freeze Engineering Desk. Hinweis: Alle technischen Daten auf dieser Website stellen Richtwerte der jeweiligen Baureihe dar; verbindliche Leistungsdaten, CE-Konformitätsunterlagen und FAT-Abnahmekriterien werden individuell im Angebot vereinbart."
+  }
+}
