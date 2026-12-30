@@ -29,9 +29,6 @@ const META_KEY_BY_SLUG: Record<
     ogImage: "/images/thermal-shock-chamber.webp",
   },
 };
-
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return PRODUCT_SLUGS.map((slug) => ({ slug }));
 }
