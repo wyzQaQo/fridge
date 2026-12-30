@@ -35,7 +35,7 @@ export function ApplicationsPageView({ locale }: { locale: Locale }) {
                   href={localePath(locale, `/products/${app.productSlug}`)}
                   className="group flex flex-col h-full rounded-xl border border-border/40 bg-card/45 hover:bg-card/75 hover:border-primary/35 transition-all duration-300 overflow-hidden"
                 >
-                  <div className="relative h-48 overflow-hidden bg-secondary/40">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-secondary/40">
                     <img
                       src={app.image}
                       alt={app.imageAlt}

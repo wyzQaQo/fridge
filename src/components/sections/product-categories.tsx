@@ -48,7 +48,7 @@ export function ProductCategories({ locale }: ProductCategoriesProps) {
                       isBlueOcean ? "ring-1 ring-primary/30" : ""
                     }`}
                   >
-                    <div className="relative h-52 lg:h-60 overflow-hidden bg-secondary/40">
+                    <div className="relative aspect-[4/3] overflow-hidden bg-secondary/40">
                       <img
                         src={product.heroImage}
                         alt={product.heroImageAlt}

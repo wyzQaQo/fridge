@@ -39,7 +39,7 @@ export function CaseStudies({ locale }: CaseStudiesProps) {
               key={item.project}
               className="overflow-hidden border-border/40 bg-card/45 hover:bg-card/75 hover:border-primary/30 transition-all duration-300"
             >
-              <div className="relative h-48 overflow-hidden bg-secondary/40">
+              <div className="relative aspect-[4/3] overflow-hidden bg-secondary/40">
                 <img
                   src={item.image}
                   alt={item.alt}
