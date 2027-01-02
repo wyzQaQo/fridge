@@ -1,84 +1,22 @@
 export const SITE = {
   name: "100Freeze",
-  tagline: "Precision Refrigeration & Environmental Control",
-  description:
-    "100Freeze designs and manufactures commercial freeze dryers, ultra-low temperature freezers, and environmental test chambers for food processing, pharmaceutical, and laboratory applications worldwide.",
   url: "https://100freeze.com",
   ogImage: "/og-image.jpg",
-  founded: 2008,
-  stats: {
-    factorySqm: 28000,
-    employees: 320,
-    exportCountries: 64,
-    annualCapacity: 1200,
-    certifications: ["ISO 9001", "ISO 13485", "CE", "FDA", "UL", "RoHS"],
-  },
   contact: {
-    email: "inquiry@100freeze.com",
-    phone: "+86-21-5888-6000",
-    whatsapp: "+8613812345678",
-    address: "No. 888, Keji Road, Zhangjiang Hi-Tech Park, Shanghai 201203, China",
+    email: "sales@100freeze.com",
+    whatsappDisplay: "+1 (786) 408-2951",
+    whatsappDigits: "17864082951",
+    whatsappUrl: "https://wa.me/17864082951",
   },
   social: {
     linkedin: "https://linkedin.com/company/100freeze",
     youtube: "https://youtube.com/@100freeze",
   },
+  complianceTags: [
+    "CE Machinery Ready",
+    "EU F-Gas Low-GWP",
+    "IEC 60068 / UN 38.3",
+    "FAT Before Shipment",
+    "IQ/OQ Docs Available",
+  ],
 } as const;
-
-export const NAV_ITEMS = [
-  { label: "Products", href: "/products" },
-  { label: "Applications", href: "/applications" },
-  { label: "Industries", href: "/industries" },
-  { label: "Technology", href: "/technology" },
-  { label: "Resources", href: "/resources" },
-  { label: "OEM", href: "/oem" },
-  { label: "Catalog", href: "/catalog" },
-  { label: "Contact", href: "/contact" },
-] as const;
-
-export const FOOTER_COLUMNS = [
-  {
-    title: "Products",
-    links: [
-      { label: "Freeze Dryers", href: "/products/freeze-dryer" },
-      { label: "Ultra-Low Freezers", href: "/products/ultra-low-freezer" },
-      { label: "Humidity Chambers", href: "/products/humidity-chamber" },
-    ],
-  },
-  {
-    title: "Solutions",
-    links: [
-      { label: "Food Processing", href: "/industries/food-processing" },
-      { label: "Pharmaceutical", href: "/industries/pharmaceutical" },
-      { label: "Laboratory Research", href: "/industries/laboratory-research" },
-      { label: "Biotechnology", href: "/industries/biotech" },
-    ],
-  },
-  {
-    title: "Resources",
-    links: [
-      { label: "Product Catalog", href: "/catalog" },
-      { label: "Buying Guides", href: "/resources" },
-      { label: "Technical Docs", href: "/resources" },
-      { label: "Case Studies", href: "/case-studies" },
-    ],
-  },
-  {
-    title: "Services",
-    links: [
-      { label: "OEM Customization", href: "/oem" },
-      { label: "Request Quote", href: "/quote" },
-      { label: "Technical Support", href: "/contact" },
-      { label: "Spare Parts", href: "/contact" },
-    ],
-  },
-  {
-    title: "Company",
-    links: [
-      { label: "About Us", href: "/about" },
-      { label: "Factory Tour", href: "/factory" },
-      { label: "Certifications", href: "/certificates" },
-      { label: "Contact", href: "/contact" },
-    ],
-  },
-] as const;

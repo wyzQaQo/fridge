@@ -4,6 +4,11 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Cross-document smooth view transitions (GoogleChrome/modern-web-guidance) */
+@view-transition {
+  navigation: auto;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -49,6 +54,8 @@
 }
 
 :root {
+  /* Opt-in to native intrinsic keyword height/size transitions (<details>, accordions) */
+  interpolate-size: allow-keywords;
   --background: oklch(0.13 0.008 250);
   --foreground: oklch(0.95 0.005 250);
   --card: oklch(0.16 0.008 250);
@@ -60,7 +67,7 @@
   --secondary: oklch(0.2 0.008 250);
   --secondary-foreground: oklch(0.9 0.005 250);
   --muted: oklch(0.2 0.008 250);
-  --muted-foreground: oklch(0.6 0.01 250);
+  --muted-foreground: oklch(0.68 0.01 250);
   --accent: oklch(0.25 0.05 210);
   --accent-foreground: oklch(0.95 0.02 210);
   --destructive: oklch(0.55 0.2 20);
@@ -93,6 +100,171 @@
   }
   html {
     @apply font-sans scroll-smooth;
+  }
+  /* Modern balanced headings and prettier paragraph wrapping */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+/* Off-screen rendering optimization for below-the-fold sections */
+.section-auto-vis {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+/* Size-aware card container queries (non-positioned wrapper) */
+.card-container {
+  container-type: inline-size;
+}
+
+@container (min-width: 28rem) {
+  .card-spec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Smooth native <details> disclosure transitions using interpolate-size */
+details::details-content {
+  block-size: 0;
+  overflow: clip;
+  opacity: 0;
+  transition:
+    block-size 0.3s ease,
+    opacity 0.25s ease,
+    content-visibility 0.3s ease allow-discrete;
+}
+
+details[open]::details-content {
+  block-size: auto;
+  opacity: 1;
+}
+
+/* Modern form auto-sizing and post-interaction validation (:user-invalid) */
+textarea.field-auto-size {
+  field-sizing: content;
+  height: auto;
+  width: 100%;
+  min-block-size: 6lh;
+  max-block-size: 16lh;
+}
+
+.rfq-form :is(input, textarea, select):user-invalid {
+  border-color: oklch(0.62 0.2 22);
+  box-shadow: 0 0 0 1px oklch(0.62 0.2 22 / 0.35);
+}
+
+.rfq-form :is(input, textarea, select):user-valid {
+  border-color: oklch(0.68 0.14 155 / 0.65);
+}
+
+.rfq-field .field-error-msg {
+  display: none;
+}
+
+.rfq-field:has(:user-invalid) .field-error-msg {
+  display: block;
+}
+
+.rfq-field:has(:user-invalid) label {
+  color: oklch(0.75 0.16 22);
+}
+
+/* Pure CSS scroll-driven progress bar */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, oklch(0.72 0.14 210), oklch(0.8 0.16 190));
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: 60;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    @keyframes page-scroll-progress {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    .scroll-progress-bar {
+      animation: page-scroll-progress auto linear;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
+/* Native Popover API quick-inquiry card (bottom-right top-layer panel) */
+.quick-inquiry-popover {
+  position: fixed;
+  inset: auto 1.5rem 6rem auto;
+  margin: 0;
+  width: min(21rem, calc(100vw - 2rem));
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background: var(--popover);
+  color: var(--popover-foreground);
+  box-shadow: 0 24px 48px -12px oklch(0 0 0 / 0.65);
+  padding: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(8px) scale(0.98);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    overlay 0.2s allow-discrete,
+    display 0.2s allow-discrete;
+}
+
+.quick-inquiry-popover:is(:popover-open, .\:popover-open) {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@starting-style {
+  .quick-inquiry-popover:is(:popover-open, .\:popover-open) {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}
+
+@supports not selector(:popover-open) {
+  .quick-inquiry-popover:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+/* Respect user motion preferences globally */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+  details::details-content,
+  .quick-inquiry-popover,
+  .scroll-progress-bar {
+    transition: none !important;
+    animation: none !important;
+  }
+  .scroll-progress-bar {
+    display: none;
   }
 }
 

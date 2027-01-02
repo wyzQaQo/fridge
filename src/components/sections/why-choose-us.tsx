@@ -1,85 +1,62 @@
-"use client";
-
-import { useRef } from "react";
-import { motion, useInView } from "motion/react";
 import { SITE } from "@/data/site";
+import { type Locale } from "@/lib/i18n";
+import { getDictionary } from "@/lib/dictionary";
 
-const stats = [
-  { value: SITE.stats.factorySqm, suffix: " m2", label: "Factory Area" },
-  { value: SITE.stats.employees, suffix: "+", label: "Engineers & Staff" },
-  { value: SITE.stats.exportCountries, suffix: "", label: "Export Countries" },
-  { value: SITE.stats.annualCapacity, suffix: "+", label: "Units/Year Capacity" },
-];
-
-function Counter({ value, suffix }: { value: number; suffix: string }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true, margin: "-100px" });
-
-  return (
-    <span ref={ref} className="tabular-nums">
-      {inView ? (
-        <motion.span
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.3 }}
-        >
-          {value.toLocaleString()}
-          {suffix}
-        </motion.span>
-      ) : (
-        <span className="opacity-0">0{suffix}</span>
-      )}
-    </span>
-  );
+interface WhyChooseUsProps {
+  locale: Locale;
 }
 
-export function WhyChooseUs() {
+export function WhyChooseUs({ locale }: WhyChooseUsProps) {
+  const dict = getDictionary(locale);
+  const h = dict.home;
+
   return (
-    <section className="py-20 lg:py-28 border-t border-border/20">
+    <section className="py-16 lg:py-24 border-t border-border/20 section-auto-vis">
       <div className="mx-auto max-w-[1400px] px-4 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-          {/* Left: Image + Badges */}
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          {/* Left: Real factory photo + honest readiness badges */}
           <div className="relative">
-            <div className="relative rounded-2xl overflow-hidden border border-border/30 aspect-[4/3]">
+            <div className="relative rounded-2xl overflow-hidden border border-border/40 aspect-[4/3] bg-card/40">
               <img
-                src="https://picsum.photos/seed/factory-production-line/800/600"
-                alt="100Freeze factory production line"
-                className="w-full h-full object-cover opacity-70"
+                src="/images/factory-production.webp"
+                alt={h.whyImageAlt}
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-tr from-background/40 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-tr from-background/50 via-transparent to-transparent" />
             </div>
-            {/* Certification badges */}
-            <div className="absolute -bottom-4 -right-4 flex flex-wrap gap-2">
-              {SITE.stats.certifications.map((cert) => (
+            <div className="mt-4 flex flex-wrap gap-2">
+              {SITE.complianceTags.map((tag) => (
                 <span
-                  key={cert}
-                  className="rounded-md bg-background border border-primary/20 px-3 py-1.5 text-xs font-semibold text-primary tracking-wider"
+                  key={tag}
+                  className="rounded-md bg-card border border-primary/25 px-3 py-1.5 text-xs font-semibold text-primary tracking-wide"
                 >
-                  {cert}
+                  {tag}
                 </span>
               ))}
             </div>
           </div>
 
-          {/* Right: Content */}
+          {/* Right: Engineering commitment */}
           <div>
             <h2 className="text-3xl lg:text-4xl font-bold tracking-tighter text-foreground">
-              Why Choose 100Freeze
+              {h.whyHeading}
             </h2>
-            <p className="mt-4 text-muted-foreground leading-relaxed">
-              With over 16 years of specialized manufacturing experience, 100Freeze delivers
-              industrial-grade refrigeration equipment that meets the most demanding production
-              and compliance requirements.
-            </p>
+            <p className="mt-4 text-muted-foreground leading-relaxed">{h.whySub}</p>
 
-            {/* Stats Grid */}
-            <div className="mt-10 grid grid-cols-2 gap-6">
-              {stats.map((stat) => (
-                <div key={stat.label}>
-                  <div className="text-3xl lg:text-4xl font-bold text-foreground tracking-tighter">
-                    <Counter value={stat.value} suffix={stat.suffix} />
+            <div className="mt-8 grid grid-cols-2 gap-5">
+              {h.whyMetrics.map((metric) => (
+                <div
+                  key={metric.label}
+                  className="rounded-xl border border-border/40 bg-card/40 p-4"
+                >
+                  <div className="text-xl lg:text-2xl font-bold text-foreground tracking-tight">
+                    {metric.value}
                   </div>
-                  <div className="mt-1 text-sm text-muted-foreground">{stat.label}</div>
+                  <div className="mt-1 text-xs sm:text-sm text-muted-foreground">
+                    {metric.label}
+                  </div>
                 </div>
               ))}
             </div>
