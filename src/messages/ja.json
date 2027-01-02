@@ -114,7 +114,7 @@
     "heroTitleLine1": "カスケード -86°C 熱衝撃試験槽",
     "heroTitleAccent": "および工業用真空凍結乾燥機",
     "heroTitleLine3": "高信頼エンジニアリング装置",
-    "heroSubtitle": "Engineered for bioprocessing freeze-thaw, EV battery thermal-shock qualification, pharmaceutical lyophilization, and commercial food processing. Built on Bitzer, Danfoss, and Secop platforms with Siemens PLC control. Explore our <a href=\"/products/thermal-shock-chamber\">カスケード -86°C 冷熱衝撃試験槽</a>.",
+    "heroSubtitle": "バイオ医薬品シングルユースバッグの凍結融解、EV電池セル・モジュールの冷熱衝撃評価、商業食品の真空凍結乾燥向けに設計しています。Bitzer・Danfoss・Secop製圧縮機とSiemens製PLCを採用しています。 詳しくは[カスケード -86°C 冷熱衝撃試験槽](/products/thermal-shock-chamber)をご覧ください。",
     "ctaPrimary": "技術見積りを依頼",
     "ctaSecondary": "-86°C熱衝撃槽を見る",
     "ctaAllProducts": "全製品を見る",
@@ -150,7 +150,7 @@
     "blueOceanBanner": {
       "badge": "新設・専門シリーズ",
       "title": "-86°C 2段カスケード バイオ医薬・EV電池用冷熱衝撃試験槽",
-      "description": "Purpose-built for 2D/3D single-use bioprocess bag freeze-thaw cycles and live-wired EV cell/module thermal shock testing per UN 38.3 and IEC 60068-2-14, complete with explosion relief ports, H2/CO gas interlocks, and -40°C dew-point dry-air purge. Learn more about our <a href=\"/products/freeze-dryer\">工業用凍結乾燥機</a>.",
+      "description": "2D/3Dシングルユースバイオバッグの制御凍結融解、およびUN 38.3・IEC 60068-2-14準拠のEV電池セル・モジュール冷熱衝撃試験に特化しています。防爆放圧口、H2/COガス検知連動、露点-40°C乾燥空気パージを備えています。 詳しくは[工業用凍結乾燥機](/products/freeze-dryer)をご覧ください。",
       "cta": "3機種の仕様を見る",
       "skus": [
         {
@@ -171,7 +171,7 @@
       ]
     },
     "categoriesHeading": "主要製品ラインナップ",
-    "categoriesSub": "Four industrial product lines covering vacuum lyophilization, -86°C deep storage, ICH stability chambers, and cascade bioprocessing & EV battery thermal-shock systems. Browse our <a href=\"/products/ultra-low-freezer\">超低温フリーザー</a>.",
+    "categoriesSub": "真空凍結乾燥機、-86°C超低温フリーザー、ICH恒温恒湿槽、バイオ・EV電池向け-86°C熱衝撃試験槽の4系統を用途に合わせて受注製作しています。 詳しくは[超低温フリーザー](/products/ultra-low-freezer)をご覧ください。",
     "viewDetails": "技術仕様を見る",
     "industriesHeading": "対応産業と評価プロセス",
     "industriesSub": "熱負荷、サニタリー性、ガス安全インターロック、各種試験規格に応じて最適な装置構成をご提案します。",
@@ -276,7 +276,7 @@
   },
   "productsPage": {
     "title": "工業用冷却・超低温試験装置",
-    "subtitle": "Four engineered product lines built to order with documented component specs, selectable international compressor brands, and pre-shipment Factory Acceptance Testing. Explore our <a href=\"/products/humidity-chamber\">恒温恒湿試験槽</a>.",
+    "subtitle": "明確な部品構成、選択可能な国際標準圧縮機、出荷前FAT検証を備えた4系統の受注生産ラインナップです。 詳しくは[恒温恒湿試験槽](/products/humidity-chamber)をご覧ください。",
     "badgeNew": "専門シリーズ",
     "viewDetails": "仕様詳細を見る",
     "requestQuote": "見積り依頼",
@@ -312,8 +312,8 @@
       "slug": "thermal-shock-chamber",
       "name": "-86°C カスケード バイオ医薬・EV電池用冷熱衝撃試験槽",
       "shortName": "-86°C熱衝撃試験槽",
-      "subtitle": "バイオプロセス制御凍結融解およびEV電池セル・モジュール向け2槽式・3槽式冷熱衝撃チャンバー Explore our <a href=\"/products/thermal-shock-chamber\">-86°C熱衝撃試験槽</a>.",
-      "description": "バイオ医薬品の-86°C凍結融解工程と、リチウムイオンEV電池セル・モジュール・SiCパワー半導体の急速冷熱衝撃評価に対応する2段カスケード試験槽です。電解研磨SUS 316Lサニタリー仕様と、防爆・ガス監視連動付きEV安全仕様を展開しています。 Learn more about our <a href=\"/products/thermal-shock-chamber\">-86°C熱衝撃試験槽</a>.",
+      "subtitle": "バイオプロセス制御凍結融解およびEV電池セル・モジュール向け2槽式・3槽式冷熱衝撃チャンバー [-86°C熱衝撃試験槽](/products/thermal-shock-chamber)",
+      "description": "バイオ医薬品の-86°C凍結融解工程と、リチウムイオンEV電池セル・モジュール・SiCパワー半導体の急速冷熱衝撃評価に対応する2段カスケード試験槽です。電解研磨SUS 316Lサニタリー仕様と、防爆・ガス監視連動付きEV安全仕様を展開しています。 [-86°C熱衝撃試験槽](/products/thermal-shock-chamber)",
       "heroImage": "/images/thermal-shock-chamber.webp",
       "heroImageAlt": "バイオ医薬およびEV電池試験用の-86°C2段カスケード冷熱衝撃試験槽",
       "specNote": "100F-CTSおよび100F-EVTSシリーズの基準仕様です。最終的な電源容量、冷却水流量、放圧口サイズは試料発熱量に基づき個別FAT仕様書にて確定します。",
@@ -572,8 +572,8 @@
       "slug": "freeze-dryer",
       "name": "工業用真空凍結乾燥機",
       "shortName": "工業用凍結乾燥機",
-      "subtitle": "食品・ペットフード・医薬品製造向け工業用フリーズドライ装置 Explore our <a href=\"/products/freeze-dryer\">工業用凍結乾燥機</a>.",
-      "description": "食品加工、スペシャルティコーヒー、ペットトリーツ、医薬原薬の量産乾燥に対応する工業用真空凍結乾燥機です。Danfoss/Bitzer製圧縮機、SUS 316L接液・接粉部、Siemens PLCレシピ制御により安定した残留水分と高い再現性を実現します。 Learn more about our <a href=\"/products/freeze-dryer\">工業用凍結乾燥機</a>.",
+      "subtitle": "食品・ペットフード・医薬品製造向け工業用フリーズドライ装置 [工業用凍結乾燥機](/products/freeze-dryer)",
+      "description": "食品加工、スペシャルティコーヒー、ペットトリーツ、医薬原薬の量産乾燥に対応する工業用真空凍結乾燥機です。Danfoss/Bitzer製圧縮機、SUS 316L接液・接粉部、Siemens PLCレシピ制御により安定した残留水分と高い再現性を実現します。 [工業用凍結乾燥機](/products/freeze-dryer)",
       "heroImage": "/images/freeze-dryer.webp",
       "heroImageAlt": "100Freezeステンレス製工業用真空凍結乾燥機",
       "specNote": "工業用凍結乾燥機シリーズの標準範囲です。棚面積、捕氷能力、ユーティリティ負荷、冷媒封入量の詳細データシートは案件ごとに発行します。",
@@ -652,8 +652,8 @@
       "slug": "ultra-low-freezer",
       "name": "-86°C 超低温フリーザー",
       "shortName": "-86°C超低温フリーザー",
-      "subtitle": "バイオバンク・ワクチン・研究試料向けの2段カスケード深冷保存庫 Explore our <a href=\"/products/ultra-low-freezer\">-86°C超低温フリーザー</a>.",
-      "description": "生体試料、ワクチン、酵素、臨床検体を-40°C〜-86°Cで安定保存する超低温フリーザーです。2段カスケード冷凍方式、VIP真空断熱パネル、多層警報システムにより高い温度安定性と省エネ性を備えています。 Learn more about our <a href=\"/products/ultra-low-freezer\">-86°C超低温フリーザー</a>.",
+      "subtitle": "バイオバンク・ワクチン・研究試料向けの2段カスケード深冷保存庫 [-86°C超低温フリーザー](/products/ultra-low-freezer)",
+      "description": "生体試料、ワクチン、酵素、臨床検体を-40°C〜-86°Cで安定保存する超低温フリーザーです。2段カスケード冷凍方式、VIP真空断熱パネル、多層警報システムにより高い温度安定性と省エネ性を備えています。 [-86°C超低温フリーザー](/products/ultra-low-freezer)",
       "heroImage": "/images/ultra-low-freezer.webp",
       "heroImageAlt": "断熱内扉を備えた-86°C縦型医療・研究用超低温フリーザー",
       "specNote": "超低温フリーザー製品群の標準範囲です。有効内容積、冷却到達時間、放熱量、ラック収容数の詳細は個別データシートにてご案内します。",
@@ -732,8 +732,8 @@
       "slug": "humidity-chamber",
       "name": "恒温恒湿試験槽",
       "shortName": "恒温恒湿試験槽",
-      "subtitle": "医薬品安定性試験および電子部品信頼性評価向けプログラム環境試験槽 Explore our <a href=\"/products/humidity-chamber\">恒温恒湿試験槽</a>.",
-      "description": "ICH Q1A医薬品安定性試験、電子部品の温湿度ストレス試験、包装材の劣化評価に対応するプログラム式恒温恒湿試験槽です。低GWP冷媒R449Aと自動純水供給機構を備え、長期連続運転に対応します。 Learn more about our <a href=\"/products/humidity-chamber\">恒温恒湿試験槽</a>.",
+      "subtitle": "医薬品安定性試験および電子部品信頼性評価向けプログラム環境試験槽 [恒温恒湿試験槽](/products/humidity-chamber)",
+      "description": "ICH Q1A医薬品安定性試験、電子部品の温湿度ストレス試験、包装材の劣化評価に対応するプログラム式恒温恒湿試験槽です。低GWP冷媒R449Aと自動純水供給機構を備え、長期連続運転に対応します。 [恒温恒湿試験槽](/products/humidity-chamber)",
       "heroImage": "/images/humidity-chamber.webp",
       "heroImageAlt": "タッチパネル制御器付きステンレス製恒温恒湿試験槽",
       "specNote": "恒温恒湿試験槽シリーズの標準範囲です。槽内容積、昇降温速度、騒音値、純水要件の詳細は個別仕様書にてご提示します。",
@@ -811,14 +811,14 @@
   ],
   "industries": {
     "title": "対応産業分野",
-    "subtitle": "EV電池評価、バイオ医薬製造、商業食品加工、研究機関バイオバンクの現場要件に合わせた冷却・環境試験装置を提供します。 Explore our <a href=\"/products/工業用凍結乾燥機\">工業用凍結乾燥機</a>.",
+    "subtitle": "EV電池評価、バイオ医薬製造、商業食品加工、研究機関バイオバンクの現場要件に合わせた冷却・環境試験装置を提供します。 詳しくは[工業用凍結乾燥機](/products/freeze-dryer)をご覧ください。",
     "relatedEquipment": "推奨装置ラインナップ",
     "ctaQuote": "業界要件について相談する",
     "items": [
       {
         "slug": "ev-battery-power",
         "name": "EV電池・パワーエレクトロニクス",
-        "description": "上部防爆放圧口、H2/CO/VOCガス監視、充放電器遮断リレー、100mm HVポートを備えた2槽式および試料固定3槽式の-86°C冷熱衝撃試験槽でUN 38.3・IEC 60068評価を支援します。",
+        "description": "上部防爆放圧口、H2/CO/VOCガス監視、充放電器遮断リレー、100mm HVポートを備えた2槽式および試料固定3槽式の-86°C冷熱衝撃試験槽でUN 38.3・IEC 60068評価を支援します。 [EV電池・パワーエレクトロニクス](/products/thermal-shock-chamber)",
         "image": "/images/ev-battery-lab.webp",
         "imageAlt": "EVリチウム電池モジュールの熱評価試験ラボと環境試験計測装置",
         "relatedProducts": [
@@ -866,47 +866,47 @@
   },
   "applicationsPage": {
     "title": "導入用途とシステム構成",
-    "subtitle": "生産ラインや試験規格に直結する100Freezeの超低温・凍結乾燥・冷熱衝撃試験ソリューションをご紹介します。 Explore our <a href=\"/products/カスケード -86°C 冷熱衝撃試験槽\">カスケード -86°C 冷熱衝撃試験槽</a>.",
+    "subtitle": "生産ラインや試験規格に直結する100Freezeの超低温・凍結乾燥・冷熱衝撃試験ソリューションをご紹介します。 詳しくは[カスケード -86°C 冷熱衝撃試験槽](/products/thermal-shock-chamber)をご覧ください。",
     "viewProduct": "対応装置を見る",
     "items": [
       {
         "title": "EV電池セル・モジュール冷熱衝撃試験 (UN 38.3 / IEC 60068)",
-        "description": "-75°C〜+150°Cの高速バスケットまたは3槽固定ダンパ切替に加え、H2/COガス監視、放圧口、N2パージ、充放電器遮断連動を統合しています。",
+        "description": "-75°C〜+150°Cの高速バスケットまたは3槽固定ダンパ切替に加え、H2/COガス監視、放圧口、N2パージ、充放電器遮断連動を統合しています。 [EV電池セル・モジュール冷熱衝撃試験 (UN 38.3 / IEC 60068)](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-480-battery.webp",
         "imageAlt": "試験エリアに設置されたEV電池向け冷熱衝撃試験槽群",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "シングルユースバイオバッグ制御凍結融解 (-86°C)",
-        "description": "電解研磨SUS 316L槽内でmAb・mRNA原薬バッグを0.5〜5.0°C/minで精密制御し、バッチ監査ログを自動保存します。",
+        "description": "電解研磨SUS 316L槽内でmAb・mRNA原薬バッグを0.5〜5.0°C/minで精密制御し、バッチ監査ログを自動保存します。 [シングルユースバイオバッグ制御凍結融解 (-86°C)](/products/thermal-shock-chamber)",
         "image": "/images/sku-cts-250-bioprocess.webp",
         "imageAlt": "SUS 316Lバイオプロセス向け-86°C凍結融解チャンバー",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "通電SiCインバータ・パワーモジュール熱衝撃評価",
-        "description": "耐荷重250kgの1,000L固定3槽構造、100mm HVポート×4、露点-40°C乾燥空気パージにより結露を防ぎながら通電サイクル試験を行えます。",
+        "description": "耐荷重250kgの1,000L固定3槽構造、100mm HVポート×4、露点-40°C乾燥空気パージにより結露を防ぎながら通電サイクル試験を行えます。 [通電SiCインバータ・パワーモジュール熱衝撃評価](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-1000-walkin.webp",
         "imageAlt": "パワーエレクトロニクス向け1000L3槽固定式冷熱衝撃試験槽",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "ペットフード・スペシャルティコーヒー商業凍結乾燥",
-        "description": "棚面積1〜50m2の工業用真空凍結乾燥機と-75°Cコールドトラップにより、香り・栄養・食感を保った量産加工が可能です。",
+        "description": "棚面積1〜50m2の工業用真空凍結乾燥機と-75°Cコールドトラップにより、香り・栄養・食感を保った量産加工が可能です。 [ペットフード・スペシャルティコーヒー商業凍結乾燥](/products/freeze-dryer)",
         "image": "/images/freeze-dryer.webp",
         "imageAlt": "食品・コーヒー製造用ステンレス製工業用真空凍結乾燥機",
         "productSlug": "freeze-dryer"
       },
       {
         "title": "ワクチン・バイオバンク -86°C超低温保存",
-        "description": "100L〜830LのVIP断熱カスケード保管庫に独立内扉、USB/RS485記録、自動CO2/LN2緊急冷却オプションを備えています。",
+        "description": "100L〜830LのVIP断熱カスケード保管庫に独立内扉、USB/RS485記録、自動CO2/LN2緊急冷却オプションを備えています。 [ワクチン・バイオバンク -86°C超低温保存](/products/ultra-low-freezer)",
         "image": "/images/ultra-low-freezer.webp",
         "imageAlt": "バイオバンク・ワクチン保存用-86°C超低温フリーザー",
         "productSlug": "ultra-low-freezer"
       },
       {
         "title": "ICH Q1A医薬品安定性試験・電子部品耐久試験",
-        "description": "低GWP冷媒R449Aと自動純水供給により、-40°C〜+150°C・20〜98%RHの365日連続環境試験を安定維持します。",
+        "description": "低GWP冷媒R449Aと自動純水供給により、-40°C〜+150°C・20〜98%RHの365日連続環境試験を安定維持します。 [ICH Q1A医薬品安定性試験・電子部品耐久試験](/products/humidity-chamber)",
         "image": "/images/humidity-chamber.webp",
         "imageAlt": "医薬品・電子部品向け恒温恒湿環境試験槽",
         "productSlug": "humidity-chamber"
@@ -915,14 +915,14 @@
   },
   "technologyPage": {
     "title": "冷凍・真空・制御エンジニアリング技術",
-    "subtitle": "100Freezeの装置は実績ある国際標準の圧縮機、真空ポンプ、PLC、安全インターロック基盤で設計し、技術評価に必要な情報を開示しています。 Explore our <a href=\"/products/超低温フリーザー\">超低温フリーザー</a>.",
+    "subtitle": "100Freezeの装置は実績ある国際標準の圧縮機、真空ポンプ、PLC、安全インターロック基盤で設計し、技術評価に必要な情報を開示しています。 詳しくは[超低温フリーザー](/products/ultra-low-freezer)をご覧ください。",
     "heroImageAlt": "Bitzer製工業用カスケード冷凍圧縮機コンデンシングユニット",
     "cta": "部品リスト(BOM)・仕様書を請求",
     "items": [
       {
         "id": "cascade-compressors",
         "title": "2段カスケード圧縮機アーキテクチャ",
-        "description": "-75°C〜-86°C保持と高速な熱衝撃復帰を実現するため、Bitzer・Danfoss・Secop・Copeland製の高段・低段圧縮機をプレート式カスケード熱交換器、油分離器、ホットガスバイパスで統合しています。",
+        "description": "-75°C〜-86°C保持と高速な熱衝撃復帰を実現するため、Bitzer・Danfoss・Secop・Copeland製の高段・低段圧縮機をプレート式カスケード熱交換器、油分離器、ホットガスバイパスで統合しています。 詳しくは[超低温フリーザー](/products/ultra-low-freezer)をご覧ください。",
         "specs": [
           "Bitzer ECOLINE 半密閉",
           "Danfoss Optyma & Secop ULT",
@@ -978,14 +978,14 @@
   },
   "oemPage": {
     "title": "OEM特注設計・カスタマイズ対応",
-    "subtitle": "圧縮機メーカー、外形寸法、電源仕様(200V 50/60Hz / 400V / 480V)、ケーブル孔、日本語HMI表示、外装塗装まで対応し、署名済みFAT報告書とともに出荷します。 Explore our <a href=\"/products/恒温恒湿試験槽\">恒温恒湿試験槽</a>.",
+    "subtitle": "圧縮機メーカー、外形寸法、電源仕様(200V 50/60Hz / 400V / 480V)、ケーブル孔、日本語HMI表示、外装塗装まで対応し、署名済みFAT報告書とともに出荷します。 詳しくは[恒温恒湿試験槽](/products/humidity-chamber)をご覧ください。",
     "ctaStart": "OEM案件を相談する",
     "processHeading": "OEM製作の5ステップ",
     "process": [
       {
         "step": "01",
         "title": "熱負荷・仕様確認",
-        "desc": "試料質量、温度プロファイル、変化速度、電源仕様、設置ユーティリティを確認します。"
+        "desc": "試料質量、温度プロファイル、変化速度、電源仕様、設置ユーティリティを確認します。 詳しくは[カスケード -86°C 冷熱衝撃試験槽](/products/thermal-shock-chamber)をご覧ください。"
       },
       {
         "step": "02",
@@ -1106,7 +1106,7 @@
   },
   "resourcesPage": {
     "title": "選定ガイド・技術資料",
-    "subtitle": "ご発注前の機種選定、2段カスケード方式の比較、電源・冷却水・排気設備の事前確認にお役立ていただけます。 Explore our <a href=\"/products/カスケード -86°C 冷熱衝撃試験槽\">カスケード -86°C 冷熱衝撃試験槽</a>.",
+    "subtitle": "ご発注前の機種選定、2段カスケード方式の比較、電源・冷却水・排気設備の事前確認にお役立ていただけます。 詳しくは[カスケード -86°C 冷熱衝撃試験槽](/products/thermal-shock-chamber)をご覧ください。",
     "requestDatasheet": "RFQより詳細資料を請求",
     "sections": [
       {
@@ -1114,17 +1114,17 @@
         "items": [
           {
             "title": "2槽式 vs 3槽式 EV電池冷熱衝撃試験槽の選定ポイント",
-            "summary": "移動バスケット式(100F-EVTS-480)の高速復帰と、試料固定3槽式(100F-EVTS-1000)の通電HV試験対応・安全インターロックを比較します。",
+            "summary": "移動バスケット式(100F-EVTS-480)の高速復帰と、試料固定3槽式(100F-EVTS-1000)の通電HV試験対応・安全インターロックを比較します。 [2槽式 vs 3槽式 EV電池冷熱衝撃試験槽の選定ポイント](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "バイオバッグ凍結融解(-86°C SUS 316L)の容量設計",
-            "summary": "100F-CTS-250Bにおける5〜20Lバッグ積載、0.5〜5°C/min冷却勾配、PT100多点マッピング配置の基本要件をまとめています。",
+            "summary": "100F-CTS-250Bにおける5〜20Lバッグ積載、0.5〜5°C/min冷却勾配、PT100多点マッピング配置の基本要件をまとめています。 [バイオバッグ凍結融解(-86°C SUS 316L)の容量設計](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "工業用凍結乾燥機の棚面積・捕氷量算出ガイド",
-            "summary": "湿潤処理量、積載密度(8〜15kg/m2)、コールドトラップ捕氷能力から1〜50m2の適正棚面積を見積もる手順です。",
+            "summary": "湿潤処理量、積載密度(8〜15kg/m2)、コールドトラップ捕氷能力から1〜50m2の適正棚面積を見積もる手順です。 [工業用凍結乾燥機の棚面積・捕氷量算出ガイド](/products/freeze-dryer)",
             "href": "/products/freeze-dryer"
           }
         ]
@@ -1156,8 +1156,8 @@
   },
   "catalogPage": {
     "title": "2026年 製品カタログ",
-    "subtitle": "100Freeze 超低温・凍結乾燥・環境試験装置ラインナップ Explore our <a href=\"/products/工業用凍結乾燥機\">工業用凍結乾燥機</a>.",
-    "description": "100Freezeは工業用凍結乾燥機、-86°C超低温フリーザー、恒温恒湿試験槽、および-86°Cカスケード バイオ・EV電池熱衝撃試験槽を供給しています。機種別詳細データシートはご依頼に応じて発行します。 Explore our <a href=\"/products/超低温フリーザー\">超低温フリーザー</a>.",
+    "subtitle": "100Freeze 超低温・凍結乾燥・環境試験装置ラインナップ 詳しくは[工業用凍結乾燥機](/products/freeze-dryer)をご覧ください。",
+    "description": "100Freezeは工業用凍結乾燥機、-86°C超低温フリーザー、恒温恒湿試験槽、および-86°Cカスケード バイオ・EV電池熱衝撃試験槽を供給しています。機種別詳細データシートはご依頼に応じて発行します。 詳しくは[超低温フリーザー](/products/ultra-low-freezer)をご覧ください。",
     "linkThermalShock": "-86°C熱衝撃槽 3機種",
     "linkOem": "OEM特注対応",
     "linkQuote": "見積り依頼",
@@ -1167,15 +1167,17 @@
   },
   "quotePage": {
     "title": "技術お見積り依頼 (RFQ)",
-    "subtitle": "温度プロファイル、処理容量、安全要件をお知らせください。技術担当が24営業時間以内に仕様案と概算データシートをご回答します。 Explore our <a href=\"/products/恒温恒湿試験槽\">恒温恒湿試験槽</a>.",
+    "subtitle": "温度プロファイル、処理容量、安全要件をお知らせください。技術担当が24営業時間以内に仕様案と概算データシートをご回答します。 詳しくは[恒温恒湿試験槽](/products/humidity-chamber)をご覧ください。",
     "productLabel": "ご希望の装置・型式 *",
     "productPlaceholder": "製品シリーズまたは型式を選択",
     "productOptions": [
-      "Select a model",
-      "-86°C カスケード バイオ医薬・EV電池用冷熱衝撃試験槽 (thermal-shock-chamber)",
-      "工業用真空凍結乾燥機 (freeze-dryer)",
-      "-86°C 超低温フリーザー (ultra-low-freezer)",
-      "恒温恒湿試験槽 (humidity-chamber)"
+      "100F-CTS-250B — -86°Cカスケード バイオプロセス凍結融解槽 (250L)",
+      "100F-EVTS-480 — 2槽式 -75°C/+150°C EV電池熱衝撃試験槽 (480L)",
+      "100F-EVTS-1000 — 3槽固定式 -86°C EVモジュール熱衝撃試験槽 (1,000L)",
+      "工業用真空凍結乾燥機 (1〜50m2)",
+      "-86°C 超低温フリーザー (100〜830L)",
+      "恒温恒湿試験槽 (80〜1,000L)",
+      "OEM特注製作 / 機種選定のご相談"
     ],
     "nameLabel": "お名前 *",
     "namePlaceholder": "山田 太郎",
@@ -1196,7 +1198,7 @@
     "messageLabel": "技術要件・試験条件 *",
     "messagePlaceholder": "試料の種類・質量、温度範囲(-86°C〜+180°C)、変化速度、ケーブル孔や安全連動のご要望、希望納期をご記入ください。",
     "messageError": "技術要件を15文字以上でご入力ください。",
-    "directHint": "図面や仕様書を添付される場合は、直接メール",
+    "directHint": "図面や仕様書を添付される場合は、直接メール 詳しくは[恒温恒湿試験槽](/products/humidity-chamber)をご覧ください。",
     "orWhatsapp": "またはWhatsApp",
     "submitButton": "RFQ送信内容を作成する",
     "submittedTitle": "RFQ内容の準備が整いました",
@@ -1209,12 +1211,12 @@
   },
   "contactPage": {
     "title": "お問い合わせ・技術営業窓口",
-    "subtitle": "機種選定、熱負荷計算、FAT立会日程、OEM製作に関するご相談は100Freezeアプリケーションエンジニアまで直接ご連絡ください。 Explore our <a href=\"/products/カスケード -86°C 冷熱衝撃試験槽\">カスケード -86°C 冷熱衝撃試験槽</a>.",
+    "subtitle": "機種選定、熱負荷計算、FAT立会日程、OEM製作に関するご相談は100Freezeアプリケーションエンジニアまで直接ご連絡ください。 詳しくは[カスケード -86°C 冷熱衝撃試験槽](/products/thermal-shock-chamber)をご覧ください。",
     "emailTitle": "営業・RFQ専用メール",
     "whatsappTitle": "WhatsApp 技術相談窓口",
     "whatsappAction": "WhatsAppで相談する",
     "operationsTitle": "国際出荷・現地立上げ対応",
-    "operationsValue": "ISPM-15輸出梱包、200V/400V/480V(50/60Hz)各国電源仕様、リモートおよび現地試運転に対応しています。 Explore our <a href=\"/products/工業用凍結乾燥機\">工業用凍結乾燥機</a>.",
+    "operationsValue": "ISPM-15輸出梱包、200V/400V/480V(50/60Hz)各国電源仕様、リモートおよび現地試運転に対応しています。 詳しくは[工業用凍結乾燥機](/products/freeze-dryer)をご覧ください。",
     "hoursTitle": "技術回答スケジュール",
     "hoursValue": "月曜〜金曜 08:30〜18:00 (UTC+8) | 技術提案・お見積りは24営業時間以内に回答します。",
     "imageAlt": "100Freezeの工業用冷凍装置製造・FAT試験施設",

@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 interface HeroProps {
   locale: Locale;
@@ -53,7 +54,7 @@ export function Hero({ locale }: HeroProps) {
             </h1>
 
             <p className="text-base lg:text-lg text-muted-foreground leading-relaxed max-w-[52ch]">
-              {h.heroSubtitle}
+              <RichText locale={locale} text={h.heroSubtitle} />
             </p>
 
             <div className="flex flex-wrap gap-3">
@@ -141,7 +142,7 @@ export function Hero({ locale }: HeroProps) {
                 {h.blueOceanBanner.title}
               </h2>
               <p className="mt-2 text-sm text-muted-foreground max-w-[78ch] leading-relaxed">
-                {h.blueOceanBanner.description}
+                <RichText locale={locale} text={h.blueOceanBanner.description} />
               </p>
             </div>
             <Link

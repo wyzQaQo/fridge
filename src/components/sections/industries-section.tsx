@@ -3,6 +3,7 @@ import { ArrowRight, Factory, Flask, Pill, Lightning } from "@phosphor-icons/rea
 import { Card } from "@/components/ui/card";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { richTextPlain } from "@/components/ui/rich-text";
 
 const industryIcons: Record<
   string,
@@ -61,7 +62,7 @@ export function Industries({ locale }: IndustriesProps) {
                         {industry.name}
                       </h3>
                       <p className="mt-2 text-sm text-muted-foreground leading-relaxed line-clamp-3">
-                        {industry.description}
+                        {richTextPlain(industry.description)}
                       </p>
                       <div className="mt-3 flex items-center gap-1 text-xs font-medium text-primary">
                         {dict.home.exploreIndustry}{" "}

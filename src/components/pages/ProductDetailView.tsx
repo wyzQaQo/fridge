@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary, getProductBySlug } from "@/lib/dictionary";
 import { absoluteLocaleUrl } from "@/lib/seo";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 interface ProductDetailViewProps {
   locale: Locale;
@@ -34,7 +35,7 @@ export function ProductDetailView({ locale, slug }: ProductDetailViewProps) {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
-    description: product.description,
+    description: richTextPlain(product.description),
     image: `${SITE.url}${product.heroImage}`,
     brand: {
       "@type": "Brand",
@@ -60,8 +61,8 @@ export function ProductDetailView({ locale, slug }: ProductDetailViewProps) {
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tighter leading-[1.08] text-foreground">
               {product.name}
             </h1>
-            <p className="mt-3 text-primary font-medium">{product.subtitle}</p>
-            <p className="mt-5 text-muted-foreground leading-relaxed">{product.description}</p>
+            <p className="mt-3 text-primary font-medium"><RichText locale={locale} text={product.subtitle} /></p>
+            <p className="mt-5 text-muted-foreground leading-relaxed"><RichText locale={locale} text={product.description} /></p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 href={localePath(locale, "/quote")}

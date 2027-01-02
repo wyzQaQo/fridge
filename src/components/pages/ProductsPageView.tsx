@@ -3,6 +3,7 @@ import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
 import { Badge } from "@/components/ui/badge";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 export function ProductsPageView({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
@@ -15,7 +16,7 @@ export function ProductsPageView({ locale }: { locale: Locale }) {
             {dict.productsPage.title}
           </h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-[66ch] leading-relaxed">
-            {dict.productsPage.subtitle}
+            <RichText locale={locale} text={dict.productsPage.subtitle} />
           </p>
         </div>
 
@@ -60,9 +61,9 @@ export function ProductsPageView({ locale }: { locale: Locale }) {
                   <h2 className="text-2xl lg:text-3xl font-bold tracking-tighter text-foreground">
                     {product.name}
                   </h2>
-                  <p className="mt-2 text-sm text-primary font-medium">{product.subtitle}</p>
+                  <p className="mt-2 text-sm text-primary font-medium"><RichText locale={locale} text={product.subtitle} /></p>
                   <p className="mt-4 text-muted-foreground leading-relaxed">
-                    {product.description}
+                    <RichText locale={locale} text={product.description} />
                   </p>
 
                   <div className="mt-6 grid grid-cols-2 gap-3">

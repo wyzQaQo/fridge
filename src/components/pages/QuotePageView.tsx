@@ -9,6 +9,7 @@ import { Label } from "@/components/ui/label";
 import { SITE } from "@/data/site";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 const COUNTRIES = [
   "United States",
@@ -98,7 +99,7 @@ export function QuotePageView({ locale }: QuotePageViewProps) {
             <h1 className="text-4xl lg:text-5xl font-bold tracking-tighter text-foreground">
               {q.title}
             </h1>
-            <p className="mt-4 text-muted-foreground leading-relaxed">{q.subtitle}</p>
+            <p className="mt-4 text-muted-foreground leading-relaxed"><RichText locale={locale} text={q.subtitle} /></p>
           </div>
 
           {submittedSummary ? (
@@ -314,7 +315,7 @@ export function QuotePageView({ locale }: QuotePageViewProps) {
               </div>
 
               <p className="text-xs text-muted-foreground leading-relaxed">
-                {q.directHint}{" "}
+                <RichText locale={locale} text={q.directHint} />{" "}
                 <a
                   href={`mailto:${SITE.contact.email}`}
                   className="text-primary underline underline-offset-2"

@@ -4,6 +4,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 const productIcons = {
   "thermal-shock-chamber": Lightning,
@@ -27,7 +28,7 @@ export function ProductCategories({ locale }: ProductCategoriesProps) {
             {dict.home.categoriesHeading}
           </h2>
           <p className="mt-3 text-muted-foreground max-w-[60ch] leading-relaxed">
-            {dict.home.categoriesSub}
+            <RichText locale={locale} text={dict.home.categoriesSub} />
           </p>
         </div>
 
@@ -74,7 +75,7 @@ export function ProductCategories({ locale }: ProductCategoriesProps) {
                         {product.name}
                       </h3>
                       <p className="mt-2 text-sm text-muted-foreground leading-relaxed line-clamp-2">
-                        {product.subtitle}
+                        {richTextPlain(product.subtitle)}
                       </p>
 
                       <div className="mt-4 grid grid-cols-1 card-spec-grid gap-2">

@@ -4,6 +4,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 const capIcons = [Gear, Shield, Package, Wrench] as const;
 
@@ -20,7 +21,7 @@ export function OemPageView({ locale }: { locale: Locale }) {
             {o.title}
           </h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-[66ch] leading-relaxed">
-            {o.subtitle}
+            <RichText locale={locale} text={o.subtitle} />
           </p>
           <div className="mt-6">
             <Link
@@ -42,7 +43,7 @@ export function OemPageView({ locale }: { locale: Locale }) {
               <div key={step.step} className="rounded-xl border border-border/40 bg-card/45 p-5">
                 <div className="text-3xl font-bold text-primary/30 tabular-nums">{step.step}</div>
                 <h3 className="mt-2 text-base font-semibold text-foreground">{step.title}</h3>
-                <p className="mt-1.5 text-sm text-muted-foreground leading-relaxed">{step.desc}</p>
+                <p className="mt-1.5 text-sm text-muted-foreground leading-relaxed"><RichText locale={locale} text={step.desc} /></p>
               </div>
             ))}
           </div>

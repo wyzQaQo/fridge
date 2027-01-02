@@ -3,6 +3,7 @@ import { FileText, BookOpen, ArrowRight, Envelope } from "@phosphor-icons/react/
 import { SITE } from "@/data/site";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText } from "@/components/ui/rich-text";
 
 export function ResourcesPageView({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
@@ -16,7 +17,7 @@ export function ResourcesPageView({ locale }: { locale: Locale }) {
             {r.title}
           </h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-[66ch] leading-relaxed">
-            {r.subtitle}
+            <RichText locale={locale} text={r.subtitle} />
           </p>
         </div>
 
@@ -32,9 +33,8 @@ export function ResourcesPageView({ locale }: { locale: Locale }) {
               </h2>
               <div className="space-y-5">
                 {section.items.map((item) => (
-                  <Link
+                  <div
                     key={item.title}
-                    href={localePath(locale, item.href)}
                     className="group block rounded-lg border border-border/30 bg-background/50 hover:border-primary/40 p-4 transition-colors"
                   >
                     <div className="flex items-start justify-between gap-3">
@@ -46,10 +46,10 @@ export function ResourcesPageView({ locale }: { locale: Locale }) {
                         />
                         <div>
                           <h3 className="text-sm font-semibold text-foreground group-hover:text-primary transition-colors">
-                            {item.title}
+                            <Link href={localePath(locale, item.href)}>{item.title}</Link>
                           </h3>
                           <p className="mt-1.5 text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                            {item.summary}
+                            <RichText locale={locale} text={item.summary} />
                           </p>
                         </div>
                       </div>
@@ -59,7 +59,7 @@ export function ResourcesPageView({ locale }: { locale: Locale }) {
                         aria-hidden="true"
                       />
                     </div>
-                  </Link>
+                  </div>
                 ))}
               </div>
             </section>
