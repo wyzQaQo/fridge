@@ -818,7 +818,7 @@
       {
         "slug": "ev-battery-power",
         "name": "EV電池・パワーエレクトロニクス",
-        "description": "上部防爆放圧口、H2/CO/VOCガス監視、充放電器遮断リレー、100mm HVポートを備えた2槽式および試料固定3槽式の-86°C冷熱衝撃試験槽でUN 38.3・IEC 60068評価を支援します。 [EV電池・パワーエレクトロニクス](/products/thermal-shock-chamber)",
+        "description": "上部防爆放圧口、H2/CO/VOCガス監視、充放電器遮断リレー、100mm HVポートを備えた2槽式および試料固定3槽式の-86°C冷熱衝撃試験槽でUN 38.3・IEC 60068評価を支援します。 [-86°C熱衝撃試験槽](/products/thermal-shock-chamber)",
         "image": "/images/ev-battery-lab.webp",
         "imageAlt": "EVリチウム電池モジュールの熱評価試験ラボと環境試験計測装置",
         "relatedProducts": [
@@ -871,42 +871,42 @@
     "items": [
       {
         "title": "EV電池セル・モジュール冷熱衝撃試験 (UN 38.3 / IEC 60068)",
-        "description": "-75°C〜+150°Cの高速バスケットまたは3槽固定ダンパ切替に加え、H2/COガス監視、放圧口、N2パージ、充放電器遮断連動を統合しています。 [EV電池セル・モジュール冷熱衝撃試験 (UN 38.3 / IEC 60068)](/products/thermal-shock-chamber)",
+        "description": "-75°C〜+150°Cの高速バスケットまたは3槽固定ダンパ切替に加え、H2/COガス監視、放圧口、N2パージ、充放電器遮断連動を統合しています。 [-86°C熱衝撃試験槽](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-480-battery.webp",
         "imageAlt": "試験エリアに設置されたEV電池向け冷熱衝撃試験槽群",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "シングルユースバイオバッグ制御凍結融解 (-86°C)",
-        "description": "電解研磨SUS 316L槽内でmAb・mRNA原薬バッグを0.5〜5.0°C/minで精密制御し、バッチ監査ログを自動保存します。 [シングルユースバイオバッグ制御凍結融解 (-86°C)](/products/thermal-shock-chamber)",
+        "description": "電解研磨SUS 316L槽内でmAb・mRNA原薬バッグを0.5〜5.0°C/minで精密制御し、バッチ監査ログを自動保存します。 [-86°C熱衝撃試験槽](/products/thermal-shock-chamber)",
         "image": "/images/sku-cts-250-bioprocess.webp",
         "imageAlt": "SUS 316Lバイオプロセス向け-86°C凍結融解チャンバー",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "通電SiCインバータ・パワーモジュール熱衝撃評価",
-        "description": "耐荷重250kgの1,000L固定3槽構造、100mm HVポート×4、露点-40°C乾燥空気パージにより結露を防ぎながら通電サイクル試験を行えます。 [通電SiCインバータ・パワーモジュール熱衝撃評価](/products/thermal-shock-chamber)",
+        "description": "耐荷重250kgの1,000L固定3槽構造、100mm HVポート×4、露点-40°C乾燥空気パージにより結露を防ぎながら通電サイクル試験を行えます。 [-86°C熱衝撃試験槽](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-1000-walkin.webp",
         "imageAlt": "パワーエレクトロニクス向け1000L3槽固定式冷熱衝撃試験槽",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "ペットフード・スペシャルティコーヒー商業凍結乾燥",
-        "description": "棚面積1〜50m2の工業用真空凍結乾燥機と-75°Cコールドトラップにより、香り・栄養・食感を保った量産加工が可能です。 [ペットフード・スペシャルティコーヒー商業凍結乾燥](/products/freeze-dryer)",
+        "description": "棚面積1〜50m2の工業用真空凍結乾燥機と-75°Cコールドトラップにより、香り・栄養・食感を保った量産加工が可能です。 [工業用凍結乾燥機](/products/freeze-dryer)",
         "image": "/images/freeze-dryer.webp",
         "imageAlt": "食品・コーヒー製造用ステンレス製工業用真空凍結乾燥機",
         "productSlug": "freeze-dryer"
       },
       {
         "title": "ワクチン・バイオバンク -86°C超低温保存",
-        "description": "100L〜830LのVIP断熱カスケード保管庫に独立内扉、USB/RS485記録、自動CO2/LN2緊急冷却オプションを備えています。 [ワクチン・バイオバンク -86°C超低温保存](/products/ultra-low-freezer)",
+        "description": "100L〜830LのVIP断熱カスケード保管庫に独立内扉、USB/RS485記録、自動CO2/LN2緊急冷却オプションを備えています。 [-86°C超低温フリーザー](/products/ultra-low-freezer)",
         "image": "/images/ultra-low-freezer.webp",
         "imageAlt": "バイオバンク・ワクチン保存用-86°C超低温フリーザー",
         "productSlug": "ultra-low-freezer"
       },
       {
         "title": "ICH Q1A医薬品安定性試験・電子部品耐久試験",
-        "description": "低GWP冷媒R449Aと自動純水供給により、-40°C〜+150°C・20〜98%RHの365日連続環境試験を安定維持します。 [ICH Q1A医薬品安定性試験・電子部品耐久試験](/products/humidity-chamber)",
+        "description": "低GWP冷媒R449Aと自動純水供給により、-40°C〜+150°C・20〜98%RHの365日連続環境試験を安定維持します。 [恒温恒湿試験槽](/products/humidity-chamber)",
         "image": "/images/humidity-chamber.webp",
         "imageAlt": "医薬品・電子部品向け恒温恒湿環境試験槽",
         "productSlug": "humidity-chamber"
@@ -1114,17 +1114,17 @@
         "items": [
           {
             "title": "2槽式 vs 3槽式 EV電池冷熱衝撃試験槽の選定ポイント",
-            "summary": "移動バスケット式(100F-EVTS-480)の高速復帰と、試料固定3槽式(100F-EVTS-1000)の通電HV試験対応・安全インターロックを比較します。 [2槽式 vs 3槽式 EV電池冷熱衝撃試験槽の選定ポイント](/products/thermal-shock-chamber)",
+            "summary": "移動バスケット式(100F-EVTS-480)の高速復帰と、試料固定3槽式(100F-EVTS-1000)の通電HV試験対応・安全インターロックを比較します。 [-86°C熱衝撃試験槽](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "バイオバッグ凍結融解(-86°C SUS 316L)の容量設計",
-            "summary": "100F-CTS-250Bにおける5〜20Lバッグ積載、0.5〜5°C/min冷却勾配、PT100多点マッピング配置の基本要件をまとめています。 [バイオバッグ凍結融解(-86°C SUS 316L)の容量設計](/products/thermal-shock-chamber)",
+            "summary": "100F-CTS-250Bにおける5〜20Lバッグ積載、0.5〜5°C/min冷却勾配、PT100多点マッピング配置の基本要件をまとめています。 [-86°C熱衝撃試験槽](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "工業用凍結乾燥機の棚面積・捕氷量算出ガイド",
-            "summary": "湿潤処理量、積載密度(8〜15kg/m2)、コールドトラップ捕氷能力から1〜50m2の適正棚面積を見積もる手順です。 [工業用凍結乾燥機の棚面積・捕氷量算出ガイド](/products/freeze-dryer)",
+            "summary": "湿潤処理量、積載密度(8〜15kg/m2)、コールドトラップ捕氷能力から1〜50m2の適正棚面積を見積もる手順です。 [工業用凍結乾燥機](/products/freeze-dryer)",
             "href": "/products/freeze-dryer"
           }
         ]

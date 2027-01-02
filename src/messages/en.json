@@ -823,7 +823,7 @@
       {
         "slug": "ev-battery-power",
         "name": "EV Battery & Power Electronics",
-        "description": "Dual-zone and stationary three-zone -86°C thermal-shock chambers equipped with top pressure-relief ports, H2/CO/VOC gas interlocks, cycler trip relays, and 100 mm HV cable ports for UN 38.3 and IEC 60068 qualification. [EV Battery & Power Electronics](/products/thermal-shock-chamber)",
+        "description": "Dual-zone and stationary three-zone -86°C thermal-shock chambers equipped with top pressure-relief ports, H2/CO/VOC gas interlocks, cycler trip relays, and 100 mm HV cable ports for UN 38.3 and IEC 60068 qualification. [-86°C Thermal-Shock Chambers](/products/thermal-shock-chamber)",
         "image": "/images/ev-battery-lab.webp",
         "imageAlt": "EV lithium battery module thermal testing laboratory with environmental chamber instrumentation",
         "relatedProducts": [
@@ -876,42 +876,42 @@
     "items": [
       {
         "title": "EV Cell & Module Thermal Shock (UN 38.3 / IEC 60068)",
-        "description": "Rapid -75°C to +150°C basket or stationary 3-zone damper cycling with H2/CO gas detection, blast relief, N2 purge, and live-wired cycler shutdown interlocks. [EV Cell & Module Thermal Shock (UN 38.3 / IEC 60068)](/products/thermal-shock-chamber)",
+        "description": "Rapid -75°C to +150°C basket or stationary 3-zone damper cycling with H2/CO gas detection, blast relief, N2 purge, and live-wired cycler shutdown interlocks. [-86°C Thermal-Shock Chambers](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-480-battery.webp",
         "imageAlt": "EV battery thermal shock chambers in factory testing bay",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Single-Use Bioprocess Bag Freeze-Thaw (-86°C)",
-        "description": "Controlled 0.5 to 5.0 °C/min cooling and thawing inside electropolished SUS 316L chambers for mAb and mRNA bulk drug substance bags with full batch audit logs. [Single-Use Bioprocess Bag Freeze-Thaw (-86°C)](/products/thermal-shock-chamber)",
+        "description": "Controlled 0.5 to 5.0 °C/min cooling and thawing inside electropolished SUS 316L chambers for mAb and mRNA bulk drug substance bags with full batch audit logs. [-86°C Thermal-Shock Chambers](/products/thermal-shock-chamber)",
         "image": "/images/sku-cts-250-bioprocess.webp",
         "imageAlt": "SUS 316L bioprocessing -86C freeze-thaw cryogenic chamber",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Live-Wired SiC Inverter & Power Electronics Cycling",
-        "description": "Stationary 1,000 L three-zone chamber with 250 kg floor rating, four 100 mm HV feed-throughs, and -40°C dew-point dry-air purge to prevent condensation during powered tests. [Live-Wired SiC Inverter & Power Electronics Cycling](/products/thermal-shock-chamber)",
+        "description": "Stationary 1,000 L three-zone chamber with 250 kg floor rating, four 100 mm HV feed-throughs, and -40°C dew-point dry-air purge to prevent condensation during powered tests. [-86°C Thermal-Shock Chambers](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-1000-walkin.webp",
         "imageAlt": "Large 1000L three-zone stationary thermal shock chamber for power electronics",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Commercial Pet Treat & Specialty Coffee Freeze Drying",
-        "description": "Industrial shelf areas from 1 to 50 m2 with programmable sublimation curves and -75°C ice condensers that preserve structure, nutrition, and volatile aromatics. [Commercial Pet Treat & Specialty Coffee Freeze Drying](/products/freeze-dryer)",
+        "description": "Industrial shelf areas from 1 to 50 m2 with programmable sublimation curves and -75°C ice condensers that preserve structure, nutrition, and volatile aromatics. [Freeze Dryers](/products/freeze-dryer)",
         "image": "/images/freeze-dryer.webp",
         "imageAlt": "Industrial commercial vacuum freeze dryer machine for food and coffee",
         "productSlug": "freeze-dryer"
       },
       {
         "title": "Vaccine & Biobank -86°C Cold-Chain Preservation",
-        "description": "VIP-insulated cascade cabinets from 100 L to 830 L featuring inner sub-doors, USB/RS485 temperature logging, and optional automatic CO2/LN2 emergency injection. [Vaccine & Biobank -86°C Cold-Chain Preservation](/products/ultra-low-freezer)",
+        "description": "VIP-insulated cascade cabinets from 100 L to 830 L featuring inner sub-doors, USB/RS485 temperature logging, and optional automatic CO2/LN2 emergency injection. [-86°C ULT Freezers](/products/ultra-low-freezer)",
         "image": "/images/ultra-low-freezer.webp",
         "imageAlt": "-86C medical ultra-low temperature upright freezer for biobank storage",
         "productSlug": "ultra-low-freezer"
       },
       {
         "title": "ICH Q1A Pharmaceutical Stability & Electronics Aging",
-        "description": "Continuous 365-day temperature and humidity conditioning (-40°C to +150°C, 20-98% RH) with automated DI water supply and low-GWP R449A refrigeration. [ICH Q1A Pharmaceutical Stability & Electronics Aging](/products/humidity-chamber)",
+        "description": "Continuous 365-day temperature and humidity conditioning (-40°C to +150°C, 20-98% RH) with automated DI water supply and low-GWP R449A refrigeration. [Humidity Chambers](/products/humidity-chamber)",
         "image": "/images/humidity-chamber.webp",
         "imageAlt": "Constant temperature and humidity environmental test chamber",
         "productSlug": "humidity-chamber"
@@ -1119,17 +1119,17 @@
         "items": [
           {
             "title": "2-Zone vs. 3-Zone EV Thermal-Shock Chamber Selection",
-            "summary": "Compare moving-basket speed (100F-EVTS-480) against stationary live-wired HV module testing (100F-EVTS-1000) and required gas-interlock layers. [2-Zone vs. 3-Zone EV Thermal-Shock Chamber Selection](/products/thermal-shock-chamber)",
+            "summary": "Compare moving-basket speed (100F-EVTS-480) against stationary live-wired HV module testing (100F-EVTS-1000) and required gas-interlock layers. [-86°C Thermal-Shock Chambers](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "Bioprocess Bag Freeze-Thaw Sizing (-86°C SUS 316L)",
-            "summary": "Key parameters for 100F-CTS-250B: single-use bag volume (5-20 L), linear cooling slope (0.5-5 °C/min), and PT100 probe mapping layout. [Bioprocess Bag Freeze-Thaw Sizing (-86°C SUS 316L)](/products/thermal-shock-chamber)",
+            "summary": "Key parameters for 100F-CTS-250B: single-use bag volume (5-20 L), linear cooling slope (0.5-5 °C/min), and PT100 probe mapping layout. [-86°C Thermal-Shock Chambers](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "Commercial Freeze Dryer Shelf-Area & Moisture Sizing",
-            "summary": "Estimate required shelf area (1 to 50 m2) from wet batch weight, tray loading density (8-15 kg/m2), and condenser ice-holding capacity. [Commercial Freeze Dryer Shelf-Area & Moisture Sizing](/products/freeze-dryer)",
+            "summary": "Estimate required shelf area (1 to 50 m2) from wet batch weight, tray loading density (8-15 kg/m2), and condenser ice-holding capacity. [Freeze Dryers](/products/freeze-dryer)",
             "href": "/products/freeze-dryer"
           }
         ]

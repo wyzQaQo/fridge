@@ -823,7 +823,7 @@
       {
         "slug": "ev-battery-power",
         "name": "EV-Batterie & Leistungselektronik",
-        "description": "2-Zonen- und stationäre 3-Zonen-Temperaturschockprüfkammern bis -86 °C mit Druckentlastungsklappe, H2/CO/VOC-Sensorik, Zyklierer-Abschaltrelais und 100-mm-HV-Durchführungen für UN 38.3 und IEC 60068. [EV-Batterie & Leistungselektronik](/products/thermal-shock-chamber)",
+        "description": "2-Zonen- und stationäre 3-Zonen-Temperaturschockprüfkammern bis -86 °C mit Druckentlastungsklappe, H2/CO/VOC-Sensorik, Zyklierer-Abschaltrelais und 100-mm-HV-Durchführungen für UN 38.3 und IEC 60068. [-86 °C Temperaturschockkammern](/products/thermal-shock-chamber)",
         "image": "/images/ev-battery-lab.webp",
         "imageAlt": "Prüflabor für EV-Lithium-Batteriemodule mit Umweltprüfkammer-Messtechnik",
         "relatedProducts": [
@@ -876,42 +876,42 @@
     "items": [
       {
         "title": "EV-Zell- & Modul-Temperaturschock (UN 38.3 / IEC 60068)",
-        "description": "Schnelle -75 °C / +150 °C Liftkorb- oder stationäre 3-Zonen-Klappenwechsel mit H2/CO-Gasdetektion, Druckentlastung, N2-Spülung und Zyklierer-Abschaltinterlock. [EV-Zell- & Modul-Temperaturschock (UN 38.3 / IEC 60068)](/products/thermal-shock-chamber)",
+        "description": "Schnelle -75 °C / +150 °C Liftkorb- oder stationäre 3-Zonen-Klappenwechsel mit H2/CO-Gasdetektion, Druckentlastung, N2-Spülung und Zyklierer-Abschaltinterlock. [-86 °C Temperaturschockkammern](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-480-battery.webp",
         "imageAlt": "EV-Batterie-Temperaturschockprüfkammern im Prüffeld",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Bioprocess-Einwegbeutel Freeze-Thaw (-86 °C)",
-        "description": "Geregeltes Einfrieren und Auftauen mit 0,5 bis 5,0 °C/min in elektropolierten SUS-316L-Kammern für mAb- und mRNA-Wirkstoffbeutel inklusive elektronischem Chargenprotokoll. [Bioprocess-Einwegbeutel Freeze-Thaw (-86 °C)](/products/thermal-shock-chamber)",
+        "description": "Geregeltes Einfrieren und Auftauen mit 0,5 bis 5,0 °C/min in elektropolierten SUS-316L-Kammern für mAb- und mRNA-Wirkstoffbeutel inklusive elektronischem Chargenprotokoll. [-86 °C Temperaturschockkammern](/products/thermal-shock-chamber)",
         "image": "/images/sku-cts-250-bioprocess.webp",
         "imageAlt": "SUS-316L -86 Grad Bioprocess Freeze-Thaw-Kryokammer",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Aktive SiC-Inverter- & Leistungselektronik-Zyklierung",
-        "description": "Stationäre 1.000-L-Dreizonenkammer mit 250 kg Bodenlast, vier 100-mm-HV-Durchführungen und -40 °C Taupunkt-Trockenluftspülung gegen Betauung im Betrieb. [Aktive SiC-Inverter- & Leistungselektronik-Zyklierung](/products/thermal-shock-chamber)",
+        "description": "Stationäre 1.000-L-Dreizonenkammer mit 250 kg Bodenlast, vier 100-mm-HV-Durchführungen und -40 °C Taupunkt-Trockenluftspülung gegen Betauung im Betrieb. [-86 °C Temperaturschockkammern](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-1000-walkin.webp",
         "imageAlt": "Stationäre 1000-Liter-Dreizonen-Temperaturschockkammer für Leistungselektronik",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Pet-Food- & Spezialitätenkaffee-Gefriertrocknung",
-        "description": "Industrielle Stellflächen von 1 bis 50 m2 mit programmierbaren Sublimationskurven und -75 °C Eiskondensatoren zum Erhalt von Struktur, Nährstoffen und Aroma. [Pet-Food- & Spezialitätenkaffee-Gefriertrocknung](/products/freeze-dryer)",
+        "description": "Industrielle Stellflächen von 1 bis 50 m2 mit programmierbaren Sublimationskurven und -75 °C Eiskondensatoren zum Erhalt von Struktur, Nährstoffen und Aroma. [Gefriertrockner](/products/freeze-dryer)",
         "image": "/images/freeze-dryer.webp",
         "imageAlt": "Industrieller Vakuum-Gefriertrockner für Lebensmittel und Kaffee",
         "productSlug": "freeze-dryer"
       },
       {
         "title": "Impfstoff- & Biobank-Tiefkühllagerung (-86 °C)",
-        "description": "VIP-isolierte Kaskadenschränke von 100 L bis 830 L mit getrennten Innentüren, USB-/RS485-Protokollierung und optionaler automatischer CO2-/LN2-Notkühlung. [Impfstoff- & Biobank-Tiefkühllagerung (-86 °C)](/products/ultra-low-freezer)",
+        "description": "VIP-isolierte Kaskadenschränke von 100 L bis 830 L mit getrennten Innentüren, USB-/RS485-Protokollierung und optionaler automatischer CO2-/LN2-Notkühlung. [-86 °C Ultratiefkühlschränke](/products/ultra-low-freezer)",
         "image": "/images/ultra-low-freezer.webp",
         "imageAlt": "Medizinischer -86 Grad Ultratiefkühlschrank für Biobanken",
         "productSlug": "ultra-low-freezer"
       },
       {
         "title": "ICH-Q1A-Pharmastabilität & Elektronikalterung",
-        "description": "Unterbrechungsfreier 365-Tage-Klima- und Feuchtebetrieb (-40 °C bis +150 °C, 20–98 % r. F.) mit automatischer VE-Wasserzufuhr und Low-GWP-Kältemittel R449A. [ICH-Q1A-Pharmastabilität & Elektronikalterung](/products/humidity-chamber)",
+        "description": "Unterbrechungsfreier 365-Tage-Klima- und Feuchtebetrieb (-40 °C bis +150 °C, 20–98 % r. F.) mit automatischer VE-Wasserzufuhr und Low-GWP-Kältemittel R449A. [Klimaprüfkammern](/products/humidity-chamber)",
         "image": "/images/humidity-chamber.webp",
         "imageAlt": "Konstantklima- und Feuchteprüfkammer für Langzeitprüfungen",
         "productSlug": "humidity-chamber"
@@ -1119,17 +1119,17 @@
         "items": [
           {
             "title": "2-Zonen- vs. 3-Zonen-EV-Temperaturschockprüfkammer",
-            "summary": "Vergleich zwischen Liftkorb-Geschwindigkeit (100F-EVTS-480) und stationärer Prüfung aktiv verkabelter HV-Module (100F-EVTS-1000) samt Gas-Interlocks. [2-Zonen- vs. 3-Zonen-EV-Temperaturschockprüfkammer](/products/thermal-shock-chamber)",
+            "summary": "Vergleich zwischen Liftkorb-Geschwindigkeit (100F-EVTS-480) und stationärer Prüfung aktiv verkabelter HV-Module (100F-EVTS-1000) samt Gas-Interlocks. [-86 °C Temperaturschockkammern](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "Dimensionierung für Bioprocess-Freeze-Thaw (-86 °C SUS 316L)",
-            "summary": "Kernparameter der 100F-CTS-250B: Beutelgrößen (5–20 L), lineare Abkühlrampen (0,5–5 °C/min) und PT100-Messstellenplan. [Dimensionierung für Bioprocess-Freeze-Thaw (-86 °C SUS 316L)](/products/thermal-shock-chamber)",
+            "summary": "Kernparameter der 100F-CTS-250B: Beutelgrößen (5–20 L), lineare Abkühlrampen (0,5–5 °C/min) und PT100-Messstellenplan. [-86 °C Temperaturschockkammern](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "Stellflächen- & Feuchteauslegung für Gefriertrockner",
-            "summary": "Ermittlung der benötigten Stellfläche (1 bis 50 m2) anhand von Nassgewicht, Beladungsdichte (8–15 kg/m2) und Eiskondensatorkapazität. [Stellflächen- & Feuchteauslegung für Gefriertrockner](/products/freeze-dryer)",
+            "summary": "Ermittlung der benötigten Stellfläche (1 bis 50 m2) anhand von Nassgewicht, Beladungsdichte (8–15 kg/m2) und Eiskondensatorkapazität. [Gefriertrockner](/products/freeze-dryer)",
             "href": "/products/freeze-dryer"
           }
         ]

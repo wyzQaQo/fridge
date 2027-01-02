@@ -819,7 +819,7 @@
       {
         "slug": "ev-battery-power",
         "name": "Batteries EV & électronique de puissance",
-        "description": "Chambres de chocs thermiques 2 zones et 3 zones stationnaires jusqu’à -86 °C avec évent de surpression, capteurs gaz H2/CO/COV, relais de coupure cycleur et passages HT 100 mm pour UN 38.3 et IEC 60068. [Batteries EV & électronique de puissance](/products/thermal-shock-chamber)",
+        "description": "Chambres de chocs thermiques 2 zones et 3 zones stationnaires jusqu’à -86 °C avec évent de surpression, capteurs gaz H2/CO/COV, relais de coupure cycleur et passages HT 100 mm pour UN 38.3 et IEC 60068. [Chambres chocs thermiques -86 °C](/products/thermal-shock-chamber)",
         "image": "/images/ev-battery-lab.webp",
         "imageAlt": "Laboratoire d’essais thermiques de modules batteries lithium EV avec instrumentation d’enceinte",
         "relatedProducts": [
@@ -872,42 +872,42 @@
     "items": [
       {
         "title": "Chocs thermiques cellules et modules EV (UN 38.3 / IEC 60068)",
-        "description": "Transitions rapides -75 °C à +150 °C par panier ou volets 3 zones fixes, avec détection H2/CO, évent de surpression, purge N2 et arrêt cycleur asservi. [Chocs thermiques cellules et modules EV (UN 38.3 / IEC 60068)](/products/thermal-shock-chamber)",
+        "description": "Transitions rapides -75 °C à +150 °C par panier ou volets 3 zones fixes, avec détection H2/CO, évent de surpression, purge N2 et arrêt cycleur asservi. [Chambres chocs thermiques -86 °C](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-480-battery.webp",
         "imageAlt": "Chambres de chocs thermiques pour batteries EV alignées en zone d’essais",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Freeze-Thaw de poches bioprocédés à usage unique (-86 °C)",
-        "description": "Congélation et décongélation maîtrisées entre 0,5 et 5,0 °C/min en cuve inox 316L électropolie pour lots ARNm et anticorps monoclonaux avec pistes d’audit. [Freeze-Thaw de poches bioprocédés à usage unique (-86 °C)](/products/thermal-shock-chamber)",
+        "description": "Congélation et décongélation maîtrisées entre 0,5 et 5,0 °C/min en cuve inox 316L électropolie pour lots ARNm et anticorps monoclonaux avec pistes d’audit. [Chambres chocs thermiques -86 °C](/products/thermal-shock-chamber)",
         "image": "/images/sku-cts-250-bioprocess.webp",
         "imageAlt": "Enceinte cryogénique -86 degrés en inox 316L pour freeze-thaw bioprocédés",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Cyclage sous tension d’onduleurs SiC et modules HT",
-        "description": "Enceinte 3 zones stationnaire de 1 000 L (plancher 250 kg), quatre passages HT 100 mm et balayage air sec à -40 °C de point de rosée évitant toute condensation. [Cyclage sous tension d’onduleurs SiC et modules HT](/products/thermal-shock-chamber)",
+        "description": "Enceinte 3 zones stationnaire de 1 000 L (plancher 250 kg), quatre passages HT 100 mm et balayage air sec à -40 °C de point de rosée évitant toute condensation. [Chambres chocs thermiques -86 °C](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-1000-walkin.webp",
         "imageAlt": "Grande chambre stationnaire 3 zones de 1000 litres pour électronique de puissance",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Lyophilisation commerciale pet-food et café de spécialité",
-        "description": "Surfaces d’étagères de 1 à 50 m2 avec courbes de sublimation programmables et pièges à glace à -75 °C préservant texture, nutriments et arômes volatils. [Lyophilisation commerciale pet-food et café de spécialité](/products/freeze-dryer)",
+        "description": "Surfaces d’étagères de 1 à 50 m2 avec courbes de sublimation programmables et pièges à glace à -75 °C préservant texture, nutriments et arômes volatils. [Lyophilisateurs](/products/freeze-dryer)",
         "image": "/images/freeze-dryer.webp",
         "imageAlt": "Lyophilisateur industriel sous vide pour transformation alimentaire et café",
         "productSlug": "freeze-dryer"
       },
       {
         "title": "Chaîne du froid -86 °C pour vaccins et biobanques",
-        "description": "Armoires cascade isolées VIP de 100 L à 830 L avec portillons intérieurs, enregistrement USB/RS485 et secours automatique CO2/LN2 en option. [Chaîne du froid -86 °C pour vaccins et biobanques](/products/ultra-low-freezer)",
+        "description": "Armoires cascade isolées VIP de 100 L à 830 L avec portillons intérieurs, enregistrement USB/RS485 et secours automatique CO2/LN2 en option. [Congélateurs -86 °C](/products/ultra-low-freezer)",
         "image": "/images/ultra-low-freezer.webp",
         "imageAlt": "Congélateur médical ultra-basse température -86 degrés pour biobanque",
         "productSlug": "ultra-low-freezer"
       },
       {
         "title": "Stabilité pharmaceutique ICH Q1A et vieillissement électronique",
-        "description": "Conditionnement continu 365 j/an (-40 °C à +150 °C, 20–98 % HR) avec appoint automatique en eau déminéralisée et fluide bas PRG R449A. [Stabilité pharmaceutique ICH Q1A et vieillissement électronique](/products/humidity-chamber)",
+        "description": "Conditionnement continu 365 j/an (-40 °C à +150 °C, 20–98 % HR) avec appoint automatique en eau déminéralisée et fluide bas PRG R449A. [Enceintes climatiques](/products/humidity-chamber)",
         "image": "/images/humidity-chamber.webp",
         "imageAlt": "Enceinte climatique constante température et humidité",
         "productSlug": "humidity-chamber"
@@ -1115,17 +1115,17 @@
         "items": [
           {
             "title": "Choc thermique EV : 2 zones à panier vs 3 zones fixe",
-            "summary": "Comparez la rapidité du panier mobile (100F-EVTS-480) aux essais sous tension sur modules lourds stationnaires (100F-EVTS-1000) et sécurités gaz. [Choc thermique EV : 2 zones à panier vs 3 zones fixe](/products/thermal-shock-chamber)",
+            "summary": "Comparez la rapidité du panier mobile (100F-EVTS-480) aux essais sous tension sur modules lourds stationnaires (100F-EVTS-1000) et sécurités gaz. [Chambres chocs thermiques -86 °C](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "Dimensionnement Freeze-Thaw bioprocédés (-86 °C SUS 316L)",
-            "summary": "Critères essentiels du modèle 100F-CTS-250B : poches 5 à 20 L, pentes linéaires 0,5 à 5 °C/min et cartographie PT100. [Dimensionnement Freeze-Thaw bioprocédés (-86 °C SUS 316L)](/products/thermal-shock-chamber)",
+            "summary": "Critères essentiels du modèle 100F-CTS-250B : poches 5 à 20 L, pentes linéaires 0,5 à 5 °C/min et cartographie PT100. [Chambres chocs thermiques -86 °C](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "Calcul de surface utile pour lyophilisateur industriel",
-            "summary": "Estimez la surface d’étagères (1 à 50 m2) à partir de la charge humide, de la densité (8–15 kg/m2) et de la capacité du piège à glace. [Calcul de surface utile pour lyophilisateur industriel](/products/freeze-dryer)",
+            "summary": "Estimez la surface d’étagères (1 à 50 m2) à partir de la charge humide, de la densité (8–15 kg/m2) et de la capacité du piège à glace. [Lyophilisateurs](/products/freeze-dryer)",
             "href": "/products/freeze-dryer"
           }
         ]
