@@ -5,6 +5,7 @@ import { Envelope, WhatsappLogo, ChatCircleDots, X, ArrowRight } from "@phosphor
 import { SITE } from "@/data/site";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 interface QuickInquiryPopoverProps {
   locale: Locale;
@@ -95,7 +96,7 @@ export function QuickInquiryPopover({ locale }: QuickInquiryPopoverProps) {
           </Link>
 
           <p className="text-[11px] text-muted-foreground leading-relaxed pt-1">
-            {q.directHint}
+            <RichText locale={locale} text={q.directHint} />
           </p>
         </div>
       </div>

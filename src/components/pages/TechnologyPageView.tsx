@@ -4,6 +4,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 const icons = {
   "cascade-compressors": Wrench,
@@ -25,7 +26,7 @@ export function TechnologyPageView({ locale }: { locale: Locale }) {
               {dict.technologyPage.title}
             </h1>
             <p className="mt-4 text-lg text-muted-foreground max-w-[60ch] leading-relaxed">
-              {dict.technologyPage.subtitle}
+              <RichText locale={locale} text={dict.technologyPage.subtitle} />
             </p>
             <div className="mt-7">
               <Link
@@ -66,7 +67,7 @@ export function TechnologyPageView({ locale }: { locale: Locale }) {
                     <h2 className="text-xl font-semibold tracking-tight text-foreground">
                       {tech.title}
                     </h2>
-                    <p className="mt-2 text-muted-foreground leading-relaxed">{tech.description}</p>
+                    <p className="mt-2 text-muted-foreground leading-relaxed"><RichText locale={locale} text={tech.description} /></p>
                     <div className="mt-4 flex flex-wrap gap-2">
                       {tech.specs.map((spec) => (
                         <span

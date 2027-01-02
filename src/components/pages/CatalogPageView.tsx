@@ -3,6 +3,7 @@ import { Download } from "@phosphor-icons/react/dist/ssr";
 import { catalogPages } from "@/data/catalog-pages";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 export function CatalogPageView({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
@@ -20,11 +21,11 @@ export function CatalogPageView({ locale }: { locale: Locale }) {
               <h1 className="text-4xl lg:text-5xl font-bold tracking-tighter text-foreground">
                 {c.title}
               </h1>
-              <p className="text-sm text-primary font-medium mt-1">{c.subtitle}</p>
+              <p className="text-sm text-primary font-medium mt-1"><RichText locale={locale} text={c.subtitle} /></p>
             </div>
           </div>
           <p className="text-lg text-muted-foreground max-w-[68ch] leading-relaxed mt-4">
-            {c.description}
+            <RichText locale={locale} text={c.description} />
           </p>
 
           <div className="flex flex-wrap gap-3 mt-6">

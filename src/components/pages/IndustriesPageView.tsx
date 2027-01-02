@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Factory, Pill, Flask, Lightning } from "@phosphor-icons/react/dist/ssr";
 import { localePath, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 const industryIcons: Record<
   string,
@@ -24,7 +25,7 @@ export function IndustriesPageView({ locale }: { locale: Locale }) {
             {dict.industries.title}
           </h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-[66ch] leading-relaxed">
-            {dict.industries.subtitle}
+            <RichText locale={locale} text={dict.industries.subtitle} />
           </p>
         </div>
 
@@ -63,7 +64,7 @@ export function IndustriesPageView({ locale }: { locale: Locale }) {
                       {industry.name}
                     </h2>
                   </div>
-                  <p className="text-muted-foreground leading-relaxed">{industry.description}</p>
+                  <p className="text-muted-foreground leading-relaxed"><RichText locale={locale} text={industry.description} /></p>
 
                   {related.length > 0 && (
                     <div className="mt-5">

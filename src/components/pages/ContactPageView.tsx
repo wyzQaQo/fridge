@@ -2,6 +2,7 @@ import { Envelope, WhatsappLogo, GlobeHemisphereWest, Clock, ShieldCheck } from 
 import { SITE } from "@/data/site";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
+import { RichText, richTextPlain } from "@/components/ui/rich-text";
 
 export function ContactPageView({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
@@ -17,7 +18,7 @@ export function ContactPageView({ locale }: { locale: Locale }) {
               {c.title}
             </h1>
             <p className="mt-4 text-muted-foreground leading-relaxed max-w-[54ch]">
-              {c.subtitle}
+              <RichText locale={locale} text={c.subtitle} />
             </p>
 
             <div className="mt-10 space-y-6">
@@ -65,7 +66,7 @@ export function ContactPageView({ locale }: { locale: Locale }) {
                 <div>
                   <h2 className="text-sm font-semibold text-foreground">{c.operationsTitle}</h2>
                   <p className="mt-1 text-sm text-muted-foreground leading-relaxed">
-                    {c.operationsValue}
+                    <RichText locale={locale} text={c.operationsValue} />
                   </p>
                 </div>
               </div>

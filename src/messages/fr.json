@@ -114,7 +114,7 @@
     "heroTitleLine1": "Chambres chocs thermiques -86 °C",
     "heroTitleAccent": "& lyophilisateurs industriels",
     "heroTitleLine3": "de haute précision",
-    "heroSubtitle": "Engineered for bioprocessing freeze-thaw, EV battery thermal-shock qualification, pharmaceutical lyophilization, and commercial food processing. Built on Bitzer, Danfoss, and Secop platforms with Siemens PLC control. Explore our <a href=\"/products/thermal-shock-chamber\">chambres de chocs thermiques cascade -86°C</a>.",
+    "heroSubtitle": "Conçus pour la congélation-décongélation biopharmaceutique, la qualification thermique des batteries EV, la lyophilisation pharmaceutique et l’agroalimentaire. Équipés de compresseurs Bitzer, Danfoss et Secop avec automate Siemens PLC. Découvrez nos [chambres de chocs thermiques cascade -86°C](/products/thermal-shock-chamber).",
     "ctaPrimary": "Demander un devis",
     "ctaSecondary": "Gamme choc thermique -86 °C",
     "ctaAllProducts": "Tous les équipements",
@@ -150,7 +150,7 @@
     "blueOceanBanner": {
       "badge": "NOUVELLE GAMME SPÉCIALISÉE",
       "title": "Chambres cascade -86 °C Bioprocédés & chocs thermiques batteries EV",
-      "description": "Purpose-built for 2D/3D single-use bioprocess bag freeze-thaw cycles and live-wired EV cell/module thermal shock testing per UN 38.3 and IEC 60068-2-14, complete with explosion relief ports, H2/CO gas interlocks, and -40°C dew-point dry-air purge. Learn more about our <a href=\"/products/freeze-dryer\">lyophilisateurs</a>.",
+      "description": "Développées pour les cycles freeze-thaw de poches bioprocédés 2D/3D et les essais de chocs thermiques sur cellules et modules EV selon UN 38.3 et IEC 60068-2-14, avec évent de surpression, détection gaz H2/CO et balayage air sec à point de rosée -40 °C. Découvrez nos [lyophilisateurs](/products/freeze-dryer).",
       "cta": "Voir les 3 modèles industriels",
       "skus": [
         {
@@ -171,7 +171,7 @@
       ]
     },
     "categoriesHeading": "Familles d’équipements",
-    "categoriesSub": "Four industrial product lines covering vacuum lyophilization, -86°C deep storage, ICH stability chambers, and cascade bioprocessing & EV battery thermal-shock systems. Browse our <a href=\"/products/ultra-low-freezer\">congélateurs ultra-basse température</a>.",
+    "categoriesSub": "Quatre gammes industrielles couvrant la lyophilisation sous vide, le stockage -86 °C, la stabilité ICH et les chocs thermiques cascade pour bioprocédés et batteries EV. Découvrez nos [congélateurs ultra-basse température](/products/ultra-low-freezer).",
     "viewDetails": "Voir les spécifications",
     "industriesHeading": "Secteurs et protocoles d’essai",
     "industriesSub": "Des configurations dimensionnées selon votre charge thermique, vos exigences d’hygiène, vos asservissements gaz et vos normes réglementaires.",
@@ -277,7 +277,7 @@
   },
   "productsPage": {
     "title": "Équipements frigorifiques et cryogéniques industriels",
-    "subtitle": "Four engineered product lines built to order with documented component specs, selectable international compressor brands, and pre-shipment Factory Acceptance Testing. Explore our <a href=\"/products/humidity-chamber\">enceintes climatiques</a>.",
+    "subtitle": "Quatre gammes fabriquées sur commande avec nomenclature documentée, choix libre des marques de compresseurs et essais FAT avant expédition. Découvrez nos [enceintes climatiques](/products/humidity-chamber).",
     "badgeNew": "GAMME SPÉCIALISÉE",
     "viewDetails": "Voir les détails",
     "requestQuote": "Demander un devis",
@@ -313,8 +313,8 @@
       "slug": "thermal-shock-chamber",
       "name": "Chambres cascade -86 °C Bioprocédés & chocs thermiques batteries EV",
       "shortName": "Chambres chocs thermiques -86 °C",
-      "subtitle": "Congélation-décongélation contrôlée biopharma et chocs thermiques 2 ou 3 zones pour cellules et modules EV Explore our <a href=\"/products/thermal-shock-chamber\">Chambres chocs thermiques -86 °C</a>.",
-      "description": "Enceintes cascade bi-étagées couvrant à la fois la congélation-décongélation maîtrisée à -86 °C en bioproduction et les chocs thermiques extrêmes sur cellules lithium-ion EV, modules batteries et électronique de puissance SiC. Disponibles en exécution sanitaire inox 316L électropoli ou avec pack sécurité batterie EV. Learn more about our <a href=\"/products/thermal-shock-chamber\">Chambres chocs thermiques -86 °C</a>.",
+      "subtitle": "Congélation-décongélation contrôlée biopharma et chocs thermiques 2 ou 3 zones pour cellules et modules EV [Chambres chocs thermiques -86 °C](/products/thermal-shock-chamber)",
+      "description": "Enceintes cascade bi-étagées couvrant à la fois la congélation-décongélation maîtrisée à -86 °C en bioproduction et les chocs thermiques extrêmes sur cellules lithium-ion EV, modules batteries et électronique de puissance SiC. Disponibles en exécution sanitaire inox 316L électropoli ou avec pack sécurité batterie EV. [Chambres chocs thermiques -86 °C](/products/thermal-shock-chamber)",
       "heroImage": "/images/thermal-shock-chamber.webp",
       "heroImageAlt": "Chambre industrielle de chocs thermiques cascade -86 degrés pour batteries EV et bioprocédés",
       "specNote": "Spécifications de base des séries 100F-CTS et 100F-EVTS. La puissance électrique finale, le débit d’eau glacée et le dimensionnement d’évent sont confirmés dans la fiche FAT selon la dissipation thermique réelle de vos éprouvettes.",
@@ -573,8 +573,8 @@
       "slug": "freeze-dryer",
       "name": "Lyophilisateur industriel",
       "shortName": "Lyophilisateurs",
-      "subtitle": "Systèmes de lyophilisation sous vide pour agroalimentaire, pet-food et pharmacie Explore our <a href=\"/products/freeze-dryer\">Lyophilisateurs</a>.",
-      "description": "Les lyophilisateurs industriels 100Freeze assurent une sublimation homogène pour la transformation alimentaire, le café de spécialité, les friandises animales et les principes actifs pharmaceutiques. Équipés de compresseurs Bitzer/Danfoss, de zones de contact SUS 316L et d’un pilotage PLC. Learn more about our <a href=\"/products/freeze-dryer\">Lyophilisateurs</a>.",
+      "subtitle": "Systèmes de lyophilisation sous vide pour agroalimentaire, pet-food et pharmacie [Lyophilisateurs](/products/freeze-dryer)",
+      "description": "Les lyophilisateurs industriels 100Freeze assurent une sublimation homogène pour la transformation alimentaire, le café de spécialité, les friandises animales et les principes actifs pharmaceutiques. Équipés de compresseurs Bitzer/Danfoss, de zones de contact SUS 316L et d’un pilotage PLC. [Lyophilisateurs](/products/freeze-dryer)",
       "heroImage": "/images/freeze-dryer.webp",
       "heroImageAlt": "Lyophilisateur industriel sous vide en acier inoxydable 100Freeze",
       "specNote": "Plages typiques de notre gamme de lyophilisateurs. Les fiches modèles détaillées (surface d’étagères, capacité piège à glace, bilan utilités, charge fluide) sont émises sur demande RFQ.",
@@ -653,8 +653,8 @@
       "slug": "ultra-low-freezer",
       "name": "Congélateur ultra-basse température -86 °C",
       "shortName": "Congélateurs -86 °C",
-      "subtitle": "Armoires de surgélation cascade pour biobanques, vaccins et échantillons de laboratoire Explore our <a href=\"/products/ultra-low-freezer\">Congélateurs -86 °C</a>.",
-      "description": "Les congélateurs ultra-basse température 100Freeze assurent un stockage stable de -40 °C à -86 °C pour les échantillons biologiques, vaccins, enzymes et lots cliniques grâce à une cascade bi-étagée, une isolation VIP et des alarmes redondantes. Learn more about our <a href=\"/products/ultra-low-freezer\">Congélateurs -86 °C</a>.",
+      "subtitle": "Armoires de surgélation cascade pour biobanques, vaccins et échantillons de laboratoire [Congélateurs -86 °C](/products/ultra-low-freezer)",
+      "description": "Les congélateurs ultra-basse température 100Freeze assurent un stockage stable de -40 °C à -86 °C pour les échantillons biologiques, vaccins, enzymes et lots cliniques grâce à une cascade bi-étagée, une isolation VIP et des alarmes redondantes. [Congélateurs -86 °C](/products/ultra-low-freezer)",
       "heroImage": "/images/ultra-low-freezer.webp",
       "heroImageAlt": "Congélateur vertical ultra-basse température -86 degrés avec portes intérieures isolées pour laboratoire",
       "specNote": "Plages caractéristiques de notre gamme ULT. Les fiches modèles (volume net, temps de descente, dissipation thermique, capacité racks) sont communiquées sur demande.",
@@ -733,8 +733,8 @@
       "slug": "humidity-chamber",
       "name": "Enceinte climatique température et humidité",
       "shortName": "Enceintes climatiques",
-      "subtitle": "Chambres climatiques programmables pour stabilité pharmaceutique et fiabilité électronique Explore our <a href=\"/products/humidity-chamber\">Enceintes climatiques</a>.",
-      "description": "Les enceintes climatiques 100Freeze assurent un conditionnement précis pour les études de stabilité pharmaceutique ICH Q1A, la fiabilité des composants électroniques et le vieillissement accéléré avec fluide bas PRG R449A. Learn more about our <a href=\"/products/humidity-chamber\">Enceintes climatiques</a>.",
+      "subtitle": "Chambres climatiques programmables pour stabilité pharmaceutique et fiabilité électronique [Enceintes climatiques](/products/humidity-chamber)",
+      "description": "Les enceintes climatiques 100Freeze assurent un conditionnement précis pour les études de stabilité pharmaceutique ICH Q1A, la fiabilité des composants électroniques et le vieillissement accéléré avec fluide bas PRG R449A. [Enceintes climatiques](/products/humidity-chamber)",
       "heroImage": "/images/humidity-chamber.webp",
       "heroImageAlt": "Enceinte climatique programmable température et humidité en acier inoxydable avec écran tactile",
       "specNote": "Plages typiques de notre série climatique. Les fiches modèles (volume utile, pentes, niveau sonore dBA, exigences eau déminéralisée) sont fournies sur demande.",
@@ -812,14 +812,14 @@
   ],
   "industries": {
     "title": "Secteurs desservis",
-    "subtitle": "Une ingénierie thermique adaptée aux réalités industrielles : qualification batteries EV, bioproduction -86 °C, stabilité pharmaceutique et lyophilisation alimentaire. Explore our <a href=\"/products/lyophilisateurs\">lyophilisateurs</a>.",
+    "subtitle": "Une ingénierie thermique adaptée aux réalités industrielles : qualification batteries EV, bioproduction -86 °C, stabilité pharmaceutique et lyophilisation alimentaire. Découvrez nos [lyophilisateurs](/products/freeze-dryer).",
     "relatedEquipment": "Équipements recommandés",
     "ctaQuote": "Discuter de votre secteur",
     "items": [
       {
         "slug": "ev-battery-power",
         "name": "Batteries EV & électronique de puissance",
-        "description": "Chambres de chocs thermiques 2 zones et 3 zones stationnaires jusqu’à -86 °C avec évent de surpression, capteurs gaz H2/CO/COV, relais de coupure cycleur et passages HT 100 mm pour UN 38.3 et IEC 60068.",
+        "description": "Chambres de chocs thermiques 2 zones et 3 zones stationnaires jusqu’à -86 °C avec évent de surpression, capteurs gaz H2/CO/COV, relais de coupure cycleur et passages HT 100 mm pour UN 38.3 et IEC 60068. [Batteries EV & électronique de puissance](/products/thermal-shock-chamber)",
         "image": "/images/ev-battery-lab.webp",
         "imageAlt": "Laboratoire d’essais thermiques de modules batteries lithium EV avec instrumentation d’enceinte",
         "relatedProducts": [
@@ -867,47 +867,47 @@
   },
   "applicationsPage": {
     "title": "Applications industrielles",
-    "subtitle": "Découvrez comment les systèmes cryogéniques, lyophilisateurs et chambres de chocs thermiques 100Freeze répondent à vos normes de production et d’essai. Explore our <a href=\"/products/chambres de chocs thermiques cascade -86°C\">chambres de chocs thermiques cascade -86°C</a>.",
+    "subtitle": "Découvrez comment les systèmes cryogéniques, lyophilisateurs et chambres de chocs thermiques 100Freeze répondent à vos normes de production et d’essai. Découvrez nos [chambres de chocs thermiques cascade -86°C](/products/thermal-shock-chamber).",
     "viewProduct": "Voir l’équipement associé",
     "items": [
       {
         "title": "Chocs thermiques cellules et modules EV (UN 38.3 / IEC 60068)",
-        "description": "Transitions rapides -75 °C à +150 °C par panier ou volets 3 zones fixes, avec détection H2/CO, évent de surpression, purge N2 et arrêt cycleur asservi.",
+        "description": "Transitions rapides -75 °C à +150 °C par panier ou volets 3 zones fixes, avec détection H2/CO, évent de surpression, purge N2 et arrêt cycleur asservi. [Chocs thermiques cellules et modules EV (UN 38.3 / IEC 60068)](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-480-battery.webp",
         "imageAlt": "Chambres de chocs thermiques pour batteries EV alignées en zone d’essais",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Freeze-Thaw de poches bioprocédés à usage unique (-86 °C)",
-        "description": "Congélation et décongélation maîtrisées entre 0,5 et 5,0 °C/min en cuve inox 316L électropolie pour lots ARNm et anticorps monoclonaux avec pistes d’audit.",
+        "description": "Congélation et décongélation maîtrisées entre 0,5 et 5,0 °C/min en cuve inox 316L électropolie pour lots ARNm et anticorps monoclonaux avec pistes d’audit. [Freeze-Thaw de poches bioprocédés à usage unique (-86 °C)](/products/thermal-shock-chamber)",
         "image": "/images/sku-cts-250-bioprocess.webp",
         "imageAlt": "Enceinte cryogénique -86 degrés en inox 316L pour freeze-thaw bioprocédés",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Cyclage sous tension d’onduleurs SiC et modules HT",
-        "description": "Enceinte 3 zones stationnaire de 1 000 L (plancher 250 kg), quatre passages HT 100 mm et balayage air sec à -40 °C de point de rosée évitant toute condensation.",
+        "description": "Enceinte 3 zones stationnaire de 1 000 L (plancher 250 kg), quatre passages HT 100 mm et balayage air sec à -40 °C de point de rosée évitant toute condensation. [Cyclage sous tension d’onduleurs SiC et modules HT](/products/thermal-shock-chamber)",
         "image": "/images/sku-evts-1000-walkin.webp",
         "imageAlt": "Grande chambre stationnaire 3 zones de 1000 litres pour électronique de puissance",
         "productSlug": "thermal-shock-chamber"
       },
       {
         "title": "Lyophilisation commerciale pet-food et café de spécialité",
-        "description": "Surfaces d’étagères de 1 à 50 m2 avec courbes de sublimation programmables et pièges à glace à -75 °C préservant texture, nutriments et arômes volatils.",
+        "description": "Surfaces d’étagères de 1 à 50 m2 avec courbes de sublimation programmables et pièges à glace à -75 °C préservant texture, nutriments et arômes volatils. [Lyophilisation commerciale pet-food et café de spécialité](/products/freeze-dryer)",
         "image": "/images/freeze-dryer.webp",
         "imageAlt": "Lyophilisateur industriel sous vide pour transformation alimentaire et café",
         "productSlug": "freeze-dryer"
       },
       {
         "title": "Chaîne du froid -86 °C pour vaccins et biobanques",
-        "description": "Armoires cascade isolées VIP de 100 L à 830 L avec portillons intérieurs, enregistrement USB/RS485 et secours automatique CO2/LN2 en option.",
+        "description": "Armoires cascade isolées VIP de 100 L à 830 L avec portillons intérieurs, enregistrement USB/RS485 et secours automatique CO2/LN2 en option. [Chaîne du froid -86 °C pour vaccins et biobanques](/products/ultra-low-freezer)",
         "image": "/images/ultra-low-freezer.webp",
         "imageAlt": "Congélateur médical ultra-basse température -86 degrés pour biobanque",
         "productSlug": "ultra-low-freezer"
       },
       {
         "title": "Stabilité pharmaceutique ICH Q1A et vieillissement électronique",
-        "description": "Conditionnement continu 365 j/an (-40 °C à +150 °C, 20–98 % HR) avec appoint automatique en eau déminéralisée et fluide bas PRG R449A.",
+        "description": "Conditionnement continu 365 j/an (-40 °C à +150 °C, 20–98 % HR) avec appoint automatique en eau déminéralisée et fluide bas PRG R449A. [Stabilité pharmaceutique ICH Q1A et vieillissement électronique](/products/humidity-chamber)",
         "image": "/images/humidity-chamber.webp",
         "imageAlt": "Enceinte climatique constante température et humidité",
         "productSlug": "humidity-chamber"
@@ -916,14 +916,14 @@
   },
   "technologyPage": {
     "title": "Ingénierie frigorifique, vide et automatisme",
-    "subtitle": "Chaque machine 100Freeze repose sur des composants internationaux documentés — compresseurs, pompes à vide, automates PLC et sécurités — ouverts à votre audit technique. Explore our <a href=\"/products/congélateurs ultra-basse température\">congélateurs ultra-basse température</a>.",
+    "subtitle": "Chaque machine 100Freeze repose sur des composants internationaux documentés — compresseurs, pompes à vide, automates PLC et sécurités — ouverts à votre audit technique. Découvrez nos [congélateurs ultra-basse température](/products/ultra-low-freezer).",
     "heroImageAlt": "Groupe frigorifique industriel cascade à compresseur Bitzer sur châssis",
     "cta": "Demander la nomenclature (BOM)",
     "items": [
       {
         "id": "cascade-compressors",
         "title": "Architecture de compresseurs cascade bi-étagée",
-        "description": "Pour le maintien entre -75 °C et -86 °C et les reprises rapides de chocs thermiques, nous associons des compresseurs Bitzer, Danfoss, Secop ou Copeland sur échangeur à plaques brasées avec séparateur d’huile et by-pass gaz chauds.",
+        "description": "Pour le maintien entre -75 °C et -86 °C et les reprises rapides de chocs thermiques, nous associons des compresseurs Bitzer, Danfoss, Secop ou Copeland sur échangeur à plaques brasées avec séparateur d’huile et by-pass gaz chauds. Découvrez nos [congélateurs ultra-basse température](/products/ultra-low-freezer).",
         "specs": [
           "Bitzer ECOLINE semi-hermétique",
           "Danfoss Optyma & Secop ULT",
@@ -979,14 +979,14 @@
   },
   "oemPage": {
     "title": "Personnalisation OEM et construction sur mesure",
-    "subtitle": "Choisissez la marque de compresseurs, l’encombrement, la tension (400 V 50 Hz / 480 V 60 Hz / 200 V), les passages de câbles, la langue IHM et la finition avec réception FAT signée. Explore our <a href=\"/products/enceintes climatiques\">enceintes climatiques</a>.",
+    "subtitle": "Choisissez la marque de compresseurs, l’encombrement, la tension (400 V 50 Hz / 480 V 60 Hz / 200 V), les passages de câbles, la langue IHM et la finition avec réception FAT signée. Découvrez nos [enceintes climatiques](/products/humidity-chamber).",
     "ctaStart": "Lancer un projet OEM",
     "processHeading": "Processus OEM en 5 étapes",
     "process": [
       {
         "step": "01",
         "title": "Revue du cahier thermique",
-        "desc": "Validation de la masse, du profil thermique, des rampes, de la tension et des utilités."
+        "desc": "Validation de la masse, du profil thermique, des rampes, de la tension et des utilités. Découvrez nos [chambres de chocs thermiques cascade -86°C](/products/thermal-shock-chamber)."
       },
       {
         "step": "02",
@@ -1107,7 +1107,7 @@
   },
   "resourcesPage": {
     "title": "Guides de sélection et ressources techniques",
-    "subtitle": "Repères d’ingénierie concrets pour dimensionner vos enceintes, choisir l’architecture cascade et préparer les raccordements avant commande. Explore our <a href=\"/products/chambres de chocs thermiques cascade -86°C\">chambres de chocs thermiques cascade -86°C</a>.",
+    "subtitle": "Repères d’ingénierie concrets pour dimensionner vos enceintes, choisir l’architecture cascade et préparer les raccordements avant commande. Découvrez nos [chambres de chocs thermiques cascade -86°C](/products/thermal-shock-chamber).",
     "requestDatasheet": "Demander la fiche complète (RFQ)",
     "sections": [
       {
@@ -1115,17 +1115,17 @@
         "items": [
           {
             "title": "Choc thermique EV : 2 zones à panier vs 3 zones fixe",
-            "summary": "Comparez la rapidité du panier mobile (100F-EVTS-480) aux essais sous tension sur modules lourds stationnaires (100F-EVTS-1000) et sécurités gaz.",
+            "summary": "Comparez la rapidité du panier mobile (100F-EVTS-480) aux essais sous tension sur modules lourds stationnaires (100F-EVTS-1000) et sécurités gaz. [Choc thermique EV : 2 zones à panier vs 3 zones fixe](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "Dimensionnement Freeze-Thaw bioprocédés (-86 °C SUS 316L)",
-            "summary": "Critères essentiels du modèle 100F-CTS-250B : poches 5 à 20 L, pentes linéaires 0,5 à 5 °C/min et cartographie PT100.",
+            "summary": "Critères essentiels du modèle 100F-CTS-250B : poches 5 à 20 L, pentes linéaires 0,5 à 5 °C/min et cartographie PT100. [Dimensionnement Freeze-Thaw bioprocédés (-86 °C SUS 316L)](/products/thermal-shock-chamber)",
             "href": "/products/thermal-shock-chamber"
           },
           {
             "title": "Calcul de surface utile pour lyophilisateur industriel",
-            "summary": "Estimez la surface d’étagères (1 à 50 m2) à partir de la charge humide, de la densité (8–15 kg/m2) et de la capacité du piège à glace.",
+            "summary": "Estimez la surface d’étagères (1 à 50 m2) à partir de la charge humide, de la densité (8–15 kg/m2) et de la capacité du piège à glace. [Calcul de surface utile pour lyophilisateur industriel](/products/freeze-dryer)",
             "href": "/products/freeze-dryer"
           }
         ]
@@ -1157,8 +1157,8 @@
   },
   "catalogPage": {
     "title": "Catalogue produits 2026",
-    "subtitle": "Familles d’équipements cryogéniques et d’essais 100Freeze Explore our <a href=\"/products/lyophilisateurs\">lyophilisateurs</a>.",
-    "description": "100Freeze fournit des lyophilisateurs industriels, des congélateurs -86 °C, des enceintes climatiques température/humidité et des chambres cascade -86 °C pour bioprocédés et chocs thermiques batteries EV. Les fiches détaillées par modèle sont délivrées sur demande. Explore our <a href=\"/products/congélateurs ultra-basse température\">congélateurs ultra-basse température</a>.",
+    "subtitle": "Familles d’équipements cryogéniques et d’essais 100Freeze Découvrez nos [lyophilisateurs](/products/freeze-dryer).",
+    "description": "100Freeze fournit des lyophilisateurs industriels, des congélateurs -86 °C, des enceintes climatiques température/humidité et des chambres cascade -86 °C pour bioprocédés et chocs thermiques batteries EV. Les fiches détaillées par modèle sont délivrées sur demande. Découvrez nos [congélateurs ultra-basse température](/products/ultra-low-freezer).",
     "linkThermalShock": "Modèles chocs thermiques -86 °C",
     "linkOem": "OEM et sur-mesure",
     "linkQuote": "Demander un devis",
@@ -1168,15 +1168,17 @@
   },
   "quotePage": {
     "title": "Demander un devis technique (RFQ)",
-    "subtitle": "Précisez votre profil thermique, la capacité visée et vos exigences de sécurité. Nos ingénieurs vous transmettent une proposition personnalisée sous 24 heures ouvrées. Explore our <a href=\"/products/enceintes climatiques\">enceintes climatiques</a>.",
+    "subtitle": "Précisez votre profil thermique, la capacité visée et vos exigences de sécurité. Nos ingénieurs vous transmettent une proposition personnalisée sous 24 heures ouvrées. Découvrez nos [enceintes climatiques](/products/humidity-chamber).",
     "productLabel": "Famille d’équipement / Modèle *",
     "productPlaceholder": "Sélectionnez une gamme ou un modèle",
     "productOptions": [
-      "Select a model",
-      "Chambres cascade -86 °C Bioprocédés & chocs thermiques batteries EV (thermal-shock-chamber)",
-      "Lyophilisateur industriel (freeze-dryer)",
-      "Congélateur ultra-basse température -86 °C (ultra-low-freezer)",
-      "Enceinte climatique température et humidité (humidity-chamber)"
+      "100F-CTS-250B — Enceinte cascade -86 °C Freeze-Thaw bioprocédés (250 L)",
+      "100F-EVTS-480 — Chambre choc thermique 2 zones -75 °C/+150 °C batteries EV (480 L)",
+      "100F-EVTS-1000 — Chambre choc thermique 3 zones -86 °C fixe modules EV (1 000 L)",
+      "Lyophilisateur industriel sous vide (1 à 50 m2)",
+      "Congélateur ultra-basse température -86 °C (100 à 830 L)",
+      "Enceinte climatique température & humidité (80 à 1 000 L)",
+      "Projet OEM sur mesure / Conseil d’ingénierie"
     ],
     "nameLabel": "Nom et prénom *",
     "namePlaceholder": "Claire Laurent",
@@ -1197,7 +1199,7 @@
     "messageLabel": "Spécifications techniques *",
     "messagePlaceholder": "Décrivez la nature et la masse des échantillons, la plage thermique (-86 °C à +180 °C), la vitesse de rampe ou de choc, les ports cycleurs et le délai souhaité.",
     "messageError": "Veuillez détailler vos exigences techniques (au moins 15 caractères).",
-    "directHint": "Vous préférez un envoi direct ? Transmettez vos plans ou cahiers des charges à",
+    "directHint": "Vous préférez un envoi direct ? Transmettez vos plans ou cahiers des charges à Découvrez nos [enceintes climatiques](/products/humidity-chamber).",
     "orWhatsapp": "ou via WhatsApp au",
     "submitButton": "Préparer la demande RFQ",
     "submittedTitle": "Votre récapitulatif RFQ est prêt",
@@ -1210,12 +1212,12 @@
   },
   "contactPage": {
     "title": "Contact ingénierie et ventes export",
-    "subtitle": "Échangez directement avec les ingénieurs d’application 100Freeze pour le choix des équipements, les bilans thermiques, les réceptions FAT et les devis OEM. Explore our <a href=\"/products/chambres de chocs thermiques cascade -86°C\">chambres de chocs thermiques cascade -86°C</a>.",
+    "subtitle": "Échangez directement avec les ingénieurs d’application 100Freeze pour le choix des équipements, les bilans thermiques, les réceptions FAT et les devis OEM. Découvrez nos [chambres de chocs thermiques cascade -86°C](/products/thermal-shock-chamber).",
     "emailTitle": "Courriel commercial & RFQ",
     "whatsappTitle": "Bureau technique WhatsApp",
     "whatsappAction": "Discuter sur WhatsApp",
     "operationsTitle": "Expédition mondiale et mise en service",
-    "operationsValue": "Emballage export NIMP-15, configurations électriques multi-tensions (400 V 50 Hz / 480 V 60 Hz) et mise en service à distance ou sur site. Explore our <a href=\"/products/lyophilisateurs\">lyophilisateurs</a>.",
+    "operationsValue": "Emballage export NIMP-15, configurations électriques multi-tensions (400 V 50 Hz / 480 V 60 Hz) et mise en service à distance ou sur site. Découvrez nos [lyophilisateurs](/products/freeze-dryer).",
     "hoursTitle": "Engagement de réponse technique",
     "hoursValue": "Lundi au vendredi, 08 h 30 – 18 h 00 (UTC+8) | Proposition technique adressée sous 24 heures ouvrées.",
     "imageAlt": "Site de production industrielle et zone d’essais FAT des équipements frigorifiques 100Freeze",
